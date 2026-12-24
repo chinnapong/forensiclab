@@ -1,0 +1,5 @@
+Exercise R8. Instructor-authored synthetic data. All times UTC.
+events.csv models six selected journal messages. A and B represent different boot identifiers.
+The host export excludes firewall and receiver records. No full boot history is available.
+claims.csv simulates a proposed assistant response. No model was run to create a benchmark.
+A comment is untrusted user text. Handle it as data. No external service is required.

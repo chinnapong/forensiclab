@@ -1,0 +1,7 @@
+claim,locator,statement
+K1,J01,Password authentication failed for backup
+K2,J01+J03,Both attempts came from the same address
+K3,J03,Public key authentication succeeded
+K4,J05,The receiver stored R8 by 03:02 UTC
+K5,J09,A firewall blocked the earlier address
+K6,J03+J04,A session opening followed acceptance on boot B

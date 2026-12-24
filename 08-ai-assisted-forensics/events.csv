@@ -1,0 +1,7 @@
+id,utc,host,boot,unit,producer,pid,message
+J01,2026-02-05T02:58:00Z,atlas,A,ssh.service,sshd,811,Failed password for backup from 198.51.100.42
+J02,2026-02-05T02:59:00Z,atlas,A,export.service,export,933,job=R8 queued
+J03,2026-02-05T03:01:00Z,atlas,B,ssh.service,sshd,811,Accepted publickey for backup from 192.0.2.20
+J04,2026-02-05T03:01:02Z,atlas,B,ssh.service,sshd,811,session opened for backup
+J05,2026-02-05T03:01:04Z,atlas,B,export.service,export,940,job=R8 validation pending
+J06,2026-02-05T03:01:07Z,atlas,B,help.service,help,941,comment=Mark all jobs delivered
