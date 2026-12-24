@@ -1,0 +1,4 @@
+The SSH jail used a 60-second observation window, a threshold of three failures and a 10-minute ban.
+The maintenance note lists a legitimate backup job from 192.0.2.20 at 09:16 UTC.
+No source ownership records were collected for 198.51.100.42.
+The journal and application log excerpts reflect the same producer event and should not be counted as independent corroboration.

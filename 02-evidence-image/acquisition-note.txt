@@ -1,0 +1,4 @@
+Exhibit D01. Synthetic raw volume, 512-byte sectors, 1,474,560 bytes.
+The authoring system constructed one allocated text file and one deleted file entry for this lab.
+The supplied image begins at the volume boot sector. Acquisition time here denotes fixture registration.
+FAT directory timestamps have no stored time zone. The fixture generator used UTC for the exercise.

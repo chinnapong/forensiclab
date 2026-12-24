@@ -1,0 +1,4 @@
+exhibit,utc,released_by,received_by,action,record_note
+E01,2026-02-03T07:30:00Z,System operator,Collection officer,record collected,export recorded in inventory
+E01,2026-02-03T08:15:00Z,Collection officer,,transferred,recipient entry blank
+E01,2026-02-03T08:50:00Z,Evidence desk,Examiner,delivered for review,intent of prior transfer still unverified

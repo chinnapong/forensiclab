@@ -1,0 +1,2 @@
+exhibit,producer,collected_utc,method,file,coverage
+E01,schedule-01,2026-02-03T07:30:00Z,operator text export,scheduler-excerpt.log,three scheduler records only

@@ -1,0 +1,4 @@
+producer,clock_observation,effective_window
+desk-7,Displayed clock was 24 seconds ahead of reference; subtract 24 seconds after parsing the UTC offset,07:00Z to 07:10Z
+proxy-1,UTC as displayed,07:00Z to 07:10Z
+receiver-2,UTC as displayed,07:00Z to 07:10Z

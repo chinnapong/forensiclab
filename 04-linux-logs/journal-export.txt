@@ -1,0 +1,4 @@
+_HOSTNAME=atlas
+_SYSTEMD_UNIT=classroom-backup.service
+SYSLOG_IDENTIFIER=classroom-backup
+MESSAGE=job=ROOMS-07 status=complete

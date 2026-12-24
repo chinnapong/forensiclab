@@ -1,0 +1,2 @@
+utc,host,channel,record_id,event_id,provider,summary
+2026-02-03T10:00:00Z,LABWIN,System,201,7036,Service Control Manager,Inventory service entered the running state

@@ -1,0 +1,3 @@
+The authorized maintenance window was 08:25–08:40 UTC.
+The collection contains no confirmed source-to-receiver content hash for C04.
+No one collected the receiver validation records beyond 08:29:20 UTC.

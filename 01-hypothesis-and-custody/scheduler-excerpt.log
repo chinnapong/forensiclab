@@ -1,0 +1,3 @@
+2026-02-03T07:10:00Z schedule-01 ROOM_EXPORT job started id=JOB-07
+2026-02-03T07:10:01Z schedule-01 ROOM_EXPORT file staged id=JOB-07 name=ROOMS.CSV
+2026-02-03T07:10:02Z schedule-01 ROOM_EXPORT local process finished id=JOB-07 status=0

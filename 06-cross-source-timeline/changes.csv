@@ -1,0 +1,2 @@
+job,allowed_period_utc,description
+job-24,07:00Z to 07:10Z,Approved training transfer to the validation endpoint

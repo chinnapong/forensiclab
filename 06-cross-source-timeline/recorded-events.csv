@@ -1,0 +1,5 @@
+event_ref,producer,timestamp_as_recorded,source_type,transaction,summary
+H101,desk-7,2026-02-03T14:04:30+07:00,host,job-24,Example file queued for upload
+P201,proxy-1,2026-02-03T07:04:09Z,proxy,job-24,HTTP exchange completed with status 200
+R022,receiver-2,2026-02-03T07:04:11Z,receiver,job-24,Request accepted for validation
+R024,receiver-2,2026-02-03T07:04:17Z,receiver,job-24,Validation returned a missing digest field

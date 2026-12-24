@@ -1,0 +1,5 @@
+2026-02-03T08:05:00Z atlas sshd[301]: Accepted publickey for operator from 192.0.2.10 port 51801 ssh2
+2026-02-03T09:15:01Z atlas sshd[401]: Failed password for backup from 198.51.100.42 port 55601 ssh2
+2026-02-03T09:15:04Z atlas sshd[402]: Failed password for backup from 198.51.100.42 port 55602 ssh2
+2026-02-03T09:15:06Z atlas sshd[403]: Failed password for backup from 198.51.100.42 port 55603 ssh2
+2026-02-03T09:16:00Z atlas sshd[410]: Accepted publickey for backup from 192.0.2.20 port 51910 ssh2

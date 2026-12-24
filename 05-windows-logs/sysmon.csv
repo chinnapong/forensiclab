@@ -1,0 +1,2 @@
+utc,host,channel,record_id,event_id,process_id,image,parent_image,user
+2026-02-03T10:32:08Z,LABWIN,Microsoft-Windows-Sysmon/Operational,904,1,992,C:/Lab/NoteViewer.exe,C:/Windows/explorer.exe,LABWIN/trainee

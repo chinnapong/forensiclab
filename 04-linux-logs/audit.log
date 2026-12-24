@@ -1,0 +1,1 @@
+type=USER_LOGIN msg=audit(1770110160.000:81): pid=410 uid=0 auid=1001 ses=7 msg='op=login acct="backup" addr=192.0.2.20 terminal=ssh res=success'

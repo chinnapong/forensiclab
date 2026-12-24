@@ -1,0 +1,5 @@
+2026-02-03T09:15:01Z atlas fail2ban.filter: [sshd] Found 198.51.100.42
+2026-02-03T09:15:04Z atlas fail2ban.filter: [sshd] Found 198.51.100.42
+2026-02-03T09:15:06Z atlas fail2ban.filter: [sshd] Found 198.51.100.42
+2026-02-03T09:15:07Z atlas fail2ban.actions: [sshd] Ban 198.51.100.42
+2026-02-03T09:25:07Z atlas fail2ban.actions: [sshd] Unban 198.51.100.42

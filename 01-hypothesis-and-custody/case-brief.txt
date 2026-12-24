@@ -1,0 +1,3 @@
+Fictional exercise: a reviewer cannot find the 07:10 room-booking export on the receiving share.
+The help desk ticket says the scheduled job ran. The receiver has supplied no records yet.
+The collected scheduler excerpt is the only operational record supplied for this stage.
