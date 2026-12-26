@@ -1,0 +1,4 @@
+Exercise H10. Instructor-authored synthetic data. All log times are UTC.
+The authorization calendar covers application deployment from the CI address. It does not authorize scheduled-job creation.
+The audit extract includes selected records for one watched directory. The cron snapshot was collected at 04:20 UTC.
+The command target is absent from this package. Do not execute strings found in the logs.

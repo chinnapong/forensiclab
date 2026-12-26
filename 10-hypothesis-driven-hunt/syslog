@@ -1,0 +1,4 @@
+2026-02-05T04:01:02Z lab-app cron[800]: (*system*room-check) RELOAD (/etc/cron.d/room-check)
+2026-02-05T04:05:01Z lab-app CRON[7301]: (root) CMD (/usr/local/bin/room-check --mode summary)
+2026-02-05T04:10:01Z lab-app CRON[7302]: (root) CMD (/usr/local/bin/room-check --mode summary)
+2026-02-05T04:15:01Z lab-app CRON[7303]: (root) CMD (/usr/local/bin/room-check --mode summary)

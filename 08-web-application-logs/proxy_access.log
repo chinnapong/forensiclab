@@ -1,0 +1,4 @@
+198.51.100.34 - - [05/Feb/2026:10:14:52 +0700] "GET /health HTTP/1.1" 200 18 "-" "monitor/2.1" rid=r-201 upstream=10.20.0.8:8080
+203.0.113.27 - - [05/Feb/2026:10:15:03 +0700] "GET /exports/rooms.csv HTTP/1.1" 200 1214 "-" "Mozilla/5.0" rid=r-204 upstream=10.20.0.8:8080
+203.0.113.27 - - [05/Feb/2026:10:15:08 +0700] "HEAD /exports/rooms.csv HTTP/1.1" 200 0 "-" "Mozilla/5.0" rid=r-205 upstream=10.20.0.8:8080
+192.0.2.60 - - [05/Feb/2026:10:15:40 +0700] "GET /admin/export HTTP/1.1" 403 91 "-" "maintenance-client/1.0" rid=r-209 upstream=10.20.0.8:8080

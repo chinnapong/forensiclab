@@ -1,0 +1,4 @@
+Exercise N9. Instructor-authored synthetic classic PCAP.
+The fictional sensor observes the client VLAN path between 192.0.2.50 and resolver 192.0.2.53.
+The fixture contains six recorded frames from 03:20:00 through 03:20:03 UTC. It includes no interface metadata, packet-drop counter, TLS keys, host process records or traffic outside this path.
+Frame numbers refer to the order in this exact PCAP release.

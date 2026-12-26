@@ -1,0 +1,3 @@
+type=SYSCALL msg=audit(1770264060.100:901): syscall=257 success=yes exit=3 ppid=7102 pid=7110 auid=1102 uid=0 euid=0 ses=31 comm="install" exe="/usr/bin/install" key="cron_watch"
+type=CWD msg=audit(1770264060.100:901): cwd="/home/release"
+type=PATH msg=audit(1770264060.100:901): item=0 name="/etc/cron.d/room-check" inode=9901 mode=0100644 ouid=0 ogid=0 nametype=CREATE

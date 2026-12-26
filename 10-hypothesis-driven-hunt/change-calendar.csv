@@ -1,0 +1,2 @@
+start,end,system,account,source,activity,change
+2026-02-05T04:00:00Z,2026-02-05T04:30:00Z,lab-app,ci-runner,192.0.2.70,application deployment,CHG-820

@@ -1,0 +1,5 @@
+2026-02-05T04:00:00Z lab-app sshd[7100]: Accepted publickey for release from 192.0.2.71 port 51001 ssh2
+2026-02-05T04:00:00Z lab-app sshd[7100]: pam_unix(sshd:session): session opened for user release(uid=1102) by (uid=0)
+2026-02-05T04:01:00Z lab-app sudo: release : TTY=pts/2 ; PWD=/home/release ; USER=root ; COMMAND=/usr/bin/install -m 644 /tmp/room-check /etc/cron.d/room-check
+2026-02-05T04:01:01Z lab-app sudo: pam_unix(sudo:session): session closed for user root
+2026-02-05T04:02:00Z lab-app sshd[7200]: Accepted publickey for ci-runner from 192.0.2.70 port 51002 ssh2

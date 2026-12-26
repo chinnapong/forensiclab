@@ -1,0 +1,4 @@
+10.20.0.4 - - [05/Feb/2026:10:14:52 +0700] "GET /health HTTP/1.1" 200 18 rid=r-201 route=health
+10.20.0.4 - - [05/Feb/2026:10:15:03 +0700] "GET /exports/rooms.csv HTTP/1.1" 200 1214 rid=r-204 route=static-export
+10.20.0.4 - - [05/Feb/2026:10:15:08 +0700] "HEAD /exports/rooms.csv HTTP/1.1" 200 0 rid=r-205 route=static-export
+10.20.0.4 - - [05/Feb/2026:10:15:40 +0700] "GET /admin/export HTTP/1.1" 403 91 rid=r-209 route=admin-export

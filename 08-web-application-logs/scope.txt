@@ -1,0 +1,5 @@
+Exercise W8. Instructor-authored synthetic data. All timestamps include a UTC offset.
+proxy_access.log represents selected reverse-proxy access lines. origin_access.log represents selected application-server access lines.
+application.log contains application decisions. maintenance.csv is an independently authored change calendar.
+The proxy address is not necessarily the initiating client. The export excludes load-balancer configuration, authentication records and packet content.
+The files cover 10:14:50 through 10:16:10 +07:00. No earlier request history is supplied.

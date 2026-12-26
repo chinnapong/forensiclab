@@ -1,0 +1,5 @@
+# collected=2026-02-05T04:20:00Z file=/etc/cron.d/room-check
+*/5 * * * * root /usr/local/bin/room-check --mode summary
+
+# file=/etc/cron.d/approved-backup change=CHG-810
+0 * * * * root /usr/local/sbin/approved-backup

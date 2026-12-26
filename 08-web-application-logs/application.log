@@ -1,0 +1,4 @@
+2026-02-05T10:14:52+07:00 app-room INFO rid=r-201 health=ready
+2026-02-05T10:15:03+07:00 app-room INFO rid=r-204 export=rooms.csv result=served version=v17
+2026-02-05T10:15:41+07:00 app-room WARN rid=r-209 authorization=denied role=maintenance
+2026-02-05T10:16:05+07:00 app-room ERROR rid=r-211 export=rooms.csv result=write-failed reason=read-only
