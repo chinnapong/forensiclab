@@ -6,7 +6,7 @@ Read evidence from a working copy. Keep notes and derivatives outside the eviden
 
 | Chapter | Evidence folder |
 | --- | --- |
-| An Investigable Question | [01-hypothesis-and-custody](01-hypothesis-and-custody/) |
+| From Normal Behavior to Forensic Evidence | [01-hypothesis-and-custody](01-hypothesis-and-custody/) |
 | An Evidence Copy You Can Examine | [02-evidence-image](02-evidence-image/) |
 | When a File Looks Like Something Else | [03-disguised-files](03-disguised-files/) |
 | Linux Logs and Fail2ban | [04-linux-logs](04-linux-logs/) |

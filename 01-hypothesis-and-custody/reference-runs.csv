@@ -1,0 +1,3 @@
+date_utc,job_id,scheduler,local_status,receiver,receipt_utc,result
+2026-02-01,JOB-05,schedule-01,0,room-receiver,07:10:04,accepted
+2026-02-02,JOB-06,schedule-01,0,room-receiver,07:10:05,accepted
