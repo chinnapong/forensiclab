@@ -49,7 +49,7 @@ The files at the top of each directory belong to the short laboratory of the cha
 | 14 | Three days of host logs and the scheduled jobs of six servers |
 | 15 | 1,917 events and eighteen claims |
 
-Most lab evidence is synthetic. Lab 4 includes a reference photograph with edited metadata. Lab 7 includes an anonymized copy of a Windows log recorded on a classroom computer. Some challenges use anonymized background records of working systems. The incidents in them were written for the book. The provenance note in each directory states the source. Addresses in 10.0.0.0/8 and 198.18.0.0/15 are replacements in these collections.
+Most lab evidence is synthetic. Lab 4 includes a reference photograph with edited metadata. Lab 7 includes an anonymized copy of a Windows log recorded on a classroom computer. Some challenges use anonymized background records of working systems. The attack scenarios are purely fictional and were created as synthetic data for training purposes only. The provenance note in each directory states the source. Addresses in 10.0.0.0/8 and 198.18.0.0/15 are replacements in these collections.
 
 ## Licence
 
