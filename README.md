@@ -1,8 +1,8 @@
 # Digital Forensics, Evidence First — student artifacts
 
-These exhibits accompany sixteen chapters of a digital-forensics textbook. Fifteen directories hold the evidence. Chapter 16 reuses the packages for Chapters 6 and 14. Each directory has a provenance note and SHA-256 manifest. Verify a folder on Linux with `sha256sum -c SHA256SUMS.txt` or on macOS with `shasum -a 256 -c SHA256SUMS.txt`, run from that folder.
+These exhibits accompany sixteen chapters of a digital-forensics textbook. Fifteen directories hold the evidence. Lab 16 starts at the root of the working copy and reuses the packages for Chapters 6 and 14. Challenge 16 combines six earlier challenges. Each directory has a provenance note and SHA-256 manifest. Verify a folder on Linux with `sha256sum -c SHA256SUMS.txt` or on macOS with `shasum -a 256 -c SHA256SUMS.txt`, run from that folder.
 
-Read evidence from a working copy. Keep notes and derivatives outside the evidence directory. The core labs require a text or CSV viewer, `file`, `xxd`, a SHA-256 tool and The Sleuth Kit commands named in Chapter 2. The Windows logs in packages 7, 8 and 9 are `.evtx` files and are opened in Windows Event Viewer. Package 4 also uses ExifTool, binwalk and Python with Pillow. Packages 5 and 11 use CyberChef, opened without a network connection. Package 8 uses `sqlite3` for a browser history. Packages 12 and 13 use Wireshark. The appendix *Preparing a Computer for the Laboratories* of the book lists the installation steps for Windows, macOS and Linux. Do not repeat a request from a capture. Do not run a decoded command or payload. Logs and associated records are classroom data. The exercise network addresses are documentation addresses.
+Read evidence from a working copy. Keep notes and derivatives outside the evidence directory. The core labs require a text or CSV viewer, `file`, `xxd`, a SHA-256 tool and The Sleuth Kit commands named in Chapter 2. The Windows logs in packages 7, 8 and 9 are `.evtx` files and are opened in Windows Event Viewer. Package 4 also uses ExifTool, binwalk and Python with Pillow. Packages 5, 11 and 13 use CyberChef, opened without a network connection. Package 8 uses `sqlite3` for a browser history. Packages 12 and 13 use Wireshark. The appendix *Preparing a Computer for the Laboratories* of the book lists the installation steps for Windows, macOS and Linux. Do not repeat a request from a capture. Do not run a decoded command or payload. Logs and associated records are classroom data. Treat all addresses as classroom data and keep the packet exercises offline.
 
 | Chapter | Evidence folder |
 | --- | --- |
@@ -25,7 +25,7 @@ Read evidence from a working copy. Keep notes and derivatives outside the eviden
 
 ## Answers
 
-The key to the challenges is in [challenge-key](challenge-key/). Open it after your own work.
+The [companion answer key](challenge-key/challenge-key.pdf) contains the challenge solutions, worked laboratories and discussion answers. Appendix D of the book contains the Knowledge Check answers. Open it after your own work.
 
 ## Two levels
 
@@ -49,4 +49,4 @@ The files at the top of each directory belong to the short laboratory of the cha
 | 14 | Three days of host logs and the scheduled jobs of six servers |
 | 15 | 1,917 events and eighteen claims |
 
-The laboratories are synthetic. Some challenges use anonymized background records of working systems. The incidents in them were written for the book. The provenance note in each directory states the source. Addresses in 10.0.0.0/8 and 198.18.0.0/15 are replacements in these collections.
+Most lab evidence is synthetic. Lab 4 includes a reference photograph with edited metadata. Lab 7 includes an anonymized copy of a Windows log recorded on a classroom computer. Some challenges use anonymized background records of working systems. The incidents in them were written for the book. The provenance note in each directory states the source. Addresses in 10.0.0.0/8 and 198.18.0.0/15 are replacements in these collections.

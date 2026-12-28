@@ -1,5 +1,3 @@
-# Key to the Challenges
+# Laboratory and Challenge Answers
 
-`challenge-key.pdf` contains one defensible submission for each of the sixteen challenges. The solutions to the laboratories and the quizzes are in the book.
-
-The key is open, because the book is made for learning and not for an examination. Work on the evidence first and write down your answer with its locators. Then compare it with the key. If the work stops, open the key only for the task that is blocked.
+[Open the companion answer key](challenge-key.pdf). The first part covers Challenges 1–16. The second contains the sixteen worked laboratories and their discussion answers. Compare the evidence locators with your own case notes. Knowledge Check answers are in Appendix D of the book.
