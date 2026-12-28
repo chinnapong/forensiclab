@@ -1,4 +1,4 @@
-# Digital Forensics, Evidence First — student artifacts
+# Evidence-First Digital Forensics — student artifacts
 
 These exhibits accompany sixteen chapters of a digital-forensics textbook. Fifteen directories hold the evidence. Lab 16 starts at the root of the working copy and reuses the packages for Chapters 6 and 14. Challenge 16 combines six earlier challenges. Each directory has a provenance note and SHA-256 manifest. Verify a folder on Linux with `sha256sum -c SHA256SUMS.txt` or on macOS with `shasum -a 256 -c SHA256SUMS.txt`, run from that folder.
 
@@ -55,6 +55,6 @@ Most lab evidence is synthetic. Lab 4 includes a reference photograph with edite
 
 Copyright 2026 Chinnapong Angsuchotmetee. Except where noted otherwise, the material in this repository is licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). It may be shared and adapted, also commercially, if the author is credited, the licence is linked and changes are indicated. The licence covers only material for which the author holds the rights.
 
-Suggested credit: *Chinnapong Angsuchotmetee, Digital Forensics, Evidence First, student artifacts, <https://github.com/chinnapong/forensiclab>, CC BY 4.0.*
+Suggested credit: *Chinnapong Angsuchotmetee, Evidence-First Digital Forensics, student artifacts, <https://github.com/chinnapong/forensiclab>, CC BY 4.0.*
 
 The three reference photographs inside the disk image of Challenge 9 are by other authors and keep their own licences, CC BY-SA 3.0 and CC0. Their titles, authors and sources are listed in the [README of Challenge 9](09-capstone/challenge/README.md). The textbook itself is not part of this repository and is not covered by this licence.
