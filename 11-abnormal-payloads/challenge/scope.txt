@@ -5,7 +5,7 @@ front_access.log    front server, with request identifier (rid) and response tim
 application.log     answers of the booking interface, with user, role, owner of the booking and share
 process.log         started programs on app-2 (10.20.0.12) and app-3 (10.20.0.13), simplified from audit records
 auth.log            selected sshd, su and sudo messages of app-2 and app-3
-connections.csv     outgoing connections of app-2 and app-3
+connections.csv     outgoing connections of app-2 and app-3, without the test of port 8080 that monitor makes every minute
 quarantine.csv      files removed by the scanner of the upload service
 saved-lookups.csv   answers of external services, saved by the night shift. Constructed for this exercise
 known-activity.csv  approved test and standard jobs

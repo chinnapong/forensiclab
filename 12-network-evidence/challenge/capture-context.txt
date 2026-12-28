@@ -5,7 +5,7 @@ The tester asks: "The capture is full of my scan. Can we delete it?"
 192.0.2.53   resolver of the segment
 192.0.2.42   server interface of app-5, the application server
 192.0.2.30 to 192.0.2.49   servers and desktops of the segment
-Names under office.test are internal. No register entry exists for sync-cache.example.
+Names under office.test are internal. The register of approved outside names is empty.
 
 The capture has no drop counter. Traffic between other segments and the traffic of the resolver to the Internet are not visible.
 Do not contact any name or address that is found in the evidence.

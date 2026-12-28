@@ -8,6 +8,8 @@ BL-01.E01 is the unchanged image of the author's case Project Blue Lantern. The 
 
 ## Pictures inside the image
 
+The titles below are required by the licences. They name the town, so read them after your own work.
+
 - Reference A: *Songkhla mermaid* by Ahoerstemeier, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Songkhla_mermaid.jpg>
 - Reference B: *Songkhla 1* by Slleong, CC0, <https://commons.wikimedia.org/wiki/File:Songkhla_1.jpg>
 - Reference C: *Songkhla Lak Mueang* by Ahoerstemeier, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Songkhla_Lak_Mueang.jpg>
