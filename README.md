@@ -23,6 +23,10 @@ Read evidence from a working copy. Keep notes and derivatives outside the eviden
 | Examining an Account Written by AI | [15-ai-assisted-forensics](15-ai-assisted-forensics/) |
 | The Investigator's Playbook | [06-linux-logs](06-linux-logs/) and [14-hypothesis-driven-hunt](14-hypothesis-driven-hunt/) |
 
+## Answers
+
+The key to the challenges is in [challenge-key](challenge-key/). Open it after your own work.
+
 ## Two levels
 
 The files at the top of each directory belong to the short laboratory of the chapter. The directory `challenge/` holds the larger collection for the section *Challenge* that follows it. Each `challenge/` has its own scope note, README and SHA-256 manifest, and it must be verified separately. Challenge 16 uses the collections of Challenges 6, 7, 8, 10, 12 and 14.
