@@ -1,0 +1,3 @@
+time,host,file,source,sha256,action
+2026-03-21T13:18:52+07:00,app-2,floor-plan.pdf,10.30.0.22,1c46b9f74949e111557b115df455de2142a5f23e303cdb7ad057f39d32ef5260,released after check
+2026-03-21T14:31:41+07:00,app-2,invoice.com,203.0.113.55,275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f,removed

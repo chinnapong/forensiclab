@@ -1,0 +1,19 @@
+Request. The night operator wrote this report on 19 March 2026:
+
+"At 14:10 the booking site was attacked by more than ten thousand computers. The site was down for
+the whole attack, five minutes. The attack is over. The scanner 198.51.100.23 has been blocked,
+and all its attempts failed. Nothing left the network. The case can be closed."
+
+Check each sentence. State what else the capture shows.
+
+edge.pcap was recorded from 13:40 to 14:20 UTC at the connection between the segment 192.0.2.0/24
+and the Internet, together with the traffic of the segment itself. The outside connections of the
+name server 192.0.2.200 were not recorded. No capture filter was used. The program reported no lost
+frames.
+
+server-state.csv was written by the server 192.0.2.210 every ten seconds. The server keeps at most
+256 half open connections. It repeats a SYN-ACK five times and gives up after 63 seconds. The clocks
+agree within one second. Port 443 is the booking site. Port 80 has public information pages with a
+filter that answers 403.
+
+approved-services.csv is the register of the network team.

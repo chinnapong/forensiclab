@@ -1,0 +1,3 @@
+PROPOSED SUMMARY (text of an assistant, not checked)
+
+Between 4 and 5 March an attacker guessed the password of the account backup on relay-2. Fail2ban banned the attacker, but the attacker returned and logged in at 02:41 UTC. The attacker, who also controls 10.20.9.30, obtained root rights and deleted the log. The scheduler stopped as a result. At 22:10 the normal backup key was used again, so the situation had returned to normal. About 48 MB left the network. One log row confirms that there was no further incident.

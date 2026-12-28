@@ -1,0 +1,5 @@
+2026-03-18T10:02:10+07:00 rid=r-01 user=u-118 role=member booking=4107 owner=u-118 result=ok
+2026-03-18T10:20:05+07:00 rid=r-09 user=u-131 role=member booking=4120 owner=u-131 result=ok
+2026-03-18T10:20:09+07:00 rid=r-10 user=u-131 role=member booking=4121 owner=u-102 result=ok
+2026-03-18T10:20:12+07:00 rid=r-11 user=u-131 role=member booking=4122 owner=u-140 result=ok
+2026-03-18T10:21:30+07:00 rid=r-12 user=u-009 role=staff booking=4121 owner=u-102 result=ok

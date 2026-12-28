@@ -1,0 +1,257 @@
+type=SYSCALL msg=audit(1772471821.963:4157): arch=c000003e syscall=257 success=yes exit=3 ppid=2458128 pid=2458130 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772471821.963:4157): cwd="/"
+type=PATH msg=audit(1772471821.963:4157): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772475421.890:4165): arch=c000003e syscall=257 success=yes exit=3 ppid=2585467 pid=2585469 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772475421.890:4165): cwd="/"
+type=PATH msg=audit(1772475421.890:4165): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772479022.474:4168): arch=c000003e syscall=257 success=yes exit=3 ppid=2694680 pid=2694682 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772479022.474:4168): cwd="/"
+type=PATH msg=audit(1772479022.474:4168): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772482622.318:4176): arch=c000003e syscall=257 success=yes exit=3 ppid=2821836 pid=2821838 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772482622.318:4176): cwd="/"
+type=PATH msg=audit(1772482622.318:4176): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772486221.596:4177): arch=c000003e syscall=257 success=yes exit=3 ppid=61267 pid=61269 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772486221.596:4177): cwd="/"
+type=PATH msg=audit(1772486221.596:4177): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772489821.968:4181): arch=c000003e syscall=257 success=yes exit=3 ppid=188315 pid=188317 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772489821.968:4181): cwd="/"
+type=PATH msg=audit(1772489821.968:4181): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772493422.044:4190): arch=c000003e syscall=257 success=yes exit=3 ppid=297493 pid=297495 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772493422.044:4190): cwd="/"
+type=PATH msg=audit(1772493422.044:4190): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772494334.000:4480): arch=c000003e syscall=257 success=yes exit=3 ppid=315643 pid=315645 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="dpkg" exe="/usr/bin/dpkg" key="cron_watch"
+type=CWD msg=audit(1772494334.000:4480): cwd="/"
+type=PATH msg=audit(1772494334.000:4480): item=0 name="/etc/cron.d/" inode=9305 mode=0100644 ouid=0 ogid=0 nametype=PARENT
+type=PATH msg=audit(1772494334.000:4480): item=1 name="/etc/cron.d/sysstat.dpkg-new" inode=9072 mode=0100644 ouid=0 ogid=0 nametype=CREATE
+type=SYSCALL msg=audit(1772494335.000:4489): arch=c000003e syscall=257 success=yes exit=3 ppid=315610 pid=315612 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="dpkg" exe="/usr/bin/dpkg" key="cron_watch"
+type=CWD msg=audit(1772494335.000:4489): cwd="/"
+type=PATH msg=audit(1772494335.000:4489): item=0 name="/etc/cron.d/" inode=9305 mode=0100644 ouid=0 ogid=0 nametype=PARENT
+type=PATH msg=audit(1772494335.000:4489): item=1 name="/etc/cron.d/e2scrub_all.dpkg-new" inode=9281 mode=0100644 ouid=0 ogid=0 nametype=CREATE
+type=SYSCALL msg=audit(1772497022.317:4197): arch=c000003e syscall=257 success=yes exit=3 ppid=424685 pid=424687 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772497022.317:4197): cwd="/"
+type=PATH msg=audit(1772497022.317:4197): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772500622.182:4205): arch=c000003e syscall=257 success=yes exit=3 ppid=533892 pid=533894 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772500622.182:4205): cwd="/"
+type=PATH msg=audit(1772500622.182:4205): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772503971.000:4105): arch=c000003e syscall=257 success=yes exit=3 ppid=643128 pid=643130 auid=1103 uid=0 euid=0 ses=70 comm="systemctl" exe="/usr/bin/systemctl" key="service_check"
+type=CWD msg=audit(1772503971.000:4105): cwd="/home/ops"
+type=PATH msg=audit(1772503971.000:4105): item=0 name="/etc/systemd/system/booking.service" inode=9247 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772504222.452:4206): arch=c000003e syscall=257 success=yes exit=3 ppid=661395 pid=661397 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772504222.452:4206): cwd="/"
+type=PATH msg=audit(1772504222.452:4206): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772507822.554:4210): arch=c000003e syscall=257 success=yes exit=3 ppid=788844 pid=788846 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772507822.554:4210): cwd="/"
+type=PATH msg=audit(1772507822.554:4210): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772511422.299:4215): arch=c000003e syscall=257 success=yes exit=3 ppid=898602 pid=898604 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772511422.299:4215): cwd="/"
+type=PATH msg=audit(1772511422.299:4215): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772515021.675:4216): arch=c000003e syscall=257 success=yes exit=3 ppid=1026322 pid=1026324 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772515021.675:4216): cwd="/"
+type=PATH msg=audit(1772515021.675:4216): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772517651.000:4112): arch=c000003e syscall=257 success=yes exit=3 ppid=1099577 pid=1099579 auid=1103 uid=0 euid=0 ses=71 comm="systemctl" exe="/usr/bin/systemctl" key="service_check"
+type=CWD msg=audit(1772517651.000:4112): cwd="/home/ops"
+type=PATH msg=audit(1772517651.000:4112): item=0 name="/etc/systemd/system/booking.service" inode=9247 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772518621.239:4220): arch=c000003e syscall=257 success=yes exit=3 ppid=1136347 pid=1136349 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772518621.239:4220): cwd="/"
+type=PATH msg=audit(1772518621.239:4220): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772521681.833:4493): arch=c000003e syscall=257 success=yes exit=3 ppid=1227943 pid=1227945 auid=1103 uid=0 euid=0 ses=100 comm="install" exe="/usr/bin/install" key="cron_watch"
+type=CWD msg=audit(1772521681.833:4493): cwd="/home/ops"
+type=PATH msg=audit(1772521681.833:4493): item=0 name="/etc/cron.d/" inode=9305 mode=0100644 ouid=0 ogid=0 nametype=PARENT
+type=PATH msg=audit(1772521681.833:4493): item=1 name="/etc/cron.d/backup-check" inode=9133 mode=0100644 ouid=0 ogid=0 nametype=CREATE
+type=SYSCALL msg=audit(1772522222.063:4228): arch=c000003e syscall=257 success=yes exit=3 ppid=1264351 pid=1264353 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772522222.063:4228): cwd="/"
+type=PATH msg=audit(1772522222.063:4228): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772525821.631:4234): arch=c000003e syscall=257 success=yes exit=3 ppid=1374488 pid=1374490 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772525821.631:4234): cwd="/"
+type=PATH msg=audit(1772525821.631:4234): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772529422.278:4243): arch=c000003e syscall=257 success=yes exit=3 ppid=1504346 pid=1504348 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772529422.278:4243): cwd="/"
+type=PATH msg=audit(1772529422.278:4243): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772533022.382:4244): arch=c000003e syscall=257 success=yes exit=3 ppid=1614784 pid=1614786 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772533022.382:4244): cwd="/"
+type=PATH msg=audit(1772533022.382:4244): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772534511.000:4117): arch=c000003e syscall=257 success=yes exit=3 ppid=1651315 pid=1651317 auid=1103 uid=0 euid=0 ses=74 comm="systemctl" exe="/usr/bin/systemctl" key="service_check"
+type=CWD msg=audit(1772534511.000:4117): cwd="/home/ops"
+type=PATH msg=audit(1772534511.000:4117): item=0 name="/etc/systemd/system/booking.service" inode=9247 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772536622.279:4251): arch=c000003e syscall=257 success=yes exit=3 ppid=1742564 pid=1742566 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772536622.279:4251): cwd="/"
+type=PATH msg=audit(1772536622.279:4251): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772540222.443:4260): arch=c000003e syscall=257 success=yes exit=3 ppid=1852700 pid=1852702 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772540222.443:4260): cwd="/"
+type=PATH msg=audit(1772540222.443:4260): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772543821.919:4265): arch=c000003e syscall=257 success=yes exit=3 ppid=1980411 pid=1980413 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772543821.919:4265): cwd="/"
+type=PATH msg=audit(1772543821.919:4265): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772547422.655:4267): arch=c000003e syscall=257 success=yes exit=3 ppid=2090046 pid=2090048 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772547422.655:4267): cwd="/"
+type=PATH msg=audit(1772547422.655:4267): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772551022.062:4269): arch=c000003e syscall=257 success=yes exit=3 ppid=2218059 pid=2218061 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772551022.062:4269): cwd="/"
+type=PATH msg=audit(1772551022.062:4269): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772554622.572:4273): arch=c000003e syscall=257 success=yes exit=3 ppid=2342676 pid=2342678 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772554622.572:4273): cwd="/"
+type=PATH msg=audit(1772554622.572:4273): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772558221.631:4280): arch=c000003e syscall=257 success=yes exit=3 ppid=2455263 pid=2455265 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772558221.631:4280): cwd="/"
+type=PATH msg=audit(1772558221.631:4280): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772561821.811:4281): arch=c000003e syscall=257 success=yes exit=3 ppid=2582941 pid=2582943 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772561821.811:4281): cwd="/"
+type=PATH msg=audit(1772561821.811:4281): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772565421.220:4285): arch=c000003e syscall=257 success=yes exit=3 ppid=2692168 pid=2692170 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772565421.220:4285): cwd="/"
+type=PATH msg=audit(1772565421.220:4285): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772569021.290:4289): arch=c000003e syscall=257 success=yes exit=3 ppid=2819332 pid=2819334 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772569021.290:4289): cwd="/"
+type=PATH msg=audit(1772569021.290:4289): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772572621.702:4290): arch=c000003e syscall=257 success=yes exit=3 ppid=61351 pid=61353 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772572621.702:4290): cwd="/"
+type=PATH msg=audit(1772572621.702:4290): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772576222.352:4293): arch=c000003e syscall=257 success=yes exit=3 ppid=189075 pid=189077 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772576222.352:4293): cwd="/"
+type=PATH msg=audit(1772576222.352:4293): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772579821.850:4301): arch=c000003e syscall=257 success=yes exit=3 ppid=298140 pid=298142 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772579821.850:4301): cwd="/"
+type=PATH msg=audit(1772579821.850:4301): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772583422.613:4308): arch=c000003e syscall=257 success=yes exit=3 ppid=425809 pid=425811 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772583422.613:4308): cwd="/"
+type=PATH msg=audit(1772583422.613:4308): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772587022.205:4313): arch=c000003e syscall=257 success=yes exit=3 ppid=535271 pid=535273 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772587022.205:4313): cwd="/"
+type=PATH msg=audit(1772587022.205:4313): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772590622.825:4314): arch=c000003e syscall=257 success=yes exit=3 ppid=662993 pid=662995 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772590622.825:4314): cwd="/"
+type=PATH msg=audit(1772590622.825:4314): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772591331.000:4126): arch=c000003e syscall=257 success=yes exit=3 ppid=681326 pid=681328 auid=1103 uid=0 euid=0 ses=80 comm="systemctl" exe="/usr/bin/systemctl" key="service_check"
+type=CWD msg=audit(1772591331.000:4126): cwd="/home/ops"
+type=PATH msg=audit(1772591331.000:4126): item=0 name="/etc/systemd/system/booking.service" inode=9247 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772594221.279:4320): arch=c000003e syscall=257 success=yes exit=3 ppid=786838 pid=786840 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772594221.279:4320): cwd="/"
+type=PATH msg=audit(1772594221.279:4320): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772597821.421:4321): arch=c000003e syscall=257 success=yes exit=3 ppid=901263 pid=901265 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772597821.421:4321): cwd="/"
+type=PATH msg=audit(1772597821.421:4321): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772601421.262:4323): arch=c000003e syscall=257 success=yes exit=3 ppid=1029197 pid=1029199 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772601421.262:4323): cwd="/"
+type=PATH msg=audit(1772601421.262:4323): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772605021.521:4328): arch=c000003e syscall=257 success=yes exit=3 ppid=1139348 pid=1139350 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772605021.521:4328): cwd="/"
+type=PATH msg=audit(1772605021.521:4328): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772605371.000:4131): arch=c000003e syscall=257 success=yes exit=3 ppid=1139317 pid=1139319 auid=1103 uid=0 euid=0 ses=84 comm="systemctl" exe="/usr/bin/systemctl" key="service_check"
+type=CWD msg=audit(1772605371.000:4131): cwd="/home/ops"
+type=PATH msg=audit(1772605371.000:4131): item=0 name="/etc/systemd/system/booking.service" inode=9247 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772608622.096:4333): arch=c000003e syscall=257 success=yes exit=3 ppid=1267832 pid=1267834 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772608622.096:4333): cwd="/"
+type=PATH msg=audit(1772608622.096:4333): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772612222.221:4336): arch=c000003e syscall=257 success=yes exit=3 ppid=1378169 pid=1378171 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772612222.221:4336): cwd="/"
+type=PATH msg=audit(1772612222.221:4336): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772615821.528:4338): arch=c000003e syscall=257 success=yes exit=3 ppid=1507833 pid=1507835 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772615821.528:4338): cwd="/"
+type=PATH msg=audit(1772615821.528:4338): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772618691.000:4137): arch=c000003e syscall=257 success=yes exit=3 ppid=1581160 pid=1581162 auid=1103 uid=0 euid=0 ses=85 comm="systemctl" exe="/usr/bin/systemctl" key="service_check"
+type=CWD msg=audit(1772618691.000:4137): cwd="/home/ops"
+type=PATH msg=audit(1772618691.000:4137): item=0 name="/etc/systemd/system/booking.service" inode=9247 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772619422.988:4344): arch=c000003e syscall=257 success=yes exit=3 ppid=1617743 pid=1617745 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772619422.988:4344): cwd="/"
+type=PATH msg=audit(1772619422.988:4344): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772619862.598:4496): arch=c000003e syscall=257 success=yes exit=3 ppid=1617735 pid=1617737 auid=1103 uid=0 euid=0 ses=101 comm="install" exe="/usr/bin/install" key="cron_watch"
+type=CWD msg=audit(1772619862.598:4496): cwd="/home/ops"
+type=PATH msg=audit(1772619862.598:4496): item=0 name="/etc/cron.d/" inode=9305 mode=0100644 ouid=0 ogid=0 nametype=PARENT
+type=PATH msg=audit(1772619862.598:4496): item=1 name="/etc/cron.d/log-trim" inode=9548 mode=0100644 ouid=0 ogid=0 nametype=CREATE
+type=SYSCALL msg=audit(1772623021.512:4351): arch=c000003e syscall=257 success=yes exit=3 ppid=1745296 pid=1745298 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772623021.512:4351): cwd="/"
+type=PATH msg=audit(1772623021.512:4351): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772626622.095:4360): arch=c000003e syscall=257 success=yes exit=3 ppid=1854793 pid=1854795 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772626622.095:4360): cwd="/"
+type=PATH msg=audit(1772626622.095:4360): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772630222.208:4364): arch=c000003e syscall=257 success=yes exit=3 ppid=1982151 pid=1982153 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772630222.208:4364): cwd="/"
+type=PATH msg=audit(1772630222.208:4364): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772633822.132:4367): arch=c000003e syscall=257 success=yes exit=3 ppid=2091586 pid=2091588 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772633822.132:4367): cwd="/"
+type=PATH msg=audit(1772633822.132:4367): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772637421.989:4370): arch=c000003e syscall=257 success=yes exit=3 ppid=2219290 pid=2219292 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772637421.989:4370): cwd="/"
+type=PATH msg=audit(1772637421.989:4370): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772641022.167:4377): arch=c000003e syscall=257 success=yes exit=3 ppid=2328885 pid=2328887 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772641022.167:4377): cwd="/"
+type=PATH msg=audit(1772641022.167:4377): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772644622.865:4383): arch=c000003e syscall=257 success=yes exit=3 ppid=2456264 pid=2456266 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772644622.865:4383): cwd="/"
+type=PATH msg=audit(1772644622.865:4383): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772648222.675:4385): arch=c000003e syscall=257 success=yes exit=3 ppid=2565558 pid=2565560 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772648222.675:4385): cwd="/"
+type=PATH msg=audit(1772648222.675:4385): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772651821.959:4386): arch=c000003e syscall=257 success=yes exit=3 ppid=2693096 pid=2693098 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772651821.959:4386): cwd="/"
+type=PATH msg=audit(1772651821.959:4386): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772655421.548:4390): arch=c000003e syscall=257 success=yes exit=3 ppid=2802617 pid=2802619 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772655421.548:4390): cwd="/"
+type=PATH msg=audit(1772655421.548:4390): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772656387.878:4504): arch=c000003e syscall=257 success=yes exit=3 ppid=2820742 pid=2820744 auid=1102 uid=0 euid=0 ses=104 comm="install" exe="/usr/bin/install" key="cron_watch"
+type=CWD msg=audit(1772656387.878:4504): cwd="/home/deploy"
+type=PATH msg=audit(1772656387.878:4504): item=0 name="/etc/cron.d/" inode=9305 mode=0100644 ouid=0 ogid=0 nametype=PARENT
+type=PATH msg=audit(1772656387.878:4504): item=1 name="/etc/cron.d/sys-health" inode=9720 mode=0100644 ouid=0 ogid=0 nametype=CREATE
+type=SYSCALL msg=audit(1772659021.452:4395): arch=c000003e syscall=257 success=yes exit=3 ppid=61243 pid=61245 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772659021.452:4395): cwd="/"
+type=PATH msg=audit(1772659021.452:4395): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772662621.549:4401): arch=c000003e syscall=257 success=yes exit=3 ppid=188482 pid=188484 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772662621.549:4401): cwd="/"
+type=PATH msg=audit(1772662621.549:4401): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772666221.734:4402): arch=c000003e syscall=257 success=yes exit=3 ppid=297542 pid=297544 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772666221.734:4402): cwd="/"
+type=PATH msg=audit(1772666221.734:4402): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772669821.830:4403): arch=c000003e syscall=257 success=yes exit=3 ppid=463857 pid=463859 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772669821.830:4403): cwd="/"
+type=PATH msg=audit(1772669821.830:4403): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772673421.396:4412): arch=c000003e syscall=257 success=yes exit=3 ppid=591005 pid=591007 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772673421.396:4412): cwd="/"
+type=PATH msg=audit(1772673421.396:4412): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772676231.000:4143): arch=c000003e syscall=257 success=yes exit=3 ppid=663794 pid=663796 auid=1103 uid=0 euid=0 ses=93 comm="systemctl" exe="/usr/bin/systemctl" key="service_check"
+type=CWD msg=audit(1772676231.000:4143): cwd="/home/ops"
+type=PATH msg=audit(1772676231.000:4143): item=0 name="/etc/systemd/system/booking.service" inode=9247 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772677021.524:4414): arch=c000003e syscall=257 success=yes exit=3 ppid=700189 pid=700191 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772677021.524:4414): cwd="/"
+type=PATH msg=audit(1772677021.524:4414): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772680621.636:4417): arch=c000003e syscall=257 success=yes exit=3 ppid=827731 pid=827733 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772680621.636:4417): cwd="/"
+type=PATH msg=audit(1772680621.636:4417): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772684221.622:4421): arch=c000003e syscall=257 success=yes exit=3 ppid=937491 pid=937493 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772684221.622:4421): cwd="/"
+type=PATH msg=audit(1772684221.622:4421): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772687822.322:4424): arch=c000003e syscall=257 success=yes exit=3 ppid=1065292 pid=1065294 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772687822.322:4424): cwd="/"
+type=PATH msg=audit(1772687822.322:4424): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772691051.000:4148): arch=c000003e syscall=257 success=yes exit=3 ppid=1156662 pid=1156664 auid=1103 uid=0 euid=0 ses=96 comm="systemctl" exe="/usr/bin/systemctl" key="service_check"
+type=CWD msg=audit(1772691051.000:4148): cwd="/home/ops"
+type=PATH msg=audit(1772691051.000:4148): item=0 name="/etc/systemd/system/booking.service" inode=9247 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772691421.874:4426): arch=c000003e syscall=257 success=yes exit=3 ppid=1174947 pid=1174949 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772691421.874:4426): cwd="/"
+type=PATH msg=audit(1772691421.874:4426): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772695021.998:4435): arch=c000003e syscall=257 success=yes exit=3 ppid=1302791 pid=1302793 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772695021.998:4435): cwd="/"
+type=PATH msg=audit(1772695021.998:4435): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772698622.358:4443): arch=c000003e syscall=257 success=yes exit=3 ppid=1412422 pid=1412424 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772698622.358:4443): cwd="/"
+type=PATH msg=audit(1772698622.358:4443): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772702222.039:4452): arch=c000003e syscall=257 success=yes exit=3 ppid=1540574 pid=1540576 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772702222.039:4452): cwd="/"
+type=PATH msg=audit(1772702222.039:4452): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772705631.000:4155): arch=c000003e syscall=257 success=yes exit=3 ppid=1632109 pid=1632111 auid=1103 uid=0 euid=0 ses=97 comm="systemctl" exe="/usr/bin/systemctl" key="service_check"
+type=CWD msg=audit(1772705631.000:4155): cwd="/home/ops"
+type=PATH msg=audit(1772705631.000:4155): item=0 name="/etc/systemd/system/booking.service" inode=9247 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772705822.387:4459): arch=c000003e syscall=257 success=yes exit=3 ppid=1668582 pid=1668584 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772705822.387:4459): cwd="/"
+type=PATH msg=audit(1772705822.387:4459): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772709422.766:4460): arch=c000003e syscall=257 success=yes exit=3 ppid=1778297 pid=1778299 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772709422.766:4460): cwd="/"
+type=PATH msg=audit(1772709422.766:4460): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772713022.527:4469): arch=c000003e syscall=257 success=yes exit=3 ppid=1907272 pid=1907274 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772713022.527:4469): cwd="/"
+type=PATH msg=audit(1772713022.527:4469): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772716621.267:4472): arch=c000003e syscall=257 success=yes exit=3 ppid=2016723 pid=2016725 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772716621.267:4472): cwd="/"
+type=PATH msg=audit(1772716621.267:4472): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL
+type=SYSCALL msg=audit(1772720221.507:4477): arch=c000003e syscall=257 success=yes exit=3 ppid=2144474 pid=2144476 auid=4294967295 uid=0 euid=0 ses=4294967295 comm="cron" exe="/usr/sbin/cron" key="cron_watch"
+type=CWD msg=audit(1772720221.507:4477): cwd="/"
+type=PATH msg=audit(1772720221.507:4477): item=0 name="/etc/cron.d" inode=9249 mode=0100644 ouid=0 ogid=0 nametype=NORMAL

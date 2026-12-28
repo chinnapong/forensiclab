@@ -1,0 +1,5 @@
+producer,recorded_zone,observation,valid
+jump-6,UTC,"agrees with the reference clock, plus or minus 1 second",whole period
+data-6,UTC+07:00,recorded time is 90 seconds ahead of the reference,before 09:30:00 UTC
+data-6,UTC+07:00,agrees with the reference after the time service was restarted,from 09:30:00 UTC
+collector; backup,UTC,"agrees with the reference clock, plus or minus 1 second",whole period

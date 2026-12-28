@@ -1,0 +1,35 @@
+file,bytes,sender,description_by_sender
+agenda-March.docx,525,secretary,meeting document
+budget-draft.xlsx,515,secretary,spreadsheet
+entrance.jpg,6291,gate camera,camera picture
+farm-a.png,305923,web team,picture from the web site
+farm-b.png,305969,m.dao,"the same picture, sent back"
+floor-1.png,1005,facility office,floor drawing
+floor-2.png,986,facility office,floor drawing
+floor-3.png,991,facility office,floor drawing
+floor-4.png,991,facility office,floor drawing
+floor-5.png,970,facility office,floor drawing
+form-1.pdf,631,secretary,form
+form-2.pdf,631,m.dao,form
+form-3.pdf,631,secretary,form
+garden-visit.jpg,751612,m.dao,photograph from the garden
+gate-camera.jpg,5953,gate camera,camera picture
+lunch-report.jpg,75543,m.dao,report about a lost lunch
+meeting-room.png,933,m.dao,picture of the meeting room
+minutes-February.docx,529,secretary,meeting document
+minutes-January.docx,528,secretary,meeting document
+orientation.pptx,530,secretary,slides
+portrait.jpg,188,web team,portrait
+room-rules.pdf,1236,secretary,"form, saved again after a change"
+sensor.dat,274,facility office,sensor export as text
+site-photo-1.jpg,5394,facility office,site photograph
+site-photo-2.jpg,5741,m.dao,site photograph
+site-photo-3.jpg,4545,facility office,site photograph
+site-photo-4.jpg,4905,facility office,site photograph
+site-photo-5.jpg,5121,m.dao,site photograph
+site-photo-6.jpg,4406,facility office,site photograph
+usage-1.csv,148,facility office,table
+usage-2.csv,150,facility office,table
+usage-3.csv,148,facility office,table
+usage-archive.gz,45,facility office,compressed table
+web-banner.jpg,1042,web team,picture saved from a browser

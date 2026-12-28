@@ -1,0 +1,10 @@
+CASE J33. Reports about the daily room export, 5 January to 5 February 2026. All log times are UTC.
+Report 1: "The room list was wrong on one morning in January."
+Report 2: "One morning there was no new list at all. I do not remember the date."
+Report 3: "The export is late every week. Somebody is interfering with it."
+The operator answers: "Every run ended with status 0. There is no problem."
+
+scheduler.log    all jobs of schedule-01 for the period
+receiver.csv     all receiver decisions for the room export
+custody-ledger.csv  the handover book for fourteen exhibits of this case
+E07-snapshots    the file E07 as each of the four holders received it, in order

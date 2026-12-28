@@ -1,0 +1,5 @@
+name,address,role
+jump-6,10.60.0.10,Windows jump host
+data-6,10.60.0.20,Linux data server
+backup.example,10.60.0.30,approved receiver
+collector.example,198.51.100.200,not in the register of receivers

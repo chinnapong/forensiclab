@@ -1,0 +1,9 @@
+Notes of the system owner for app-2, valid on 18 March 2026.
+
+The service tools/ping starts "sh -c ping -c 1 ADDRESS" as www-data. An answer has 412 bytes.
+www-data has no other task. It opens no outgoing connection except ping.
+svc-report is an account for reports. Its jobs start from the server report-1 with a key.
+cfg-agent keeps a connection to 10.20.0.50. Every 30 minutes root runs a short encoded check.
+A member may read own bookings. Staff may read all bookings.
+The front page and an empty search have 1410 bytes.
+The time in the access log is the start of a request, and rt is its duration in seconds.

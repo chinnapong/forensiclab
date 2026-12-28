@@ -1,0 +1,10 @@
+CASE W7. Web service booking.example, Saturday 7 March 2026, 09:00 to 11:59, offset +07:00.
+The security team reports: "A scanner attacked the site at 09:30. More than 400 requests. Please check whether anything was lost."
+
+front_access.log   access log of the front server, with a request identifier (rid) at the end
+front_error.log    selected error messages of the front server
+origin_access.log  the export server behind it. Its client address is always the front server
+application.log    the booking application, with the session of selected requests. Notices, rooms, equipment and the calendar are public
+roster files hold the names and telephone numbers of staff. They should be available to staff sessions only.
+Large addresses in 198.18.0.0/15 stand for outside clients and relays of the content network. 10.0.0.0/8 is inside.
+The configuration, the session store and packets were not collected. The status code shows the answer of the server and not what the client kept.

@@ -1,0 +1,8 @@
+OPERATION QUIET DROP, picture part
+
+Investigators received four exhibits from a courier. The courier is suspected of
+placing instructions inside ordinary-looking files. camera_photo.jpg does not
+belong to the courier. It is a reference photograph for comparison.
+
+This is a training case. Every concealed text is inert. Each one has the form
+FORENSIC{...} so that the examiner can recognize the end of a task.

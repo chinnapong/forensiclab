@@ -1,0 +1,6 @@
+Paper note from the drawer beside desk-07, photographed on 10 March 2026.
+
+Cipher: AES-256-CBC
+KDF: PBKDF2-HMAC-SHA256, 100000 iterations
+Container: CTF1 | salt (16 bytes) | IV (16 bytes) | ciphertext
+Passphrase pattern: CALLSIGN-LOCKER

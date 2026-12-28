@@ -1,0 +1,7 @@
+looked_up_at,service,indicator,answer
+2026-03-21T16:20:00+07:00,file and address scanner,198.51.100.77,0 of 90 engines report a problem
+2026-03-21T16:21:00+07:00,abuse reports,198.51.100.77,no report
+2026-03-21T16:22:00+07:00,abuse reports,198.18.77.14,"412 reports, score 100"
+2026-03-21T16:23:00+07:00,abuse reports,203.0.113.55,"38 reports, score 61, comment: vulnerability scanner"
+2026-03-21T16:24:00+07:00,file and address scanner,198.51.100.20,2 of 90 engines report a problem
+2026-03-21T16:25:00+07:00,registration data,198.51.100.77,"hosting provider, address assigned to a new customer on 2026-03-19"

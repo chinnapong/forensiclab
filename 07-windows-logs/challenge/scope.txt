@@ -1,0 +1,13 @@
+CASE D14. Desktop DESK-14, Friday 6 March 2026. Office time is UTC+7.
+Alert from the endpoint product: "mimikatz.exe was started on DESK-14." A colleague already calls this the root cause.
+
+security-host.evtx       Security channel saved on the desktop at 07:30 UTC
+security-collector.evtx  the same channel as it was received by the event collector during the day
+sysmon.evtx              selected Sysmon events: 1 process, 3 network, 11 file created, 22 DNS query
+change-calendar.csv      approved work, times in UTC
+
+Open the .evtx files in Windows Event Viewer with Action, Open Saved Log. The list shows the time zone of the examiner's computer. The XML view shows UTC.
+mali is the regular user of the desktop. svc_backup starts every five minutes.
+Script contents, the document, mail and network packets were not collected. PowerShell script block logging was off.
+Network Level Authentication for remote desktop was switched off on this desktop.
+The process events of the Security channel (4688) are a selection of background programs. Their command line is empty because the policy that records it was off. Sysmon covers the programs of the user.

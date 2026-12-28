@@ -1,0 +1,6 @@
+CASE T6. Transfers from data-6 on 5 March 2026, 07:30 to 11:00 UTC.
+A manager asks: "Did any file leave through a way that we did not approve, and did every approved file arrive?"
+Users log in to the jump host jump-6, start ssh.exe there and run the transfer tool on data-6.
+The receiver rows come from both receivers. The operator of collector.example supplied its row on request.
+The two .evtx files open in Windows Event Viewer. The XML view shows their time in UTC.
+Each text file is delivered in the order in which the program wrote it. File contents were not collected.

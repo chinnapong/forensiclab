@@ -1,0 +1,6 @@
+id,start,end,source,activity,status
+CHG-611,2026-03-21T13:45:00+07:00,2026-03-21T14:45:00+07:00,203.0.113.55,security test of tools/ping and upload with audit-scanner/1.0; listener 192.0.2.60:9001,approved
+STD-01,always,always,cfg-agent,connection to 198.51.100.20:8443; encoded check of the disk every 30 minutes as root,standard
+STD-02,always,always,monitor,python3 and nc test the ports of 10.20.0.8,standard
+STD-03,always,always,svc-report,hourly job from report-1 (10.20.0.30) with a key,standard
+STD-04,always,always,root,package mirror 198.51.100.31:443,standard

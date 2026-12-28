@@ -1,0 +1,7 @@
+HUNT A5. Host app-5, 3 March 00:00 to 5 March 22:06, offset +07:00. Audit times are Unix seconds.
+There is no alarm. The question of the hunt is whether any scheduled job in the server group lacks an explanation.
+auth.log, syslog and audit.log come from app-5. syslog is filtered and rare messages were removed.
+audit.log watches /etc/cron.d (key cron_watch) and unit files (key service_check). It does not watch /tmp or /usr/local/bin.
+The value auid=4294967295 means that no login identity was set.
+Accounts: ops uid 1103, deploy uid 1102. Addresses: 10.20.5.12 operations desk, 10.20.9.50 release server, 10.20.9.4 relay-2.
+The programs named in the jobs were not collected. Do not run or contact anything that is named in the evidence.

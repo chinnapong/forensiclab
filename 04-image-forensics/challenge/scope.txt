@@ -1,0 +1,11 @@
+CASE P4. The light above Midnight Mart, 13 to 16 September 2026, 39 pictures.
+A witness reports: "At 23:50 on 14 September a UFO stopped at the shop and bought two sausages. The picture has the time in it."
+A club member adds: "Somebody is passing notes in our pictures. A signature search finds a second picture in twenty-one of them."
+
+pictures/                 all pictures received from the witness, the camera card, a telephone and the club
+picture-register.csv      sizes and the words of the senders. It is not the result of an examination
+shop_camera.bin           firmware read from the camera of the shop
+shop_camera-parts.csv     list of the parts published by the maker
+clock-check.jpg was made by the examiner on 16 September with the camera of the witness.
+The shop recording, the chat server and the computer of the witness were not collected.
+Some texts have the form flag{...} or FORENSIC{...}. A text of this form can also be a decoy.

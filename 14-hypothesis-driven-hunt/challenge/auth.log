@@ -1,0 +1,1707 @@
+2026-03-03T00:05:01.652159+07:00 app-5 CRON[2439596]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T00:05:01.664159+07:00 app-5 CRON[2439596]: pam_unix(cron:session): session closed for user root
+2026-03-03T00:15:01.657015+07:00 app-5 CRON[2458012]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T00:15:01.669015+07:00 app-5 CRON[2458012]: pam_unix(cron:session): session closed for user root
+2026-03-03T00:17:01.664795+07:00 app-5 CRON[2458101]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T00:17:01.676795+07:00 app-5 CRON[2458101]: pam_unix(cron:session): session closed for user root
+2026-03-03T00:25:01.677333+07:00 app-5 CRON[2476322]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T00:25:01.689333+07:00 app-5 CRON[2476322]: pam_unix(cron:session): session closed for user root
+2026-03-03T00:35:01.683860+07:00 app-5 CRON[2494570]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T00:35:01.695860+07:00 app-5 CRON[2494570]: pam_unix(cron:session): session closed for user root
+2026-03-03T00:45:01.694686+07:00 app-5 CRON[2512767]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T00:45:01.706686+07:00 app-5 CRON[2512767]: pam_unix(cron:session): session closed for user root
+2026-03-03T00:55:01.701630+07:00 app-5 CRON[2530952]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T00:55:01.713630+07:00 app-5 CRON[2530952]: pam_unix(cron:session): session closed for user root
+2026-03-03T01:05:01.709435+07:00 app-5 CRON[2549132]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T01:05:01.721435+07:00 app-5 CRON[2549132]: pam_unix(cron:session): session closed for user root
+2026-03-03T01:15:01.718855+07:00 app-5 CRON[2567383]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T01:15:01.730855+07:00 app-5 CRON[2567383]: pam_unix(cron:session): session closed for user root
+2026-03-03T01:17:01.730826+07:00 app-5 CRON[2585456]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T01:17:01.742826+07:00 app-5 CRON[2585456]: pam_unix(cron:session): session closed for user root
+2026-03-03T01:25:01.742653+07:00 app-5 CRON[2603618]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T01:25:01.754653+07:00 app-5 CRON[2603618]: pam_unix(cron:session): session closed for user root
+2026-03-03T01:35:01.749593+07:00 app-5 CRON[2621765]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T01:35:01.761593+07:00 app-5 CRON[2621765]: pam_unix(cron:session): session closed for user root
+2026-03-03T01:45:01.758898+07:00 app-5 CRON[2639957]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T01:45:01.770898+07:00 app-5 CRON[2639957]: pam_unix(cron:session): session closed for user root
+2026-03-03T01:55:01.781727+07:00 app-5 CRON[2658197]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T01:55:01.793727+07:00 app-5 CRON[2658197]: pam_unix(cron:session): session closed for user root
+2026-03-03T02:05:01.793126+07:00 app-5 CRON[2676369]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T02:05:01.805126+07:00 app-5 CRON[2676369]: pam_unix(cron:session): session closed for user root
+2026-03-03T02:15:01.799447+07:00 app-5 CRON[2694622]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T02:15:01.811447+07:00 app-5 CRON[2694622]: pam_unix(cron:session): session closed for user root
+2026-03-03T02:17:01.811288+07:00 app-5 CRON[2694641]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T02:17:01.823288+07:00 app-5 CRON[2694641]: pam_unix(cron:session): session closed for user root
+2026-03-03T02:25:01.820841+07:00 app-5 CRON[2712788]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T02:25:01.832841+07:00 app-5 CRON[2712788]: pam_unix(cron:session): session closed for user root
+2026-03-03T02:35:01.826489+07:00 app-5 CRON[2730955]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T02:35:01.838489+07:00 app-5 CRON[2730955]: pam_unix(cron:session): session closed for user root
+2026-03-03T02:45:01.834504+07:00 app-5 CRON[2749114]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T02:45:01.846504+07:00 app-5 CRON[2749114]: pam_unix(cron:session): session closed for user root
+2026-03-03T02:55:01.843415+07:00 app-5 CRON[2767267]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T02:55:01.855415+07:00 app-5 CRON[2767267]: pam_unix(cron:session): session closed for user root
+2026-03-03T03:05:01.854816+07:00 app-5 CRON[2785428]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T03:05:01.866816+07:00 app-5 CRON[2785428]: pam_unix(cron:session): session closed for user root
+2026-03-03T03:15:01.870519+07:00 app-5 CRON[2821759]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T03:15:01.882519+07:00 app-5 CRON[2821759]: pam_unix(cron:session): session closed for user root
+2026-03-03T03:17:01.874798+07:00 app-5 CRON[2821783]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T03:17:01.886798+07:00 app-5 CRON[2821783]: pam_unix(cron:session): session closed for user root
+2026-03-03T03:25:01.883281+07:00 app-5 CRON[2839942]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T03:25:01.895281+07:00 app-5 CRON[2839942]: pam_unix(cron:session): session closed for user root
+2026-03-03T03:35:01.898273+07:00 app-5 CRON[2858575]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T03:35:01.910273+07:00 app-5 CRON[2858575]: pam_unix(cron:session): session closed for user root
+2026-03-03T03:45:01.906810+07:00 app-5 CRON[2876742]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T03:45:01.918810+07:00 app-5 CRON[2876742]: pam_unix(cron:session): session closed for user root
+2026-03-03T03:55:01.924585+07:00 app-5 CRON[2894950]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T03:55:01.936585+07:00 app-5 CRON[2894950]: pam_unix(cron:session): session closed for user root
+2026-03-03T04:05:01.415136+07:00 app-5 CRON[43043]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T04:05:01.427136+07:00 app-5 CRON[43043]: pam_unix(cron:session): session closed for user root
+2026-03-03T04:15:01.423948+07:00 app-5 CRON[61207]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T04:15:01.435948+07:00 app-5 CRON[61207]: pam_unix(cron:session): session closed for user root
+2026-03-03T04:17:01.430118+07:00 app-5 CRON[61228]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T04:17:01.442118+07:00 app-5 CRON[61228]: pam_unix(cron:session): session closed for user root
+2026-03-03T04:25:01.437781+07:00 app-5 CRON[79370]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T04:25:01.449781+07:00 app-5 CRON[79370]: pam_unix(cron:session): session closed for user root
+2026-03-03T04:35:01.445494+07:00 app-5 CRON[97516]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T04:35:01.457494+07:00 app-5 CRON[97516]: pam_unix(cron:session): session closed for user root
+2026-03-03T04:45:01.453432+07:00 app-5 CRON[115679]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T04:45:01.465432+07:00 app-5 CRON[115679]: pam_unix(cron:session): session closed for user root
+2026-03-03T04:55:01.487686+07:00 app-5 CRON[133843]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T04:55:01.499686+07:00 app-5 CRON[133843]: pam_unix(cron:session): session closed for user root
+2026-03-03T05:05:01.500836+07:00 app-5 CRON[169110]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T05:05:01.512836+07:00 app-5 CRON[169110]: pam_unix(cron:session): session closed for user root
+2026-03-03T05:15:01.509730+07:00 app-5 CRON[188275]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T05:15:01.521730+07:00 app-5 CRON[188275]: pam_unix(cron:session): session closed for user root
+2026-03-03T05:17:01.519436+07:00 app-5 CRON[188299]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T05:17:01.531436+07:00 app-5 CRON[188299]: pam_unix(cron:session): session closed for user root
+2026-03-03T05:25:01.529152+07:00 app-5 CRON[206443]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T05:25:01.541152+07:00 app-5 CRON[206443]: pam_unix(cron:session): session closed for user root
+2026-03-03T05:35:01.534003+07:00 app-5 CRON[224606]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T05:35:01.546003+07:00 app-5 CRON[224606]: pam_unix(cron:session): session closed for user root
+2026-03-03T05:45:01.542642+07:00 app-5 CRON[242764]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T05:45:01.554642+07:00 app-5 CRON[242764]: pam_unix(cron:session): session closed for user root
+2026-03-03T05:55:01.550896+07:00 app-5 CRON[260919]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T05:55:01.562896+07:00 app-5 CRON[260919]: pam_unix(cron:session): session closed for user root
+2026-03-03T06:05:01.559627+07:00 app-5 CRON[279144]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T06:05:01.571627+07:00 app-5 CRON[279144]: pam_unix(cron:session): session closed for user root
+2026-03-03T06:15:01.570405+07:00 app-5 CRON[297420]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T06:15:01.582405+07:00 app-5 CRON[297420]: pam_unix(cron:session): session closed for user root
+2026-03-03T06:17:01.573998+07:00 app-5 CRON[297440]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T06:17:01.585998+07:00 app-5 CRON[297440]: pam_unix(cron:session): session closed for user root
+2026-03-03T06:25:01.585651+07:00 app-5 CRON[315602]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T06:25:01.597651+07:00 app-5 CRON[315602]: pam_unix(cron:session): session closed for user root
+2026-03-03T06:35:01.619939+07:00 app-5 CRON[333782]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T06:35:01.631939+07:00 app-5 CRON[333782]: pam_unix(cron:session): session closed for user root
+2026-03-03T06:45:01.628443+07:00 app-5 CRON[351963]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T06:45:01.640443+07:00 app-5 CRON[351963]: pam_unix(cron:session): session closed for user root
+2026-03-03T06:55:01.663675+07:00 app-5 CRON[376729]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T06:55:01.675675+07:00 app-5 CRON[376729]: pam_unix(cron:session): session closed for user root
+2026-03-03T07:05:01.669269+07:00 app-5 CRON[406432]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T07:05:01.681269+07:00 app-5 CRON[406432]: pam_unix(cron:session): session closed for user root
+2026-03-03T07:15:01.677315+07:00 app-5 CRON[424638]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T07:15:01.689315+07:00 app-5 CRON[424638]: pam_unix(cron:session): session closed for user root
+2026-03-03T07:17:01.687524+07:00 app-5 CRON[424657]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T07:17:01.699524+07:00 app-5 CRON[424657]: pam_unix(cron:session): session closed for user root
+2026-03-03T07:25:01.695648+07:00 app-5 CRON[442801]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T07:25:01.707648+07:00 app-5 CRON[442801]: pam_unix(cron:session): session closed for user root
+2026-03-03T07:35:01.701884+07:00 app-5 CRON[460953]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T07:35:01.713884+07:00 app-5 CRON[460953]: pam_unix(cron:session): session closed for user root
+2026-03-03T07:45:01.709863+07:00 app-5 CRON[479128]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T07:45:01.721863+07:00 app-5 CRON[479128]: pam_unix(cron:session): session closed for user root
+2026-03-03T07:55:01.718808+07:00 app-5 CRON[497288]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T07:55:01.730808+07:00 app-5 CRON[497288]: pam_unix(cron:session): session closed for user root
+2026-03-03T08:05:01.729874+07:00 app-5 CRON[515597]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T08:05:01.741874+07:00 app-5 CRON[515597]: pam_unix(cron:session): session closed for user root
+2026-03-03T08:15:01.737744+07:00 app-5 CRON[533830]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T08:15:01.749744+07:00 app-5 CRON[533830]: pam_unix(cron:session): session closed for user root
+2026-03-03T08:17:01.748394+07:00 app-5 CRON[533866]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T08:17:01.760394+07:00 app-5 CRON[533866]: pam_unix(cron:session): session closed for user root
+2026-03-03T08:25:01.767280+07:00 app-5 CRON[552084]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T08:25:01.779280+07:00 app-5 CRON[552084]: pam_unix(cron:session): session closed for user root
+2026-03-03T08:35:01.782193+07:00 app-5 CRON[570305]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T08:35:01.794193+07:00 app-5 CRON[570305]: pam_unix(cron:session): session closed for user root
+2026-03-03T08:45:01.791677+07:00 app-5 CRON[594725]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T08:45:01.803677+07:00 app-5 CRON[594725]: pam_unix(cron:session): session closed for user root
+2026-03-03T08:55:01.800854+07:00 app-5 CRON[624785]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T08:55:01.812854+07:00 app-5 CRON[624785]: pam_unix(cron:session): session closed for user root
+2026-03-03T09:05:01.809767+07:00 app-5 CRON[643111]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T09:05:01.821767+07:00 app-5 CRON[643111]: pam_unix(cron:session): session closed for user root
+2026-03-03T09:12:11.703328+07:00 app-5 sshd-session[643123]: Accepted publickey for ops from 10.20.5.12 port 50875 ssh2: ED25519 SHA256:xOJZQtpZJ7gkH9X3WosWdBKbNxz/asHsMEMFiRgLmJM
+2026-03-03T09:12:11.706343+07:00 app-5 sshd-session[643123]: pam_unix(sshd:session): session opened for user ops(uid=1103) by ops
+2026-03-03T09:12:51.703350+07:00 app-5 sudo[643156]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/systemctl status booking
+2026-03-03T09:12:51.711071+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-03T09:12:52.403083+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-03T09:15:01.820515+07:00 app-5 CRON[661312]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T09:15:01.832515+07:00 app-5 CRON[661312]: pam_unix(cron:session): session closed for user root
+2026-03-03T09:15:31.703364+07:00 app-5 sudo[661354]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u booking -n 200
+2026-03-03T09:15:31.711072+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-03T09:15:32.403106+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-03T09:17:01.825968+07:00 app-5 CRON[661356]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T09:17:01.837968+07:00 app-5 CRON[661356]: pam_unix(cron:session): session closed for user root
+2026-03-03T09:25:01.845573+07:00 app-5 CRON[679510]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T09:25:01.857573+07:00 app-5 CRON[679510]: pam_unix(cron:session): session closed for user root
+2026-03-03T09:26:11.703029+07:00 app-5 sshd-session[643123]: pam_unix(sshd:session): session closed for user ops
+2026-03-03T09:35:01.863935+07:00 app-5 CRON[697688]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T09:35:01.875935+07:00 app-5 CRON[697688]: pam_unix(cron:session): session closed for user root
+2026-03-03T09:45:01.872392+07:00 app-5 CRON[715939]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T09:45:01.884392+07:00 app-5 CRON[715939]: pam_unix(cron:session): session closed for user root
+2026-03-03T09:55:01.886998+07:00 app-5 CRON[734161]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T09:55:01.898998+07:00 app-5 CRON[734161]: pam_unix(cron:session): session closed for user root
+2026-03-03T10:05:01.892651+07:00 app-5 CRON[752496]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T10:05:01.904651+07:00 app-5 CRON[752496]: pam_unix(cron:session): session closed for user root
+2026-03-03T10:05:18.735166+07:00 app-5 sshd-session[752500]: Accepted publickey for deploy from 10.20.9.50 port 40142 ssh2: ED25519 SHA256:VZRaOdL/iLK2rYiFF73+Dhl028RcUp6kfa9Eg86V59c
+2026-03-03T10:05:18.738257+07:00 app-5 sshd-session[752500]: pam_unix(sshd:session): session opened for user deploy(uid=1102) by deploy
+2026-03-03T10:05:38.735089+07:00 app-5 sudo[752499]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/rsync -a /srv/release/ /srv/booking/
+2026-03-03T10:05:38.743034+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-03T10:05:39.435329+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-03T10:06:53.735262+07:00 app-5 sudo[752504]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart booking
+2026-03-03T10:06:53.743183+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-03T10:06:54.435300+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-03T10:11:18.735355+07:00 app-5 sshd-session[752500]: pam_unix(sshd:session): session closed for user deploy
+2026-03-03T10:15:01.900902+07:00 app-5 CRON[770704]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T10:15:01.912902+07:00 app-5 CRON[770704]: pam_unix(cron:session): session closed for user root
+2026-03-03T10:17:01.912471+07:00 app-5 CRON[788790]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T10:17:01.924471+07:00 app-5 CRON[788790]: pam_unix(cron:session): session closed for user root
+2026-03-03T10:25:01.920916+07:00 app-5 CRON[788966]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T10:25:01.932916+07:00 app-5 CRON[788966]: pam_unix(cron:session): session closed for user root
+2026-03-03T10:35:01.928624+07:00 app-5 CRON[812986]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T10:35:01.940624+07:00 app-5 CRON[812986]: pam_unix(cron:session): session closed for user root
+2026-03-03T10:45:01.945159+07:00 app-5 CRON[843535]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T10:45:01.957159+07:00 app-5 CRON[843535]: pam_unix(cron:session): session closed for user root
+2026-03-03T10:55:01.955448+07:00 app-5 CRON[861922]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T10:55:01.967448+07:00 app-5 CRON[861922]: pam_unix(cron:session): session closed for user root
+2026-03-03T11:05:01.965263+07:00 app-5 CRON[880287]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T11:05:01.977263+07:00 app-5 CRON[880287]: pam_unix(cron:session): session closed for user root
+2026-03-03T11:15:01.975600+07:00 app-5 CRON[898564]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T11:15:01.987600+07:00 app-5 CRON[898564]: pam_unix(cron:session): session closed for user root
+2026-03-03T11:17:01.985630+07:00 app-5 CRON[898590]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T11:17:01.997630+07:00 app-5 CRON[898590]: pam_unix(cron:session): session closed for user root
+2026-03-03T11:25:01.996746+07:00 app-5 CRON[916779]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T11:25:02.008746+07:00 app-5 CRON[916779]: pam_unix(cron:session): session closed for user root
+2026-03-03T11:35:02.004335+07:00 app-5 CRON[935016]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T11:35:02.016335+07:00 app-5 CRON[935016]: pam_unix(cron:session): session closed for user root
+2026-03-03T11:45:01.014825+07:00 app-5 CRON[953322]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T11:45:01.026825+07:00 app-5 CRON[953322]: pam_unix(cron:session): session closed for user root
+2026-03-03T11:55:01.022470+07:00 app-5 CRON[971567]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T11:55:01.034470+07:00 app-5 CRON[971567]: pam_unix(cron:session): session closed for user root
+2026-03-03T12:05:01.064597+07:00 app-5 CRON[989947]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T12:05:01.076597+07:00 app-5 CRON[989947]: pam_unix(cron:session): session closed for user root
+2026-03-03T12:15:01.050368+07:00 app-5 CRON[1008182]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T12:15:01.062368+07:00 app-5 CRON[1008182]: pam_unix(cron:session): session closed for user root
+2026-03-03T12:17:01.054296+07:00 app-5 CRON[1026283]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T12:17:01.066296+07:00 app-5 CRON[1026283]: pam_unix(cron:session): session closed for user root
+2026-03-03T12:25:01.083926+07:00 app-5 CRON[1026468]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T12:25:01.095926+07:00 app-5 CRON[1026468]: pam_unix(cron:session): session closed for user root
+2026-03-03T12:35:01.095026+07:00 app-5 CRON[1062824]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T12:35:01.107026+07:00 app-5 CRON[1062824]: pam_unix(cron:session): session closed for user root
+2026-03-03T12:45:01.103987+07:00 app-5 CRON[1081143]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T12:45:01.115987+07:00 app-5 CRON[1081143]: pam_unix(cron:session): session closed for user root
+2026-03-03T12:55:01.114295+07:00 app-5 CRON[1099530]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T12:55:01.126295+07:00 app-5 CRON[1099530]: pam_unix(cron:session): session closed for user root
+2026-03-03T13:00:11.832146+07:00 app-5 sshd-session[1099535]: Accepted publickey for ops from 10.20.5.12 port 44573 ssh2: ED25519 SHA256:xOJZQtpZJ7gkH9X3WosWdBKbNxz/asHsMEMFiRgLmJM
+2026-03-03T13:00:11.835010+07:00 app-5 sshd-session[1099535]: pam_unix(sshd:session): session opened for user ops(uid=1103) by ops
+2026-03-03T13:00:51.832349+07:00 app-5 sudo[1099541]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/systemctl status booking
+2026-03-03T13:00:51.840361+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-03T13:00:52.532127+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-03T13:03:31.832283+07:00 app-5 sudo[1099570]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u booking -n 200
+2026-03-03T13:03:31.840301+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-03T13:03:32.532303+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-03T13:05:01.119257+07:00 app-5 CRON[1117937]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T13:05:01.131257+07:00 app-5 CRON[1117937]: pam_unix(cron:session): session closed for user root
+2026-03-03T13:14:11.832337+07:00 app-5 sshd-session[1099535]: pam_unix(sshd:session): session closed for user ops
+2026-03-03T13:15:01.127713+07:00 app-5 CRON[1136282]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T13:15:01.139713+07:00 app-5 CRON[1136282]: pam_unix(cron:session): session closed for user root
+2026-03-03T13:17:01.137639+07:00 app-5 CRON[1136325]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T13:17:01.149639+07:00 app-5 CRON[1136325]: pam_unix(cron:session): session closed for user root
+2026-03-03T13:25:01.155715+07:00 app-5 CRON[1154563]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T13:25:01.167715+07:00 app-5 CRON[1154563]: pam_unix(cron:session): session closed for user root
+2026-03-03T13:35:01.163206+07:00 app-5 CRON[1172931]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T13:35:01.175206+07:00 app-5 CRON[1172931]: pam_unix(cron:session): session closed for user root
+2026-03-03T13:45:01.173091+07:00 app-5 CRON[1191197]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T13:45:01.185091+07:00 app-5 CRON[1191197]: pam_unix(cron:session): session closed for user root
+2026-03-03T13:55:01.184973+07:00 app-5 CRON[1209500]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T13:55:01.196973+07:00 app-5 CRON[1209500]: pam_unix(cron:session): session closed for user root
+2026-03-03T14:05:01.192064+07:00 app-5 CRON[1227927]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T14:05:01.204064+07:00 app-5 CRON[1227927]: pam_unix(cron:session): session closed for user root
+2026-03-03T14:06:20.821271+07:00 app-5 sshd-session[1227950]: Accepted publickey for ops from 10.20.5.12 port 47535 ssh2: ED25519 SHA256:xOJZQtpZJ7gkH9X3WosWdBKbNxz/asHsMEMFiRgLmJM
+2026-03-03T14:06:20.824371+07:00 app-5 sshd-session[1227950]: pam_unix(sshd:session): session opened for user ops(uid=1103) by ops
+2026-03-03T14:08:01.821021+07:00 app-5 sudo[1227948]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/install -m 644 /tmp/backup-check /etc/cron.d/backup-check
+2026-03-03T14:08:01.829184+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-03T14:08:02.521290+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-03T14:15:01.213147+07:00 app-5 CRON[1246271]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T14:15:01.225147+07:00 app-5 CRON[1246271]: pam_unix(cron:session): session closed for user root
+2026-03-03T14:15:20.821019+07:00 app-5 sshd-session[1227950]: pam_unix(sshd:session): session closed for user ops
+2026-03-03T14:17:01.222773+07:00 app-5 CRON[1264347]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T14:17:01.234773+07:00 app-5 CRON[1264347]: pam_unix(cron:session): session closed for user root
+2026-03-03T14:25:01.237628+07:00 app-5 CRON[1282588]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T14:25:01.249628+07:00 app-5 CRON[1282588]: pam_unix(cron:session): session closed for user root
+2026-03-03T14:35:01.247774+07:00 app-5 CRON[1300878]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T14:35:01.259774+07:00 app-5 CRON[1300878]: pam_unix(cron:session): session closed for user root
+2026-03-03T14:45:01.285008+07:00 app-5 CRON[1319249]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T14:45:01.297008+07:00 app-5 CRON[1319249]: pam_unix(cron:session): session closed for user root
+2026-03-03T14:55:01.311499+07:00 app-5 CRON[1337592]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T14:55:01.323499+07:00 app-5 CRON[1337592]: pam_unix(cron:session): session closed for user root
+2026-03-03T15:00:01.038066+07:00 app-5 CRON[1337604]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T15:00:01.641066+07:00 app-5 CRON[1337604]: pam_unix(cron:session): session closed for user root
+2026-03-03T15:05:01.322200+07:00 app-5 CRON[1355957]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T15:05:01.334200+07:00 app-5 CRON[1355957]: pam_unix(cron:session): session closed for user root
+2026-03-03T15:15:01.336144+07:00 app-5 CRON[1374365]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T15:15:01.348144+07:00 app-5 CRON[1374365]: pam_unix(cron:session): session closed for user root
+2026-03-03T15:17:01.340784+07:00 app-5 CRON[1374447]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T15:17:01.352784+07:00 app-5 CRON[1374447]: pam_unix(cron:session): session closed for user root
+2026-03-03T15:25:01.373086+07:00 app-5 CRON[1392750]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T15:25:01.385086+07:00 app-5 CRON[1392750]: pam_unix(cron:session): session closed for user root
+2026-03-03T15:35:01.373563+07:00 app-5 CRON[1411035]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T15:35:01.385563+07:00 app-5 CRON[1411035]: pam_unix(cron:session): session closed for user root
+2026-03-03T15:40:13.330241+07:00 app-5 sshd-session[1411081]: Accepted publickey for deploy from 10.20.9.50 port 34685 ssh2: ED25519 SHA256:VZRaOdL/iLK2rYiFF73+Dhl028RcUp6kfa9Eg86V59c
+2026-03-03T15:40:13.333182+07:00 app-5 sshd-session[1411081]: pam_unix(sshd:session): session opened for user deploy(uid=1102) by deploy
+2026-03-03T15:40:33.330377+07:00 app-5 sudo[1411079]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/rsync -a /srv/release/ /srv/booking/
+2026-03-03T15:40:33.338398+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-03T15:40:34.030035+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-03T15:41:48.330145+07:00 app-5 sudo[1411049]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart booking
+2026-03-03T15:41:48.338290+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-03T15:41:49.030190+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-03T15:45:01.382535+07:00 app-5 CRON[1429376]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T15:45:01.394535+07:00 app-5 CRON[1429376]: pam_unix(cron:session): session closed for user root
+2026-03-03T15:46:13.330323+07:00 app-5 sshd-session[1411081]: pam_unix(sshd:session): session closed for user deploy
+2026-03-03T15:55:01.396367+07:00 app-5 CRON[1447711]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T15:55:01.408367+07:00 app-5 CRON[1447711]: pam_unix(cron:session): session closed for user root
+2026-03-03T16:00:01.061041+07:00 app-5 CRON[1447751]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T16:00:01.664378+07:00 app-5 CRON[1447751]: pam_unix(cron:session): session closed for user root
+2026-03-03T16:05:01.404653+07:00 app-5 CRON[1467815]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T16:05:01.416653+07:00 app-5 CRON[1467815]: pam_unix(cron:session): session closed for user root
+2026-03-03T16:15:01.416561+07:00 app-5 CRON[1504282]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T16:15:01.428561+07:00 app-5 CRON[1504282]: pam_unix(cron:session): session closed for user root
+2026-03-03T16:17:01.420201+07:00 app-5 CRON[1504339]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T16:17:01.432201+07:00 app-5 CRON[1504339]: pam_unix(cron:session): session closed for user root
+2026-03-03T16:25:01.430583+07:00 app-5 CRON[1522595]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T16:25:01.442583+07:00 app-5 CRON[1522595]: pam_unix(cron:session): session closed for user root
+2026-03-03T16:35:01.440595+07:00 app-5 CRON[1540821]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T16:35:01.452595+07:00 app-5 CRON[1540821]: pam_unix(cron:session): session closed for user root
+2026-03-03T16:45:01.451574+07:00 app-5 CRON[1559261]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T16:45:01.463574+07:00 app-5 CRON[1559261]: pam_unix(cron:session): session closed for user root
+2026-03-03T16:55:01.459223+07:00 app-5 CRON[1577643]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T16:55:01.471223+07:00 app-5 CRON[1577643]: pam_unix(cron:session): session closed for user root
+2026-03-03T17:00:01.047320+07:00 app-5 CRON[1577678]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T17:00:01.650029+07:00 app-5 CRON[1577678]: pam_unix(cron:session): session closed for user root
+2026-03-03T17:05:01.469800+07:00 app-5 CRON[1596356]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T17:05:01.481800+07:00 app-5 CRON[1596356]: pam_unix(cron:session): session closed for user root
+2026-03-03T17:15:01.480524+07:00 app-5 CRON[1614737]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T17:15:01.492524+07:00 app-5 CRON[1614737]: pam_unix(cron:session): session closed for user root
+2026-03-03T17:17:01.491566+07:00 app-5 CRON[1614766]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T17:17:01.503566+07:00 app-5 CRON[1614766]: pam_unix(cron:session): session closed for user root
+2026-03-03T17:25:01.504057+07:00 app-5 CRON[1632959]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T17:25:01.516057+07:00 app-5 CRON[1632959]: pam_unix(cron:session): session closed for user root
+2026-03-03T17:35:01.513239+07:00 app-5 CRON[1651271]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T17:35:01.525239+07:00 app-5 CRON[1651271]: pam_unix(cron:session): session closed for user root
+2026-03-03T17:41:11.326021+07:00 app-5 sshd-session[1651289]: Accepted publickey for ops from 10.20.5.12 port 34121 ssh2: ED25519 SHA256:xOJZQtpZJ7gkH9X3WosWdBKbNxz/asHsMEMFiRgLmJM
+2026-03-03T17:41:11.329370+07:00 app-5 sshd-session[1651289]: pam_unix(sshd:session): session opened for user ops(uid=1103) by ops
+2026-03-03T17:41:51.326042+07:00 app-5 sudo[1651324]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/systemctl status booking
+2026-03-03T17:41:51.334210+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-03T17:41:52.026075+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-03T17:44:31.326071+07:00 app-5 sudo[1651277]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u booking -n 200
+2026-03-03T17:44:31.334290+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-03T17:44:32.026298+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-03T17:45:01.522524+07:00 app-5 CRON[1669540]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T17:45:01.534524+07:00 app-5 CRON[1669540]: pam_unix(cron:session): session closed for user root
+2026-03-03T17:55:01.534020+07:00 app-5 CRON[1687881]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T17:55:01.546020+07:00 app-5 CRON[1687881]: pam_unix(cron:session): session closed for user root
+2026-03-03T17:55:11.326276+07:00 app-5 sshd-session[1651289]: pam_unix(sshd:session): session closed for user ops
+2026-03-03T18:00:01.069340+07:00 app-5 CRON[1687929]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T18:00:01.672281+07:00 app-5 CRON[1687929]: pam_unix(cron:session): session closed for user root
+2026-03-03T18:05:01.547376+07:00 app-5 CRON[1724165]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T18:05:01.559376+07:00 app-5 CRON[1724165]: pam_unix(cron:session): session closed for user root
+2026-03-03T18:15:01.556528+07:00 app-5 CRON[1742521]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T18:15:01.568528+07:00 app-5 CRON[1742521]: pam_unix(cron:session): session closed for user root
+2026-03-03T18:17:01.569792+07:00 app-5 CRON[1742550]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T18:17:01.581792+07:00 app-5 CRON[1742550]: pam_unix(cron:session): session closed for user root
+2026-03-03T18:25:01.580204+07:00 app-5 CRON[1760752]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T18:25:01.592204+07:00 app-5 CRON[1760752]: pam_unix(cron:session): session closed for user root
+2026-03-03T18:35:01.592914+07:00 app-5 CRON[1778951]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T18:35:01.604914+07:00 app-5 CRON[1778951]: pam_unix(cron:session): session closed for user root
+2026-03-03T18:45:01.598769+07:00 app-5 CRON[1797364]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T18:45:01.610769+07:00 app-5 CRON[1797364]: pam_unix(cron:session): session closed for user root
+2026-03-03T18:55:01.606769+07:00 app-5 CRON[1815677]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T18:55:01.618769+07:00 app-5 CRON[1815677]: pam_unix(cron:session): session closed for user root
+2026-03-03T19:00:01.079195+07:00 app-5 CRON[1815718]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T19:00:01.682000+07:00 app-5 CRON[1815718]: pam_unix(cron:session): session closed for user root
+2026-03-03T19:05:01.618832+07:00 app-5 CRON[1834028]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T19:05:01.630832+07:00 app-5 CRON[1834028]: pam_unix(cron:session): session closed for user root
+2026-03-03T19:15:01.630409+07:00 app-5 CRON[1852624]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T19:15:01.642409+07:00 app-5 CRON[1852624]: pam_unix(cron:session): session closed for user root
+2026-03-03T19:17:01.634987+07:00 app-5 CRON[1852669]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T19:17:01.646987+07:00 app-5 CRON[1852669]: pam_unix(cron:session): session closed for user root
+2026-03-03T19:25:01.647021+07:00 app-5 CRON[1870848]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T19:25:01.659021+07:00 app-5 CRON[1870848]: pam_unix(cron:session): session closed for user root
+2026-03-03T19:35:01.658904+07:00 app-5 CRON[1889125]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T19:35:01.670904+07:00 app-5 CRON[1889125]: pam_unix(cron:session): session closed for user root
+2026-03-03T19:45:01.665713+07:00 app-5 CRON[1907359]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T19:45:01.677713+07:00 app-5 CRON[1907359]: pam_unix(cron:session): session closed for user root
+2026-03-03T19:55:01.678779+07:00 app-5 CRON[1932587]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T19:55:01.690779+07:00 app-5 CRON[1932587]: pam_unix(cron:session): session closed for user root
+2026-03-03T20:00:01.002279+07:00 app-5 CRON[1932639]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T20:00:01.605396+07:00 app-5 CRON[1932639]: pam_unix(cron:session): session closed for user root
+2026-03-03T20:05:01.687601+07:00 app-5 CRON[1961916]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T20:05:01.699601+07:00 app-5 CRON[1961916]: pam_unix(cron:session): session closed for user root
+2026-03-03T20:15:01.695852+07:00 app-5 CRON[1980320]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T20:15:01.707852+07:00 app-5 CRON[1980320]: pam_unix(cron:session): session closed for user root
+2026-03-03T20:17:01.703260+07:00 app-5 CRON[1980373]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T20:17:01.715260+07:00 app-5 CRON[1980373]: pam_unix(cron:session): session closed for user root
+2026-03-03T20:25:01.715758+07:00 app-5 CRON[1998621]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T20:25:01.727758+07:00 app-5 CRON[1998621]: pam_unix(cron:session): session closed for user root
+2026-03-03T20:35:01.729716+07:00 app-5 CRON[2016832]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T20:35:01.741716+07:00 app-5 CRON[2016832]: pam_unix(cron:session): session closed for user root
+2026-03-03T20:45:01.740393+07:00 app-5 CRON[2035052]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T20:45:01.752209+07:00 app-5 CRON[2035052]: pam_unix(cron:session): session closed for user root
+2026-03-03T20:55:01.752384+07:00 app-5 CRON[2053282]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T20:55:01.764384+07:00 app-5 CRON[2053282]: pam_unix(cron:session): session closed for user root
+2026-03-03T21:00:01.074066+07:00 app-5 CRON[2053324]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T21:00:01.677111+07:00 app-5 CRON[2053324]: pam_unix(cron:session): session closed for user root
+2026-03-03T21:05:01.762947+07:00 app-5 CRON[2071544]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T21:05:01.774947+07:00 app-5 CRON[2071544]: pam_unix(cron:session): session closed for user root
+2026-03-03T21:15:01.775606+07:00 app-5 CRON[2089965]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T21:15:01.787606+07:00 app-5 CRON[2089965]: pam_unix(cron:session): session closed for user root
+2026-03-03T21:17:01.784841+07:00 app-5 CRON[2090009]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T21:17:01.796841+07:00 app-5 CRON[2090009]: pam_unix(cron:session): session closed for user root
+2026-03-03T21:25:01.794247+07:00 app-5 CRON[2108279]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T21:25:01.806247+07:00 app-5 CRON[2108279]: pam_unix(cron:session): session closed for user root
+2026-03-03T21:35:01.802311+07:00 app-5 CRON[2126513]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T21:35:01.814311+07:00 app-5 CRON[2126513]: pam_unix(cron:session): session closed for user root
+2026-03-03T21:45:01.821538+07:00 app-5 CRON[2144908]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T21:45:01.833538+07:00 app-5 CRON[2144908]: pam_unix(cron:session): session closed for user root
+2026-03-03T21:55:01.834138+07:00 app-5 CRON[2181298]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T21:55:01.846138+07:00 app-5 CRON[2181298]: pam_unix(cron:session): session closed for user root
+2026-03-03T22:00:01.049323+07:00 app-5 CRON[2181331]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T22:00:01.652042+07:00 app-5 CRON[2181331]: pam_unix(cron:session): session closed for user root
+2026-03-03T22:05:01.840435+07:00 app-5 CRON[2199584]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T22:05:01.852435+07:00 app-5 CRON[2199584]: pam_unix(cron:session): session closed for user root
+2026-03-03T22:15:01.853468+07:00 app-5 CRON[2217978]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T22:15:01.865468+07:00 app-5 CRON[2217978]: pam_unix(cron:session): session closed for user root
+2026-03-03T22:17:01.858575+07:00 app-5 CRON[2218006]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T22:17:01.870575+07:00 app-5 CRON[2218006]: pam_unix(cron:session): session closed for user root
+2026-03-03T22:25:01.870170+07:00 app-5 CRON[2236234]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T22:25:01.882170+07:00 app-5 CRON[2236234]: pam_unix(cron:session): session closed for user root
+2026-03-03T22:35:01.877723+07:00 app-5 CRON[2254520]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T22:35:01.889723+07:00 app-5 CRON[2254520]: pam_unix(cron:session): session closed for user root
+2026-03-03T22:45:01.887146+07:00 app-5 CRON[2272851]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T22:45:01.899146+07:00 app-5 CRON[2272851]: pam_unix(cron:session): session closed for user root
+2026-03-03T22:55:01.897825+07:00 app-5 CRON[2291096]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T22:55:01.909825+07:00 app-5 CRON[2291096]: pam_unix(cron:session): session closed for user root
+2026-03-03T23:00:01.082036+07:00 app-5 CRON[2291108]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T23:00:01.685292+07:00 app-5 CRON[2291108]: pam_unix(cron:session): session closed for user root
+2026-03-03T23:05:01.910056+07:00 app-5 CRON[2309304]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T23:05:01.922056+07:00 app-5 CRON[2309304]: pam_unix(cron:session): session closed for user root
+2026-03-03T23:15:01.937081+07:00 app-5 CRON[2327612]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T23:15:01.949081+07:00 app-5 CRON[2327612]: pam_unix(cron:session): session closed for user root
+2026-03-03T23:17:01.953412+07:00 app-5 CRON[2342646]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T23:17:01.965412+07:00 app-5 CRON[2342646]: pam_unix(cron:session): session closed for user root
+2026-03-03T23:25:01.966290+07:00 app-5 CRON[2345874]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T23:25:01.978290+07:00 app-5 CRON[2345874]: pam_unix(cron:session): session closed for user root
+2026-03-03T23:35:01.974003+07:00 app-5 CRON[2364148]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T23:35:01.986003+07:00 app-5 CRON[2364148]: pam_unix(cron:session): session closed for user root
+2026-03-03T23:45:01.983013+07:00 app-5 CRON[2400447]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T23:45:01.995013+07:00 app-5 CRON[2400447]: pam_unix(cron:session): session closed for user root
+2026-03-03T23:55:01.993724+07:00 app-5 CRON[2418705]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T23:55:02.005724+07:00 app-5 CRON[2418705]: pam_unix(cron:session): session closed for user root
+2026-03-03T23:59:02.004751+07:00 app-5 CRON[2418764]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-03T23:59:02.016751+07:00 app-5 CRON[2418764]: pam_unix(cron:session): session closed for user root
+2026-03-04T00:00:01.004130+07:00 app-5 CRON[2418804]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T00:00:01.607104+07:00 app-5 CRON[2418804]: pam_unix(cron:session): session closed for user root
+2026-03-04T00:05:01.018144+07:00 app-5 CRON[2436923]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T00:05:01.030144+07:00 app-5 CRON[2436923]: pam_unix(cron:session): session closed for user root
+2026-03-04T00:15:01.023885+07:00 app-5 CRON[2455199]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T00:15:01.035885+07:00 app-5 CRON[2455199]: pam_unix(cron:session): session closed for user root
+2026-03-04T00:17:01.032826+07:00 app-5 CRON[2455242]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T00:17:01.044826+07:00 app-5 CRON[2455242]: pam_unix(cron:session): session closed for user root
+2026-03-04T00:25:01.042174+07:00 app-5 CRON[2473419]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T00:25:01.054174+07:00 app-5 CRON[2473419]: pam_unix(cron:session): session closed for user root
+2026-03-04T00:35:01.059548+07:00 app-5 CRON[2491589]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T00:35:01.071548+07:00 app-5 CRON[2491589]: pam_unix(cron:session): session closed for user root
+2026-03-04T00:45:01.067398+07:00 app-5 CRON[2509794]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T00:45:01.079398+07:00 app-5 CRON[2509794]: pam_unix(cron:session): session closed for user root
+2026-03-04T00:55:01.078415+07:00 app-5 CRON[2528032]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T00:55:01.090415+07:00 app-5 CRON[2528032]: pam_unix(cron:session): session closed for user root
+2026-03-04T01:00:01.015164+07:00 app-5 CRON[2528074]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T01:00:01.618099+07:00 app-5 CRON[2528074]: pam_unix(cron:session): session closed for user root
+2026-03-04T01:05:01.083655+07:00 app-5 CRON[2546352]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T01:05:01.095655+07:00 app-5 CRON[2546352]: pam_unix(cron:session): session closed for user root
+2026-03-04T01:15:01.091246+07:00 app-5 CRON[2564777]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T01:15:01.103246+07:00 app-5 CRON[2564777]: pam_unix(cron:session): session closed for user root
+2026-03-04T01:17:01.099035+07:00 app-5 CRON[2582894]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T01:17:01.111035+07:00 app-5 CRON[2582894]: pam_unix(cron:session): session closed for user root
+2026-03-04T01:25:01.114235+07:00 app-5 CRON[2583020]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T01:25:01.126235+07:00 app-5 CRON[2583020]: pam_unix(cron:session): session closed for user root
+2026-03-04T01:35:01.120362+07:00 app-5 CRON[2619334]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T01:35:01.132362+07:00 app-5 CRON[2619334]: pam_unix(cron:session): session closed for user root
+2026-03-04T01:45:01.130585+07:00 app-5 CRON[2637538]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T01:45:01.142585+07:00 app-5 CRON[2637538]: pam_unix(cron:session): session closed for user root
+2026-03-04T01:55:01.140196+07:00 app-5 CRON[2655713]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T01:55:01.152196+07:00 app-5 CRON[2655713]: pam_unix(cron:session): session closed for user root
+2026-03-04T02:00:01.074002+07:00 app-5 CRON[2655723]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T02:00:01.677082+07:00 app-5 CRON[2655723]: pam_unix(cron:session): session closed for user root
+2026-03-04T02:05:01.146448+07:00 app-5 CRON[2673863]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T02:05:01.158448+07:00 app-5 CRON[2673863]: pam_unix(cron:session): session closed for user root
+2026-03-04T02:15:01.157700+07:00 app-5 CRON[2692097]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T02:15:01.169700+07:00 app-5 CRON[2692097]: pam_unix(cron:session): session closed for user root
+2026-03-04T02:17:01.163335+07:00 app-5 CRON[2692116]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T02:17:01.175335+07:00 app-5 CRON[2692116]: pam_unix(cron:session): session closed for user root
+2026-03-04T02:25:01.175610+07:00 app-5 CRON[2710255]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T02:25:01.187610+07:00 app-5 CRON[2710255]: pam_unix(cron:session): session closed for user root
+2026-03-04T02:35:01.180754+07:00 app-5 CRON[2728428]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T02:35:01.192754+07:00 app-5 CRON[2728428]: pam_unix(cron:session): session closed for user root
+2026-03-04T02:45:01.189704+07:00 app-5 CRON[2746603]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T02:45:01.201704+07:00 app-5 CRON[2746603]: pam_unix(cron:session): session closed for user root
+2026-03-04T02:55:01.198345+07:00 app-5 CRON[2764772]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T02:55:01.210345+07:00 app-5 CRON[2764772]: pam_unix(cron:session): session closed for user root
+2026-03-04T03:00:01.005218+07:00 app-5 CRON[2764786]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T03:00:01.608260+07:00 app-5 CRON[2764786]: pam_unix(cron:session): session closed for user root
+2026-03-04T03:05:01.207957+07:00 app-5 CRON[2782945]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T03:05:01.219957+07:00 app-5 CRON[2782945]: pam_unix(cron:session): session closed for user root
+2026-03-04T03:15:01.226874+07:00 app-5 CRON[2801221]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T03:15:01.238874+07:00 app-5 CRON[2801221]: pam_unix(cron:session): session closed for user root
+2026-03-04T03:17:01.232549+07:00 app-5 CRON[2819319]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T03:17:01.244549+07:00 app-5 CRON[2819319]: pam_unix(cron:session): session closed for user root
+2026-03-04T03:25:01.244373+07:00 app-5 CRON[2837460]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T03:25:01.256373+07:00 app-5 CRON[2837460]: pam_unix(cron:session): session closed for user root
+2026-03-04T03:35:01.249661+07:00 app-5 CRON[2855611]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T03:35:01.261661+07:00 app-5 CRON[2855611]: pam_unix(cron:session): session closed for user root
+2026-03-04T03:45:01.258454+07:00 app-5 CRON[2873766]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T03:45:01.270454+07:00 app-5 CRON[2873766]: pam_unix(cron:session): session closed for user root
+2026-03-04T03:55:01.267392+07:00 app-5 CRON[2891922]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T03:55:01.279392+07:00 app-5 CRON[2891922]: pam_unix(cron:session): session closed for user root
+2026-03-04T04:00:01.038370+07:00 app-5 CRON[2891973]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T04:00:01.641212+07:00 app-5 CRON[2891973]: pam_unix(cron:session): session closed for user root
+2026-03-04T04:05:01.421683+07:00 app-5 CRON[43051]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T04:05:01.433683+07:00 app-5 CRON[43051]: pam_unix(cron:session): session closed for user root
+2026-03-04T04:15:01.499625+07:00 app-5 CRON[61255]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T04:15:01.511625+07:00 app-5 CRON[61255]: pam_unix(cron:session): session closed for user root
+2026-03-04T04:17:01.505483+07:00 app-5 CRON[61297]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T04:17:01.517483+07:00 app-5 CRON[61297]: pam_unix(cron:session): session closed for user root
+2026-03-04T04:25:01.518824+07:00 app-5 CRON[79455]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T04:25:01.530824+07:00 app-5 CRON[79455]: pam_unix(cron:session): session closed for user root
+2026-03-04T04:35:01.533277+07:00 app-5 CRON[97722]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T04:35:01.545277+07:00 app-5 CRON[97722]: pam_unix(cron:session): session closed for user root
+2026-03-04T04:45:01.542739+07:00 app-5 CRON[116118]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T04:45:01.554739+07:00 app-5 CRON[116118]: pam_unix(cron:session): session closed for user root
+2026-03-04T04:55:01.551225+07:00 app-5 CRON[134516]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T04:55:01.563225+07:00 app-5 CRON[134516]: pam_unix(cron:session): session closed for user root
+2026-03-04T05:00:01.018387+07:00 app-5 CRON[134574]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T05:00:01.621225+07:00 app-5 CRON[134574]: pam_unix(cron:session): session closed for user root
+2026-03-04T05:05:01.560811+07:00 app-5 CRON[152742]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T05:05:01.572811+07:00 app-5 CRON[152742]: pam_unix(cron:session): session closed for user root
+2026-03-04T05:15:01.569586+07:00 app-5 CRON[188976]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T05:15:01.581586+07:00 app-5 CRON[188976]: pam_unix(cron:session): session closed for user root
+2026-03-04T05:17:01.577500+07:00 app-5 CRON[189031]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T05:17:01.589500+07:00 app-5 CRON[189031]: pam_unix(cron:session): session closed for user root
+2026-03-04T05:25:01.588902+07:00 app-5 CRON[207170]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T05:25:01.600902+07:00 app-5 CRON[207170]: pam_unix(cron:session): session closed for user root
+2026-03-04T05:35:01.595547+07:00 app-5 CRON[225343]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T05:35:01.607547+07:00 app-5 CRON[225343]: pam_unix(cron:session): session closed for user root
+2026-03-04T05:45:01.603944+07:00 app-5 CRON[243548]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T05:45:01.615944+07:00 app-5 CRON[243548]: pam_unix(cron:session): session closed for user root
+2026-03-04T05:55:01.612978+07:00 app-5 CRON[261712]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T05:55:01.624978+07:00 app-5 CRON[261712]: pam_unix(cron:session): session closed for user root
+2026-03-04T06:00:01.069056+07:00 app-5 CRON[261742]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T06:00:01.672326+07:00 app-5 CRON[261742]: pam_unix(cron:session): session closed for user root
+2026-03-04T06:05:01.621542+07:00 app-5 CRON[279953]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T06:05:01.633542+07:00 app-5 CRON[279953]: pam_unix(cron:session): session closed for user root
+2026-03-04T06:15:01.630360+07:00 app-5 CRON[298109]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T06:15:01.642360+07:00 app-5 CRON[298109]: pam_unix(cron:session): session closed for user root
+2026-03-04T06:17:01.639889+07:00 app-5 CRON[298128]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T06:17:01.651889+07:00 app-5 CRON[298128]: pam_unix(cron:session): session closed for user root
+2026-03-04T06:25:01.681790+07:00 app-5 CRON[316273]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T06:25:01.693790+07:00 app-5 CRON[316273]: pam_unix(cron:session): session closed for user root
+2026-03-04T06:35:01.747349+07:00 app-5 CRON[334542]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T06:35:01.759349+07:00 app-5 CRON[334542]: pam_unix(cron:session): session closed for user root
+2026-03-04T06:45:01.757352+07:00 app-5 CRON[352738]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T06:45:01.769352+07:00 app-5 CRON[352738]: pam_unix(cron:session): session closed for user root
+2026-03-04T06:55:01.767080+07:00 app-5 CRON[371036]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T06:55:01.779080+07:00 app-5 CRON[371036]: pam_unix(cron:session): session closed for user root
+2026-03-04T07:00:01.016008+07:00 app-5 CRON[371040]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T07:00:01.619335+07:00 app-5 CRON[371040]: pam_unix(cron:session): session closed for user root
+2026-03-04T07:05:01.777993+07:00 app-5 CRON[407449]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T07:05:01.789993+07:00 app-5 CRON[407449]: pam_unix(cron:session): session closed for user root
+2026-03-04T07:15:01.784300+07:00 app-5 CRON[425753]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T07:15:01.796300+07:00 app-5 CRON[425753]: pam_unix(cron:session): session closed for user root
+2026-03-04T07:17:01.794248+07:00 app-5 CRON[425802]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T07:17:01.806248+07:00 app-5 CRON[425802]: pam_unix(cron:session): session closed for user root
+2026-03-04T07:25:01.803720+07:00 app-5 CRON[444014]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T07:25:01.815720+07:00 app-5 CRON[444014]: pam_unix(cron:session): session closed for user root
+2026-03-04T07:35:01.811482+07:00 app-5 CRON[462200]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T07:35:01.823482+07:00 app-5 CRON[462200]: pam_unix(cron:session): session closed for user root
+2026-03-04T07:45:01.820103+07:00 app-5 CRON[480387]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T07:45:01.832103+07:00 app-5 CRON[480387]: pam_unix(cron:session): session closed for user root
+2026-03-04T07:55:01.847033+07:00 app-5 CRON[498622]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T07:55:01.859033+07:00 app-5 CRON[498622]: pam_unix(cron:session): session closed for user root
+2026-03-04T08:00:01.029379+07:00 app-5 CRON[498638]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T08:00:01.632138+07:00 app-5 CRON[498638]: pam_unix(cron:session): session closed for user root
+2026-03-04T08:05:01.858214+07:00 app-5 CRON[516912]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T08:05:01.870214+07:00 app-5 CRON[516912]: pam_unix(cron:session): session closed for user root
+2026-03-04T08:15:01.867274+07:00 app-5 CRON[535193]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T08:15:01.879274+07:00 app-5 CRON[535193]: pam_unix(cron:session): session closed for user root
+2026-03-04T08:17:01.870820+07:00 app-5 CRON[535236]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T08:17:01.882820+07:00 app-5 CRON[535236]: pam_unix(cron:session): session closed for user root
+2026-03-04T08:25:01.885353+07:00 app-5 CRON[553404]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T08:25:01.897353+07:00 app-5 CRON[553404]: pam_unix(cron:session): session closed for user root
+2026-03-04T08:35:01.897789+07:00 app-5 CRON[571690]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T08:35:01.909789+07:00 app-5 CRON[571690]: pam_unix(cron:session): session closed for user root
+2026-03-04T08:45:01.909927+07:00 app-5 CRON[589961]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T08:45:01.921927+07:00 app-5 CRON[589961]: pam_unix(cron:session): session closed for user root
+2026-03-04T08:55:01.915446+07:00 app-5 CRON[626283]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T08:55:01.927446+07:00 app-5 CRON[626283]: pam_unix(cron:session): session closed for user root
+2026-03-04T09:00:01.067267+07:00 app-5 CRON[626321]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T09:00:01.670325+07:00 app-5 CRON[626321]: pam_unix(cron:session): session closed for user root
+2026-03-04T09:05:01.924233+07:00 app-5 CRON[644612]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T09:05:01.936233+07:00 app-5 CRON[644612]: pam_unix(cron:session): session closed for user root
+2026-03-04T09:15:01.932298+07:00 app-5 CRON[662900]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T09:15:01.944298+07:00 app-5 CRON[662900]: pam_unix(cron:session): session closed for user root
+2026-03-04T09:17:01.942428+07:00 app-5 CRON[662940]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T09:17:01.954428+07:00 app-5 CRON[662940]: pam_unix(cron:session): session closed for user root
+2026-03-04T09:25:01.946822+07:00 app-5 CRON[681282]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T09:25:01.958822+07:00 app-5 CRON[681282]: pam_unix(cron:session): session closed for user root
+2026-03-04T09:28:11.093097+07:00 app-5 sshd-session[681289]: Accepted publickey for ops from 10.20.5.12 port 58990 ssh2: ED25519 SHA256:xOJZQtpZJ7gkH9X3WosWdBKbNxz/asHsMEMFiRgLmJM
+2026-03-04T09:28:11.096089+07:00 app-5 sshd-session[681289]: pam_unix(sshd:session): session opened for user ops(uid=1103) by ops
+2026-03-04T09:28:51.093006+07:00 app-5 sudo[681331]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/systemctl status booking
+2026-03-04T09:28:51.101321+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-04T09:28:51.793122+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-04T09:31:31.093362+07:00 app-5 sudo[681298]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u booking -n 200
+2026-03-04T09:31:31.101342+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-04T09:31:31.793343+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-04T09:35:01.959412+07:00 app-5 CRON[699572]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T09:35:01.971412+07:00 app-5 CRON[699572]: pam_unix(cron:session): session closed for user root
+2026-03-04T09:42:11.093214+07:00 app-5 sshd-session[681289]: pam_unix(sshd:session): session closed for user ops
+2026-03-04T09:45:01.971624+07:00 app-5 CRON[717891]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T09:45:01.983624+07:00 app-5 CRON[717891]: pam_unix(cron:session): session closed for user root
+2026-03-04T09:55:01.978127+07:00 app-5 CRON[736266]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T09:55:01.990127+07:00 app-5 CRON[736266]: pam_unix(cron:session): session closed for user root
+2026-03-04T10:00:01.033062+07:00 app-5 CRON[736310]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T10:00:01.636080+07:00 app-5 CRON[736310]: pam_unix(cron:session): session closed for user root
+2026-03-04T10:05:02.018071+07:00 app-5 CRON[754839]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T10:05:02.030071+07:00 app-5 CRON[754839]: pam_unix(cron:session): session closed for user root
+2026-03-04T10:05:24.771101+07:00 app-5 sshd-session[754843]: Accepted publickey for deploy from 10.20.9.50 port 54804 ssh2: ED25519 SHA256:VZRaOdL/iLK2rYiFF73+Dhl028RcUp6kfa9Eg86V59c
+2026-03-04T10:05:24.774230+07:00 app-5 sshd-session[754843]: pam_unix(sshd:session): session opened for user deploy(uid=1102) by deploy
+2026-03-04T10:05:44.771391+07:00 app-5 sudo[754842]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/rsync -a /srv/release/ /srv/booking/
+2026-03-04T10:05:44.779189+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-04T10:05:45.471090+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-04T10:06:59.771157+07:00 app-5 sudo[754860]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart booking
+2026-03-04T10:06:59.779395+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-04T10:07:00.471164+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-04T10:11:24.771380+07:00 app-5 sshd-session[754843]: pam_unix(sshd:session): session closed for user deploy
+2026-03-04T10:15:01.029397+07:00 app-5 CRON[773197]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T10:15:01.041397+07:00 app-5 CRON[773197]: pam_unix(cron:session): session closed for user root
+2026-03-04T10:17:01.037731+07:00 app-5 CRON[786801]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T10:17:01.049731+07:00 app-5 CRON[786801]: pam_unix(cron:session): session closed for user root
+2026-03-04T10:25:01.052755+07:00 app-5 CRON[791459]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T10:25:01.064755+07:00 app-5 CRON[791459]: pam_unix(cron:session): session closed for user root
+2026-03-04T10:35:01.060997+07:00 app-5 CRON[809714]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T10:35:01.072997+07:00 app-5 CRON[809714]: pam_unix(cron:session): session closed for user root
+2026-03-04T10:45:01.067837+07:00 app-5 CRON[846089]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T10:45:01.079837+07:00 app-5 CRON[846089]: pam_unix(cron:session): session closed for user root
+2026-03-04T10:55:01.076208+07:00 app-5 CRON[864429]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T10:55:01.088208+07:00 app-5 CRON[864429]: pam_unix(cron:session): session closed for user root
+2026-03-04T11:00:01.011376+07:00 app-5 CRON[864434]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T11:00:01.614158+07:00 app-5 CRON[864434]: pam_unix(cron:session): session closed for user root
+2026-03-04T11:05:01.090395+07:00 app-5 CRON[882881]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T11:05:01.102395+07:00 app-5 CRON[882881]: pam_unix(cron:session): session closed for user root
+2026-03-04T11:15:01.095413+07:00 app-5 CRON[901183]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T11:15:01.107413+07:00 app-5 CRON[901183]: pam_unix(cron:session): session closed for user root
+2026-03-04T11:17:01.105769+07:00 app-5 CRON[901227]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T11:17:01.117769+07:00 app-5 CRON[901227]: pam_unix(cron:session): session closed for user root
+2026-03-04T11:25:01.116802+07:00 app-5 CRON[919521]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T11:25:01.128802+07:00 app-5 CRON[919521]: pam_unix(cron:session): session closed for user root
+2026-03-04T11:35:01.128012+07:00 app-5 CRON[937810]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T11:35:01.140012+07:00 app-5 CRON[937810]: pam_unix(cron:session): session closed for user root
+2026-03-04T11:45:01.135131+07:00 app-5 CRON[956112]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T11:45:01.147131+07:00 app-5 CRON[956112]: pam_unix(cron:session): session closed for user root
+2026-03-04T11:55:01.144288+07:00 app-5 CRON[974407]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T11:55:01.156288+07:00 app-5 CRON[974407]: pam_unix(cron:session): session closed for user root
+2026-03-04T12:00:01.060188+07:00 app-5 CRON[974467]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T12:00:01.663326+07:00 app-5 CRON[974467]: pam_unix(cron:session): session closed for user root
+2026-03-04T12:05:01.185101+07:00 app-5 CRON[992782]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T12:05:01.197101+07:00 app-5 CRON[992782]: pam_unix(cron:session): session closed for user root
+2026-03-04T12:15:01.191950+07:00 app-5 CRON[1011085]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T12:15:01.203950+07:00 app-5 CRON[1011085]: pam_unix(cron:session): session closed for user root
+2026-03-04T12:17:01.200075+07:00 app-5 CRON[1029188]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T12:17:01.212075+07:00 app-5 CRON[1029188]: pam_unix(cron:session): session closed for user root
+2026-03-04T12:25:01.228301+07:00 app-5 CRON[1029367]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T12:25:01.240301+07:00 app-5 CRON[1029367]: pam_unix(cron:session): session closed for user root
+2026-03-04T12:35:01.221714+07:00 app-5 CRON[1066135]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T12:35:01.233714+07:00 app-5 CRON[1066135]: pam_unix(cron:session): session closed for user root
+2026-03-04T12:45:01.230704+07:00 app-5 CRON[1084348]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T12:45:01.242704+07:00 app-5 CRON[1084348]: pam_unix(cron:session): session closed for user root
+2026-03-04T12:55:01.238706+07:00 app-5 CRON[1102610]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T12:55:01.250706+07:00 app-5 CRON[1102610]: pam_unix(cron:session): session closed for user root
+2026-03-04T13:00:01.036368+07:00 app-5 CRON[1102641]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T13:00:01.639377+07:00 app-5 CRON[1102641]: pam_unix(cron:session): session closed for user root
+2026-03-04T13:05:01.248253+07:00 app-5 CRON[1120972]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T13:05:01.260253+07:00 app-5 CRON[1120972]: pam_unix(cron:session): session closed for user root
+2026-03-04T13:15:01.259226+07:00 app-5 CRON[1139283]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T13:15:01.271226+07:00 app-5 CRON[1139283]: pam_unix(cron:session): session closed for user root
+2026-03-04T13:17:01.268212+07:00 app-5 CRON[1139315]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T13:17:01.280212+07:00 app-5 CRON[1139315]: pam_unix(cron:session): session closed for user root
+2026-03-04T13:22:11.811029+07:00 app-5 sshd-session[1139358]: Accepted publickey for ops from 10.20.5.12 port 50256 ssh2: ED25519 SHA256:xOJZQtpZJ7gkH9X3WosWdBKbNxz/asHsMEMFiRgLmJM
+2026-03-04T13:22:11.814129+07:00 app-5 sshd-session[1139358]: pam_unix(sshd:session): session opened for user ops(uid=1103) by ops
+2026-03-04T13:22:51.811082+07:00 app-5 sudo[1139361]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/systemctl status booking
+2026-03-04T13:22:51.819164+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-04T13:22:52.511113+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-04T13:25:01.278765+07:00 app-5 CRON[1157590]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T13:25:01.290765+07:00 app-5 CRON[1157590]: pam_unix(cron:session): session closed for user root
+2026-03-04T13:25:31.811106+07:00 app-5 sudo[1157633]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u booking -n 200
+2026-03-04T13:25:31.819085+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-04T13:25:32.511397+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-04T13:35:01.288725+07:00 app-5 CRON[1175967]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T13:35:01.300725+07:00 app-5 CRON[1175967]: pam_unix(cron:session): session closed for user root
+2026-03-04T13:36:11.811283+07:00 app-5 sshd-session[1139358]: pam_unix(sshd:session): session closed for user ops
+2026-03-04T13:45:01.297613+07:00 app-5 CRON[1194551]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T13:45:01.309613+07:00 app-5 CRON[1194551]: pam_unix(cron:session): session closed for user root
+2026-03-04T13:55:01.308303+07:00 app-5 CRON[1212924]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T13:55:01.320303+07:00 app-5 CRON[1212924]: pam_unix(cron:session): session closed for user root
+2026-03-04T14:00:01.056387+07:00 app-5 CRON[1212927]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T14:00:01.659285+07:00 app-5 CRON[1212927]: pam_unix(cron:session): session closed for user root
+2026-03-04T14:05:01.315516+07:00 app-5 CRON[1231298]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T14:05:01.327516+07:00 app-5 CRON[1231298]: pam_unix(cron:session): session closed for user root
+2026-03-04T14:15:01.323808+07:00 app-5 CRON[1249672]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T14:15:01.335808+07:00 app-5 CRON[1249672]: pam_unix(cron:session): session closed for user root
+2026-03-04T14:17:01.351577+07:00 app-5 CRON[1267812]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T14:17:01.363577+07:00 app-5 CRON[1267812]: pam_unix(cron:session): session closed for user root
+2026-03-04T14:25:01.366772+07:00 app-5 CRON[1285969]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T14:25:01.378772+07:00 app-5 CRON[1285969]: pam_unix(cron:session): session closed for user root
+2026-03-04T14:35:01.378632+07:00 app-5 CRON[1304493]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T14:35:01.390632+07:00 app-5 CRON[1304493]: pam_unix(cron:session): session closed for user root
+2026-03-04T14:45:01.386843+07:00 app-5 CRON[1322885]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T14:45:01.398843+07:00 app-5 CRON[1322885]: pam_unix(cron:session): session closed for user root
+2026-03-04T14:55:01.399676+07:00 app-5 CRON[1341351]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T14:55:01.411676+07:00 app-5 CRON[1341351]: pam_unix(cron:session): session closed for user root
+2026-03-04T15:00:01.018312+07:00 app-5 CRON[1341401]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T15:00:01.621305+07:00 app-5 CRON[1341401]: pam_unix(cron:session): session closed for user root
+2026-03-04T15:05:01.409982+07:00 app-5 CRON[1359685]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T15:05:01.421982+07:00 app-5 CRON[1359685]: pam_unix(cron:session): session closed for user root
+2026-03-04T15:15:01.415795+07:00 app-5 CRON[1378110]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T15:15:01.427795+07:00 app-5 CRON[1378110]: pam_unix(cron:session): session closed for user root
+2026-03-04T15:17:01.423325+07:00 app-5 CRON[1378150]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T15:17:01.435325+07:00 app-5 CRON[1378150]: pam_unix(cron:session): session closed for user root
+2026-03-04T15:25:01.431636+07:00 app-5 CRON[1396427]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T15:25:01.443636+07:00 app-5 CRON[1396427]: pam_unix(cron:session): session closed for user root
+2026-03-04T15:35:01.442870+07:00 app-5 CRON[1414755]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T15:35:01.454870+07:00 app-5 CRON[1414755]: pam_unix(cron:session): session closed for user root
+2026-03-04T15:40:38.225241+07:00 app-5 sshd-session[1414779]: Accepted publickey for deploy from 10.20.9.50 port 34091 ssh2: ED25519 SHA256:VZRaOdL/iLK2rYiFF73+Dhl028RcUp6kfa9Eg86V59c
+2026-03-04T15:40:38.228304+07:00 app-5 sshd-session[1414779]: pam_unix(sshd:session): session opened for user deploy(uid=1102) by deploy
+2026-03-04T15:40:58.225330+07:00 app-5 sudo[1414772]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/rsync -a /srv/release/ /srv/booking/
+2026-03-04T15:40:58.233003+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-04T15:40:58.925130+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-04T15:42:13.225211+07:00 app-5 sudo[1414802]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart booking
+2026-03-04T15:42:13.233131+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-04T15:42:13.925020+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-04T15:45:01.449161+07:00 app-5 CRON[1433140]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T15:45:01.461161+07:00 app-5 CRON[1433140]: pam_unix(cron:session): session closed for user root
+2026-03-04T15:46:38.225004+07:00 app-5 sshd-session[1414779]: pam_unix(sshd:session): session closed for user deploy
+2026-03-04T15:55:01.468794+07:00 app-5 CRON[1451503]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T15:55:01.480794+07:00 app-5 CRON[1451503]: pam_unix(cron:session): session closed for user root
+2026-03-04T16:00:01.030155+07:00 app-5 CRON[1451508]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T16:00:01.633339+07:00 app-5 CRON[1451508]: pam_unix(cron:session): session closed for user root
+2026-03-04T16:05:01.871720+07:00 app-5 CRON[1471397]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T16:05:01.883720+07:00 app-5 CRON[1471397]: pam_unix(cron:session): session closed for user root
+2026-03-04T16:15:02.005812+07:00 app-5 CRON[1493600]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T16:15:02.017812+07:00 app-5 CRON[1493600]: pam_unix(cron:session): session closed for user root
+2026-03-04T16:17:01.356334+07:00 app-5 CRON[1507830]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T16:17:01.368334+07:00 app-5 CRON[1507830]: pam_unix(cron:session): session closed for user root
+2026-03-04T16:25:01.531963+07:00 app-5 CRON[1526065]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T16:25:01.543963+07:00 app-5 CRON[1526065]: pam_unix(cron:session): session closed for user root
+2026-03-04T16:35:01.670442+07:00 app-5 CRON[1544366]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T16:35:01.682442+07:00 app-5 CRON[1544366]: pam_unix(cron:session): session closed for user root
+2026-03-04T16:45:02.357665+07:00 app-5 CRON[1562784]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T16:45:02.369665+07:00 app-5 CRON[1562784]: pam_unix(cron:session): session closed for user root
+2026-03-04T16:55:01.483543+07:00 app-5 CRON[1581155]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T16:55:01.495543+07:00 app-5 CRON[1581155]: pam_unix(cron:session): session closed for user root
+2026-03-04T17:00:01.019158+07:00 app-5 CRON[1581202]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T17:00:01.622010+07:00 app-5 CRON[1581202]: pam_unix(cron:session): session closed for user root
+2026-03-04T17:04:11.444246+07:00 app-5 sshd-session[1581161]: Accepted publickey for ops from 10.20.5.12 port 53009 ssh2: ED25519 SHA256:xOJZQtpZJ7gkH9X3WosWdBKbNxz/asHsMEMFiRgLmJM
+2026-03-04T17:04:11.447035+07:00 app-5 sshd-session[1581161]: pam_unix(sshd:session): session opened for user ops(uid=1103) by ops
+2026-03-04T17:04:51.444300+07:00 app-5 sudo[1581160]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/systemctl status booking
+2026-03-04T17:04:51.452320+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-04T17:04:52.144396+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-04T17:05:01.655408+07:00 app-5 CRON[1599389]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T17:05:01.667408+07:00 app-5 CRON[1599389]: pam_unix(cron:session): session closed for user root
+2026-03-04T17:07:31.444317+07:00 app-5 sudo[1599430]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u booking -n 200
+2026-03-04T17:07:31.452331+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-04T17:07:32.144238+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-04T17:15:02.015932+07:00 app-5 CRON[1617678]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T17:15:02.027932+07:00 app-5 CRON[1617678]: pam_unix(cron:session): session closed for user root
+2026-03-04T17:17:02.409587+07:00 app-5 CRON[1617707]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T17:17:02.421587+07:00 app-5 CRON[1617707]: pam_unix(cron:session): session closed for user root
+2026-03-04T17:18:11.444371+07:00 app-5 sshd-session[1581161]: pam_unix(sshd:session): session closed for user ops
+2026-03-04T17:22:41.586101+07:00 app-5 sshd-session[1617720]: Accepted publickey for ops from 10.20.5.12 port 49128 ssh2: ED25519 SHA256:xOJZQtpZJ7gkH9X3WosWdBKbNxz/asHsMEMFiRgLmJM
+2026-03-04T17:22:41.589356+07:00 app-5 sshd-session[1617720]: pam_unix(sshd:session): session opened for user ops(uid=1103) by ops
+2026-03-04T17:24:22.586260+07:00 app-5 sudo[1617721]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/install -m 644 /tmp/log-trim /etc/cron.d/log-trim
+2026-03-04T17:24:22.594318+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-04T17:24:23.286398+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-04T17:25:01.648791+07:00 app-5 CRON[1636037]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T17:25:01.660791+07:00 app-5 CRON[1636037]: pam_unix(cron:session): session closed for user root
+2026-03-04T17:31:41.586017+07:00 app-5 sshd-session[1617720]: pam_unix(sshd:session): session closed for user ops
+2026-03-04T17:35:01.677349+07:00 app-5 CRON[1654201]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T17:35:01.689349+07:00 app-5 CRON[1654201]: pam_unix(cron:session): session closed for user root
+2026-03-04T17:45:01.841844+07:00 app-5 CRON[1672430]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T17:45:01.853844+07:00 app-5 CRON[1672430]: pam_unix(cron:session): session closed for user root
+2026-03-04T17:55:02.018169+07:00 app-5 CRON[1690695]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T17:55:02.030169+07:00 app-5 CRON[1690695]: pam_unix(cron:session): session closed for user root
+2026-03-04T18:00:01.010309+07:00 app-5 CRON[1690703]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T18:00:01.613138+07:00 app-5 CRON[1690703]: pam_unix(cron:session): session closed for user root
+2026-03-04T18:05:01.217208+07:00 app-5 CRON[1708893]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T18:05:01.229208+07:00 app-5 CRON[1708893]: pam_unix(cron:session): session closed for user root
+2026-03-04T18:15:01.380715+07:00 app-5 CRON[1727169]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T18:15:01.392715+07:00 app-5 CRON[1727169]: pam_unix(cron:session): session closed for user root
+2026-03-04T18:17:01.359831+07:00 app-5 CRON[1745245]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T18:17:01.371831+07:00 app-5 CRON[1745245]: pam_unix(cron:session): session closed for user root
+2026-03-04T18:25:01.860344+07:00 app-5 CRON[1763444]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T18:25:01.872344+07:00 app-5 CRON[1763444]: pam_unix(cron:session): session closed for user root
+2026-03-04T18:30:01.045227+07:00 app-5 CRON[1763500]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T18:30:01.648226+07:00 app-5 CRON[1763500]: pam_unix(cron:session): session closed for user root
+2026-03-04T18:35:01.900132+07:00 app-5 CRON[1781703]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T18:35:01.912132+07:00 app-5 CRON[1781703]: pam_unix(cron:session): session closed for user root
+2026-03-04T18:45:01.977678+07:00 app-5 CRON[1799932]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T18:45:01.989678+07:00 app-5 CRON[1799932]: pam_unix(cron:session): session closed for user root
+2026-03-04T18:55:01.489625+07:00 app-5 CRON[1818195]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T18:55:01.501625+07:00 app-5 CRON[1818195]: pam_unix(cron:session): session closed for user root
+2026-03-04T19:00:01.066360+07:00 app-5 CRON[1818241]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T19:00:01.669005+07:00 app-5 CRON[1818241]: pam_unix(cron:session): session closed for user root
+2026-03-04T19:05:01.537635+07:00 app-5 CRON[1836399]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T19:05:01.549635+07:00 app-5 CRON[1836399]: pam_unix(cron:session): session closed for user root
+2026-03-04T19:15:01.704596+07:00 app-5 CRON[1854737]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T19:15:01.716596+07:00 app-5 CRON[1854737]: pam_unix(cron:session): session closed for user root
+2026-03-04T19:17:01.941021+07:00 app-5 CRON[1854767]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T19:17:01.953021+07:00 app-5 CRON[1854767]: pam_unix(cron:session): session closed for user root
+2026-03-04T19:25:02.405215+07:00 app-5 CRON[1872958]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T19:25:02.417215+07:00 app-5 CRON[1872958]: pam_unix(cron:session): session closed for user root
+2026-03-04T19:35:01.566796+07:00 app-5 CRON[1891159]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T19:35:01.578796+07:00 app-5 CRON[1891159]: pam_unix(cron:session): session closed for user root
+2026-03-04T19:45:01.833244+07:00 app-5 CRON[1909392]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T19:45:01.845244+07:00 app-5 CRON[1909392]: pam_unix(cron:session): session closed for user root
+2026-03-04T19:55:02.252807+07:00 app-5 CRON[1927635]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T19:55:02.264807+07:00 app-5 CRON[1927635]: pam_unix(cron:session): session closed for user root
+2026-03-04T20:00:01.029258+07:00 app-5 CRON[1927659]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T20:00:01.632200+07:00 app-5 CRON[1927659]: pam_unix(cron:session): session closed for user root
+2026-03-04T20:05:01.323178+07:00 app-5 CRON[1945811]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T20:05:01.335178+07:00 app-5 CRON[1945811]: pam_unix(cron:session): session closed for user root
+2026-03-04T20:15:01.386803+07:00 app-5 CRON[1964470]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T20:15:01.398803+07:00 app-5 CRON[1964470]: pam_unix(cron:session): session closed for user root
+2026-03-04T20:17:01.395797+07:00 app-5 CRON[1982123]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T20:17:01.407797+07:00 app-5 CRON[1982123]: pam_unix(cron:session): session closed for user root
+2026-03-04T20:25:01.735185+07:00 app-5 CRON[2000326]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T20:25:01.747185+07:00 app-5 CRON[2000326]: pam_unix(cron:session): session closed for user root
+2026-03-04T20:35:01.777863+07:00 app-5 CRON[2018488]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T20:35:01.789863+07:00 app-5 CRON[2018488]: pam_unix(cron:session): session closed for user root
+2026-03-04T20:45:02.067664+07:00 app-5 CRON[2036727]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T20:45:02.079664+07:00 app-5 CRON[2036727]: pam_unix(cron:session): session closed for user root
+2026-03-04T20:55:01.266895+07:00 app-5 CRON[2054962]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T20:55:01.278895+07:00 app-5 CRON[2054962]: pam_unix(cron:session): session closed for user root
+2026-03-04T21:00:01.013359+07:00 app-5 CRON[2055009]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T21:00:01.616064+07:00 app-5 CRON[2055009]: pam_unix(cron:session): session closed for user root
+2026-03-04T21:05:01.336598+07:00 app-5 CRON[2073223]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T21:05:01.348598+07:00 app-5 CRON[2073223]: pam_unix(cron:session): session closed for user root
+2026-03-04T21:15:01.513081+07:00 app-5 CRON[2091522]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T21:15:01.525081+07:00 app-5 CRON[2091522]: pam_unix(cron:session): session closed for user root
+2026-03-04T21:17:01.845771+07:00 app-5 CRON[2091546]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T21:17:01.857771+07:00 app-5 CRON[2091546]: pam_unix(cron:session): session closed for user root
+2026-03-04T21:25:02.098679+07:00 app-5 CRON[2109766]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T21:25:02.110679+07:00 app-5 CRON[2109766]: pam_unix(cron:session): session closed for user root
+2026-03-04T21:35:01.518429+07:00 app-5 CRON[2127974]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T21:35:01.530429+07:00 app-5 CRON[2127974]: pam_unix(cron:session): session closed for user root
+2026-03-04T21:45:01.865539+07:00 app-5 CRON[2146225]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T21:45:01.877539+07:00 app-5 CRON[2146225]: pam_unix(cron:session): session closed for user root
+2026-03-04T21:55:02.181780+07:00 app-5 CRON[2164524]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T21:55:02.193780+07:00 app-5 CRON[2164524]: pam_unix(cron:session): session closed for user root
+2026-03-04T22:00:01.059095+07:00 app-5 CRON[2164550]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T22:00:01.662170+07:00 app-5 CRON[2164550]: pam_unix(cron:session): session closed for user root
+2026-03-04T22:05:01.310131+07:00 app-5 CRON[2182823]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T22:05:01.322131+07:00 app-5 CRON[2182823]: pam_unix(cron:session): session closed for user root
+2026-03-04T22:15:01.721002+07:00 app-5 CRON[2219218]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T22:15:01.733002+07:00 app-5 CRON[2219218]: pam_unix(cron:session): session closed for user root
+2026-03-04T22:17:01.881433+07:00 app-5 CRON[2219251]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T22:17:01.893433+07:00 app-5 CRON[2219251]: pam_unix(cron:session): session closed for user root
+2026-03-04T22:25:01.982197+07:00 app-5 CRON[2237485]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T22:25:01.994197+07:00 app-5 CRON[2237485]: pam_unix(cron:session): session closed for user root
+2026-03-04T22:35:01.334324+07:00 app-5 CRON[2255696]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T22:35:01.346324+07:00 app-5 CRON[2255696]: pam_unix(cron:session): session closed for user root
+2026-03-04T22:45:01.702275+07:00 app-5 CRON[2273963]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T22:45:01.714275+07:00 app-5 CRON[2273963]: pam_unix(cron:session): session closed for user root
+2026-03-04T22:55:01.818536+07:00 app-5 CRON[2292208]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T22:55:01.830536+07:00 app-5 CRON[2292208]: pam_unix(cron:session): session closed for user root
+2026-03-04T23:00:01.034215+07:00 app-5 CRON[2292249]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T23:00:01.637310+07:00 app-5 CRON[2292249]: pam_unix(cron:session): session closed for user root
+2026-03-04T23:05:02.209550+07:00 app-5 CRON[2310474]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T23:05:02.221550+07:00 app-5 CRON[2310474]: pam_unix(cron:session): session closed for user root
+2026-03-04T23:15:01.261946+07:00 app-5 CRON[2328815]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T23:15:01.273946+07:00 app-5 CRON[2328815]: pam_unix(cron:session): session closed for user root
+2026-03-04T23:17:01.338463+07:00 app-5 CRON[2328875]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T23:17:01.350463+07:00 app-5 CRON[2328875]: pam_unix(cron:session): session closed for user root
+2026-03-04T23:25:01.462005+07:00 app-5 CRON[2347037]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T23:25:01.474005+07:00 app-5 CRON[2347037]: pam_unix(cron:session): session closed for user root
+2026-03-04T23:35:01.821206+07:00 app-5 CRON[2365206]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T23:35:01.833206+07:00 app-5 CRON[2365206]: pam_unix(cron:session): session closed for user root
+2026-03-04T23:45:02.209257+07:00 app-5 CRON[2383428]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T23:45:02.221257+07:00 app-5 CRON[2383428]: pam_unix(cron:session): session closed for user root
+2026-03-04T23:55:01.514155+07:00 app-5 CRON[2401623]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T23:55:01.526155+07:00 app-5 CRON[2401623]: pam_unix(cron:session): session closed for user root
+2026-03-04T23:59:01.414364+07:00 app-5 CRON[2419761]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-04T23:59:01.426364+07:00 app-5 CRON[2419761]: pam_unix(cron:session): session closed for user root
+2026-03-05T00:00:01.070059+07:00 app-5 CRON[2419796]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T00:00:01.673085+07:00 app-5 CRON[2419796]: pam_unix(cron:session): session closed for user root
+2026-03-05T00:05:01.734022+07:00 app-5 CRON[2419890]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T00:05:01.746022+07:00 app-5 CRON[2419890]: pam_unix(cron:session): session closed for user root
+2026-03-05T00:15:01.808843+07:00 app-5 CRON[2456233]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T00:15:01.820843+07:00 app-5 CRON[2456233]: pam_unix(cron:session): session closed for user root
+2026-03-05T00:17:02.383307+07:00 app-5 CRON[2456260]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T00:17:02.395307+07:00 app-5 CRON[2456260]: pam_unix(cron:session): session closed for user root
+2026-03-05T00:25:01.265575+07:00 app-5 CRON[2474448]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T00:25:01.277575+07:00 app-5 CRON[2474448]: pam_unix(cron:session): session closed for user root
+2026-03-05T00:30:01.077364+07:00 app-5 CRON[2474470]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T00:30:01.680086+07:00 app-5 CRON[2474470]: pam_unix(cron:session): session closed for user root
+2026-03-05T00:35:01.413067+07:00 app-5 CRON[2492628]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T00:35:01.425067+07:00 app-5 CRON[2492628]: pam_unix(cron:session): session closed for user root
+2026-03-05T00:45:01.944509+07:00 app-5 CRON[2510813]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T00:45:01.956509+07:00 app-5 CRON[2510813]: pam_unix(cron:session): session closed for user root
+2026-03-05T00:55:02.036762+07:00 app-5 CRON[2528996]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T00:55:02.048762+07:00 app-5 CRON[2528996]: pam_unix(cron:session): session closed for user root
+2026-03-05T01:00:01.070221+07:00 app-5 CRON[2529031]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T01:00:01.673020+07:00 app-5 CRON[2529031]: pam_unix(cron:session): session closed for user root
+2026-03-05T01:05:01.557987+07:00 app-5 CRON[2547206]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T01:05:01.569987+07:00 app-5 CRON[2547206]: pam_unix(cron:session): session closed for user root
+2026-03-05T01:15:02.027532+07:00 app-5 CRON[2565511]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T01:15:02.039532+07:00 app-5 CRON[2565511]: pam_unix(cron:session): session closed for user root
+2026-03-05T01:17:02.284513+07:00 app-5 CRON[2565542]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T01:17:02.296513+07:00 app-5 CRON[2565542]: pam_unix(cron:session): session closed for user root
+2026-03-05T01:25:01.406544+07:00 app-5 CRON[2583715]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T01:25:01.418544+07:00 app-5 CRON[2583715]: pam_unix(cron:session): session closed for user root
+2026-03-05T01:35:01.500642+07:00 app-5 CRON[2601901]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T01:35:01.512642+07:00 app-5 CRON[2601901]: pam_unix(cron:session): session closed for user root
+2026-03-05T01:45:01.707226+07:00 app-5 CRON[2620249]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T01:45:01.719226+07:00 app-5 CRON[2620249]: pam_unix(cron:session): session closed for user root
+2026-03-05T01:55:01.753523+07:00 app-5 CRON[2638427]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T01:55:01.765523+07:00 app-5 CRON[2638427]: pam_unix(cron:session): session closed for user root
+2026-03-05T02:00:01.030267+07:00 app-5 CRON[2638479]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T02:00:01.633039+07:00 app-5 CRON[2638479]: pam_unix(cron:session): session closed for user root
+2026-03-05T02:05:01.936683+07:00 app-5 CRON[2656630]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T02:05:01.948683+07:00 app-5 CRON[2656630]: pam_unix(cron:session): session closed for user root
+2026-03-05T02:15:01.419032+07:00 app-5 CRON[2693048]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T02:15:01.431032+07:00 app-5 CRON[2693048]: pam_unix(cron:session): session closed for user root
+2026-03-05T02:17:01.373165+07:00 app-5 CRON[2693072]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T02:17:01.385165+07:00 app-5 CRON[2693072]: pam_unix(cron:session): session closed for user root
+2026-03-05T02:25:01.363525+07:00 app-5 CRON[2711679]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T02:25:01.375525+07:00 app-5 CRON[2711679]: pam_unix(cron:session): session closed for user root
+2026-03-05T02:35:01.371147+07:00 app-5 CRON[2729829]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T02:35:01.383147+07:00 app-5 CRON[2729829]: pam_unix(cron:session): session closed for user root
+2026-03-05T02:45:01.379625+07:00 app-5 CRON[2747994]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T02:45:01.391625+07:00 app-5 CRON[2747994]: pam_unix(cron:session): session closed for user root
+2026-03-05T02:55:01.392727+07:00 app-5 CRON[2766150]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T02:55:01.404727+07:00 app-5 CRON[2766150]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:00:01.053239+07:00 app-5 CRON[2766161]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:00:01.656009+07:00 app-5 CRON[2766161]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:05:01.399805+07:00 app-5 CRON[2784299]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:05:01.411805+07:00 app-5 CRON[2784299]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:15:01.418299+07:00 app-5 CRON[2802540]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:15:01.430299+07:00 app-5 CRON[2802540]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:17:01.422527+07:00 app-5 CRON[2802560]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:17:01.434527+07:00 app-5 CRON[2802560]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:25:01.429682+07:00 app-5 CRON[2820701]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:25:01.441682+07:00 app-5 CRON[2820701]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:31:26.866115+07:00 app-5 sshd-session[2820711]: Accepted publickey for deploy from 10.20.9.4 port 60313 ssh2: ED25519 SHA256:VZRaOdL/iLK2rYiFF73+Dhl028RcUp6kfa9Eg86V59c
+2026-03-05T03:31:26.869362+07:00 app-5 sshd-session[2820711]: pam_unix(sshd:session): session opened for user deploy(uid=1102) by deploy
+2026-03-05T03:33:07.866065+07:00 app-5 sudo[2820746]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/install -m 644 /tmp/sys-health /etc/cron.d/sys-health
+2026-03-05T03:33:07.874027+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-05T03:33:08.566020+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-05T03:35:01.073158+07:00 app-5 CRON[2820743]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:35:01.438308+07:00 app-5 CRON[2838846]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:35:01.450308+07:00 app-5 CRON[2838846]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:35:01.676058+07:00 app-5 CRON[2820743]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:40:01.007257+07:00 app-5 CRON[2838861]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:40:01.610013+07:00 app-5 CRON[2838861]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:40:26.866350+07:00 app-5 sshd-session[2820711]: pam_unix(sshd:session): session closed for user deploy
+2026-03-05T03:45:01.016061+07:00 app-5 CRON[2838872]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:45:01.449728+07:00 app-5 CRON[2857004]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:45:01.461728+07:00 app-5 CRON[2857004]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:45:01.619344+07:00 app-5 CRON[2838872]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:50:01.082378+07:00 app-5 CRON[2857012]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:50:01.685248+07:00 app-5 CRON[2857012]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:55:01.061137+07:00 app-5 CRON[2857036]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:55:01.454832+07:00 app-5 CRON[2875161]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T03:55:01.466832+07:00 app-5 CRON[2875161]: pam_unix(cron:session): session closed for user root
+2026-03-05T03:55:01.664321+07:00 app-5 CRON[2857036]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:00:01.061162+07:00 app-5 CRON[2875215]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:00:01.065180+07:00 app-5 CRON[2875185]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:00:01.664372+07:00 app-5 CRON[2875215]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:00:01.668249+07:00 app-5 CRON[2875185]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:05:01.010397+07:00 app-5 CRON[2875186]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:05:01.143814+07:00 app-5 CRON[43031]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:05:01.155814+07:00 app-5 CRON[43031]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:05:01.613371+07:00 app-5 CRON[2875186]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:10:01.051384+07:00 app-5 CRON[43069]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:10:01.654048+07:00 app-5 CRON[43069]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:15:01.045320+07:00 app-5 CRON[43037]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:15:01.156304+07:00 app-5 CRON[61205]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:15:01.168304+07:00 app-5 CRON[61205]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:15:01.648357+07:00 app-5 CRON[43037]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:17:01.159917+07:00 app-5 CRON[61227]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:17:01.171917+07:00 app-5 CRON[61227]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:20:01.006193+07:00 app-5 CRON[61279]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:20:01.609217+07:00 app-5 CRON[61279]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:25:01.051196+07:00 app-5 CRON[61277]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:25:01.170389+07:00 app-5 CRON[79393]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:25:01.182389+07:00 app-5 CRON[79393]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:25:01.654087+07:00 app-5 CRON[61277]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:30:01.021376+07:00 app-5 CRON[79408]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:30:01.624234+07:00 app-5 CRON[79408]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:35:01.073395+07:00 app-5 CRON[79444]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:35:01.179727+07:00 app-5 CRON[97592]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:35:01.191727+07:00 app-5 CRON[97592]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:35:01.676306+07:00 app-5 CRON[79444]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:40:01.064108+07:00 app-5 CRON[97608]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:40:01.667305+07:00 app-5 CRON[97608]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:45:01.022202+07:00 app-5 CRON[97644]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:45:01.190993+07:00 app-5 CRON[115798]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:45:01.202993+07:00 app-5 CRON[115798]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:45:01.625166+07:00 app-5 CRON[97644]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:50:01.021355+07:00 app-5 CRON[115804]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:50:01.624345+07:00 app-5 CRON[115804]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:55:01.038179+07:00 app-5 CRON[115852]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:55:01.200267+07:00 app-5 CRON[133994]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T04:55:01.212267+07:00 app-5 CRON[133994]: pam_unix(cron:session): session closed for user root
+2026-03-05T04:55:01.641109+07:00 app-5 CRON[115852]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:00:01.034184+07:00 app-5 CRON[134004]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:00:01.078221+07:00 app-5 CRON[134053]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:00:01.637003+07:00 app-5 CRON[134004]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:00:01.681088+07:00 app-5 CRON[134053]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:05:01.031185+07:00 app-5 CRON[134048]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:05:01.213316+07:00 app-5 CRON[162321]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:05:01.225316+07:00 app-5 CRON[162321]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:05:01.634124+07:00 app-5 CRON[134048]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:10:01.038052+07:00 app-5 CRON[162379]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:10:01.641385+07:00 app-5 CRON[162379]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:15:01.053104+07:00 app-5 CRON[162366]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:15:01.218695+07:00 app-5 CRON[188459]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:15:01.230695+07:00 app-5 CRON[188459]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:15:01.656180+07:00 app-5 CRON[162366]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:17:01.229589+07:00 app-5 CRON[188479]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:17:01.241589+07:00 app-5 CRON[188479]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:20:01.016022+07:00 app-5 CRON[188489]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:20:01.619393+07:00 app-5 CRON[188489]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:25:01.016319+07:00 app-5 CRON[188525]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:25:01.240281+07:00 app-5 CRON[206624]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:25:01.252281+07:00 app-5 CRON[206624]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:25:01.619326+07:00 app-5 CRON[188525]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:30:01.011206+07:00 app-5 CRON[206677]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:30:01.614380+07:00 app-5 CRON[206677]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:35:01.035250+07:00 app-5 CRON[206680]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:35:01.245006+07:00 app-5 CRON[224784]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:35:01.257006+07:00 app-5 CRON[224784]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:35:01.638391+07:00 app-5 CRON[206680]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:40:01.045217+07:00 app-5 CRON[224835]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:40:01.648045+07:00 app-5 CRON[224835]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:45:01.079115+07:00 app-5 CRON[224821]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:45:01.253738+07:00 app-5 CRON[242960]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:45:01.265738+07:00 app-5 CRON[242960]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:45:01.682329+07:00 app-5 CRON[224821]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:50:01.054240+07:00 app-5 CRON[242964]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:50:01.657023+07:00 app-5 CRON[242964]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:55:01.041020+07:00 app-5 CRON[242995]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:55:01.261854+07:00 app-5 CRON[261121]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T05:55:01.273854+07:00 app-5 CRON[261121]: pam_unix(cron:session): session closed for user root
+2026-03-05T05:55:01.644020+07:00 app-5 CRON[242995]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:00:01.015347+07:00 app-5 CRON[261179]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:00:01.029250+07:00 app-5 CRON[261153]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:00:01.618286+07:00 app-5 CRON[261179]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:00:01.632318+07:00 app-5 CRON[261153]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:05:01.034384+07:00 app-5 CRON[261178]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:05:01.272006+07:00 app-5 CRON[279344]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:05:01.284006+07:00 app-5 CRON[279344]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:05:01.637270+07:00 app-5 CRON[261178]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:10:01.062226+07:00 app-5 CRON[279350]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:10:01.665386+07:00 app-5 CRON[279350]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:15:01.082083+07:00 app-5 CRON[279372]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:15:01.278366+07:00 app-5 CRON[297500]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:15:01.290366+07:00 app-5 CRON[297500]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:15:01.685069+07:00 app-5 CRON[279372]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:17:01.292372+07:00 app-5 CRON[297520]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:17:01.304372+07:00 app-5 CRON[297520]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:20:01.006224+07:00 app-5 CRON[297532]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:20:01.609268+07:00 app-5 CRON[297532]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:25:01.079389+07:00 app-5 CRON[297575]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:25:01.297682+07:00 app-5 CRON[315667]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:25:01.309682+07:00 app-5 CRON[315667]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:25:01.682086+07:00 app-5 CRON[297575]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:30:01.081317+07:00 app-5 CRON[315673]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:30:01.082301+07:00 app-5 CRON[315711]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:30:01.684307+07:00 app-5 CRON[315673]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:30:01.685228+07:00 app-5 CRON[315711]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:35:01.081396+07:00 app-5 CRON[315694]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:35:01.351976+07:00 app-5 CRON[333887]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:35:01.363976+07:00 app-5 CRON[333887]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:35:01.684301+07:00 app-5 CRON[315694]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:40:01.052213+07:00 app-5 CRON[333936]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:40:01.655330+07:00 app-5 CRON[333936]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:45:01.060302+07:00 app-5 CRON[333894]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:45:01.363051+07:00 app-5 CRON[352056]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:45:01.375051+07:00 app-5 CRON[352056]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:45:01.663366+07:00 app-5 CRON[333894]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:50:01.043113+07:00 app-5 CRON[352106]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:50:01.646376+07:00 app-5 CRON[352106]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:55:01.047212+07:00 app-5 CRON[427478]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:55:01.059212+07:00 app-5 CRON[427478]: pam_unix(cron:session): session closed for user root
+2026-03-05T06:55:01.087119+07:00 app-5 CRON[352087]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T06:55:01.690018+07:00 app-5 CRON[352087]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:00:01.057214+07:00 app-5 CRON[427516]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:00:01.063237+07:00 app-5 CRON[427527]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:00:01.660137+07:00 app-5 CRON[427516]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:00:01.666301+07:00 app-5 CRON[427527]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:05:01.059201+07:00 app-5 CRON[445625]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:05:01.061249+07:00 app-5 CRON[427503]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:05:01.071201+07:00 app-5 CRON[445625]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:05:01.664091+07:00 app-5 CRON[427503]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:10:01.059147+07:00 app-5 CRON[445659]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:10:01.662100+07:00 app-5 CRON[445659]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:15:01.044109+07:00 app-5 CRON[445632]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:15:01.065504+07:00 app-5 CRON[463808]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:15:01.077504+07:00 app-5 CRON[463808]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:15:01.647273+07:00 app-5 CRON[445632]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:17:01.076529+07:00 app-5 CRON[463828]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:17:01.088529+07:00 app-5 CRON[463828]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:20:01.037079+07:00 app-5 CRON[463862]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:20:01.640008+07:00 app-5 CRON[463862]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:25:01.023143+07:00 app-5 CRON[463860]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:25:01.083299+07:00 app-5 CRON[481994]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:25:01.095299+07:00 app-5 CRON[481994]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:25:01.626287+07:00 app-5 CRON[463860]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:30:01.054006+07:00 app-5 CRON[482047]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:30:01.657179+07:00 app-5 CRON[482047]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:35:01.084082+07:00 app-5 CRON[481997]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:35:01.093991+07:00 app-5 CRON[500144]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:35:01.105991+07:00 app-5 CRON[500144]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:35:01.687239+07:00 app-5 CRON[481997]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:40:01.083211+07:00 app-5 CRON[500152]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:40:01.686247+07:00 app-5 CRON[500152]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:45:01.047077+07:00 app-5 CRON[500162]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:45:01.100042+07:00 app-5 CRON[518299]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:45:01.112042+07:00 app-5 CRON[518299]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:45:01.650239+07:00 app-5 CRON[500162]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:50:01.025346+07:00 app-5 CRON[518356]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:50:01.628333+07:00 app-5 CRON[518356]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:55:01.017125+07:00 app-5 CRON[518303]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:55:01.108293+07:00 app-5 CRON[536532]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T07:55:01.120293+07:00 app-5 CRON[536532]: pam_unix(cron:session): session closed for user root
+2026-03-05T07:55:01.620390+07:00 app-5 CRON[518303]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:00:01.005177+07:00 app-5 CRON[536569]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:00:01.048022+07:00 app-5 CRON[536540]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:00:01.608289+07:00 app-5 CRON[536569]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:00:01.651234+07:00 app-5 CRON[536540]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:05:01.055063+07:00 app-5 CRON[536541]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:05:01.116335+07:00 app-5 CRON[554680]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:05:01.128335+07:00 app-5 CRON[554680]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:05:01.658289+07:00 app-5 CRON[536541]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:10:01.047043+07:00 app-5 CRON[554693]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:10:01.650164+07:00 app-5 CRON[554693]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:15:01.044204+07:00 app-5 CRON[554735]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:15:01.140780+07:00 app-5 CRON[572893]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:15:01.152780+07:00 app-5 CRON[572893]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:15:01.647059+07:00 app-5 CRON[554735]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:17:01.153020+07:00 app-5 CRON[590994]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:17:01.165020+07:00 app-5 CRON[590994]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:20:01.059215+07:00 app-5 CRON[591028]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:20:01.662296+07:00 app-5 CRON[591028]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:25:01.058335+07:00 app-5 CRON[591008]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:25:01.184725+07:00 app-5 CRON[591129]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:25:01.196725+07:00 app-5 CRON[591129]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:25:01.661048+07:00 app-5 CRON[591008]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:30:01.052102+07:00 app-5 CRON[591157]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:30:01.655233+07:00 app-5 CRON[591157]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:35:01.006062+07:00 app-5 CRON[591135]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:35:01.177511+07:00 app-5 CRON[627327]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:35:01.189511+07:00 app-5 CRON[627327]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:35:01.609154+07:00 app-5 CRON[591135]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:40:01.082227+07:00 app-5 CRON[627330]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:40:01.685288+07:00 app-5 CRON[627330]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:45:01.006031+07:00 app-5 CRON[627349]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:45:01.187229+07:00 app-5 CRON[645496]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:45:01.199229+07:00 app-5 CRON[645496]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:45:01.609395+07:00 app-5 CRON[627349]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:50:01.034371+07:00 app-5 CRON[645531]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:50:01.637329+07:00 app-5 CRON[645531]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:55:01.021262+07:00 app-5 CRON[645539]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:55:01.197295+07:00 app-5 CRON[663737]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T08:55:01.209295+07:00 app-5 CRON[663737]: pam_unix(cron:session): session closed for user root
+2026-03-05T08:55:01.624356+07:00 app-5 CRON[645539]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:00:01.048095+07:00 app-5 CRON[663766]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:00:01.071066+07:00 app-5 CRON[663785]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:00:01.651005+07:00 app-5 CRON[663766]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:00:01.674075+07:00 app-5 CRON[663785]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:03:11.426118+07:00 app-5 sshd-session[663749]: Accepted publickey for ops from 10.20.5.12 port 57608 ssh2: ED25519 SHA256:xOJZQtpZJ7gkH9X3WosWdBKbNxz/asHsMEMFiRgLmJM
+2026-03-05T09:03:11.429237+07:00 app-5 sshd-session[663749]: pam_unix(sshd:session): session opened for user ops(uid=1103) by ops
+2026-03-05T09:03:51.426282+07:00 app-5 sudo[663776]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/systemctl status booking
+2026-03-05T09:03:51.434084+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-05T09:03:52.126211+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-05T09:05:01.054059+07:00 app-5 CRON[663787]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:05:01.207049+07:00 app-5 CRON[681939]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:05:01.219049+07:00 app-5 CRON[681939]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:05:01.657066+07:00 app-5 CRON[663787]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:06:31.426386+07:00 app-5 sudo[681947]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u booking -n 200
+2026-03-05T09:06:31.434021+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-05T09:06:32.126078+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-05T09:10:01.081183+07:00 app-5 CRON[681991]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:10:01.684236+07:00 app-5 CRON[681991]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:15:01.028084+07:00 app-5 CRON[681984]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:15:01.220735+07:00 app-5 CRON[700123]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:15:01.232735+07:00 app-5 CRON[700123]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:15:01.631393+07:00 app-5 CRON[681984]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:17:01.229099+07:00 app-5 CRON[700182]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:17:01.241099+07:00 app-5 CRON[700182]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:17:11.426032+07:00 app-5 sshd-session[663749]: pam_unix(sshd:session): session closed for user ops
+2026-03-05T09:20:01.083174+07:00 app-5 CRON[700205]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:20:01.686377+07:00 app-5 CRON[700205]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:25:01.056035+07:00 app-5 CRON[700216]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:25:01.236857+07:00 app-5 CRON[718361]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:25:01.248857+07:00 app-5 CRON[718361]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:25:01.659100+07:00 app-5 CRON[700216]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:30:01.079186+07:00 app-5 CRON[718416]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:30:01.682375+07:00 app-5 CRON[718416]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:35:01.006162+07:00 app-5 CRON[718400]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:35:01.245372+07:00 app-5 CRON[736584]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:35:01.257372+07:00 app-5 CRON[736584]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:35:01.609080+07:00 app-5 CRON[718400]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:40:01.074318+07:00 app-5 CRON[736600]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:40:01.677185+07:00 app-5 CRON[736600]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:45:01.065229+07:00 app-5 CRON[736614]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:45:01.253186+07:00 app-5 CRON[754848]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:45:01.265186+07:00 app-5 CRON[754848]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:45:01.668377+07:00 app-5 CRON[736614]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:50:01.084076+07:00 app-5 CRON[754902]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:50:01.687343+07:00 app-5 CRON[754902]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:55:01.050163+07:00 app-5 CRON[754884]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:55:01.261297+07:00 app-5 CRON[773205]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T09:55:01.273297+07:00 app-5 CRON[773205]: pam_unix(cron:session): session closed for user root
+2026-03-05T09:55:01.653392+07:00 app-5 CRON[754884]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:00:01.055123+07:00 app-5 CRON[773220]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:00:01.055123+07:00 app-5 CRON[773227]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:00:01.658032+07:00 app-5 CRON[773220]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:00:01.658032+07:00 app-5 CRON[773227]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:05:01.045350+07:00 app-5 CRON[773229]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:05:01.270852+07:00 app-5 CRON[791407]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:05:01.282852+07:00 app-5 CRON[791407]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:05:01.648272+07:00 app-5 CRON[773229]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:05:13.156136+07:00 app-5 sshd-session[791444]: Accepted publickey for deploy from 10.20.9.50 port 54657 ssh2: ED25519 SHA256:VZRaOdL/iLK2rYiFF73+Dhl028RcUp6kfa9Eg86V59c
+2026-03-05T10:05:13.159084+07:00 app-5 sshd-session[791444]: pam_unix(sshd:session): session opened for user deploy(uid=1102) by deploy
+2026-03-05T10:05:33.156230+07:00 app-5 sudo[791452]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/rsync -a /srv/release/ /srv/booking/
+2026-03-05T10:05:33.164148+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-05T10:05:33.856020+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-05T10:06:48.156154+07:00 app-5 sudo[791419]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart booking
+2026-03-05T10:06:48.164205+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-05T10:06:48.856291+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-05T10:10:01.085165+07:00 app-5 CRON[791437]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:10:01.688146+07:00 app-5 CRON[791437]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:11:13.156174+07:00 app-5 sshd-session[791444]: pam_unix(sshd:session): session closed for user deploy
+2026-03-05T10:15:01.024397+07:00 app-5 CRON[791438]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:15:01.283404+07:00 app-5 CRON[809810]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:15:01.295404+07:00 app-5 CRON[809810]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:15:01.627075+07:00 app-5 CRON[791438]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:17:01.293494+07:00 app-5 CRON[827720]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:17:01.305494+07:00 app-5 CRON[827720]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:20:01.057120+07:00 app-5 CRON[827747]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:20:01.660398+07:00 app-5 CRON[827747]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:25:01.028078+07:00 app-5 CRON[827771]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:25:01.304456+07:00 app-5 CRON[845876]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:25:01.316456+07:00 app-5 CRON[845876]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:25:01.631173+07:00 app-5 CRON[827771]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:30:01.058349+07:00 app-5 CRON[845923]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:30:01.661022+07:00 app-5 CRON[845923]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:35:01.062333+07:00 app-5 CRON[845910]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:35:01.309362+07:00 app-5 CRON[864101]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:35:01.321362+07:00 app-5 CRON[864101]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:35:01.665048+07:00 app-5 CRON[845910]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:40:01.064251+07:00 app-5 CRON[864120]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:40:01.667136+07:00 app-5 CRON[864120]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:45:01.034195+07:00 app-5 CRON[864135]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:45:01.322302+07:00 app-5 CRON[882738]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:45:01.334302+07:00 app-5 CRON[882738]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:45:01.637107+07:00 app-5 CRON[864135]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:50:01.018199+07:00 app-5 CRON[882748]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:50:01.621081+07:00 app-5 CRON[882748]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:55:01.023275+07:00 app-5 CRON[882758]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:55:01.333876+07:00 app-5 CRON[900991]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T10:55:01.345876+07:00 app-5 CRON[900991]: pam_unix(cron:session): session closed for user root
+2026-03-05T10:55:01.626163+07:00 app-5 CRON[882758]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:00:01.007033+07:00 app-5 CRON[901043]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:00:01.075182+07:00 app-5 CRON[900996]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:00:01.610352+07:00 app-5 CRON[901043]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:00:01.678170+07:00 app-5 CRON[900996]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:05:01.034130+07:00 app-5 CRON[901015]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:05:01.343500+07:00 app-5 CRON[919175]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:05:01.355500+07:00 app-5 CRON[919175]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:05:01.637273+07:00 app-5 CRON[901015]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:10:01.007094+07:00 app-5 CRON[919184]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:10:01.610145+07:00 app-5 CRON[919184]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:15:01.051268+07:00 app-5 CRON[919188]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:15:01.376225+07:00 app-5 CRON[937428]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:15:01.388225+07:00 app-5 CRON[937428]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:15:01.654256+07:00 app-5 CRON[919188]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:17:01.368205+07:00 app-5 CRON[937480]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:17:01.380205+07:00 app-5 CRON[937480]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:20:01.047300+07:00 app-5 CRON[937527]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:20:01.650324+07:00 app-5 CRON[937527]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:25:01.070105+07:00 app-5 CRON[937528]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:25:01.380315+07:00 app-5 CRON[955738]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:25:01.392315+07:00 app-5 CRON[955738]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:25:01.673133+07:00 app-5 CRON[937528]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:30:01.008145+07:00 app-5 CRON[955762]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:30:01.611079+07:00 app-5 CRON[955762]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:35:01.079069+07:00 app-5 CRON[955797]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:35:01.386041+07:00 app-5 CRON[973943]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:35:01.398041+07:00 app-5 CRON[973943]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:35:01.682230+07:00 app-5 CRON[955797]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:40:01.054258+07:00 app-5 CRON[973974]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:40:01.657037+07:00 app-5 CRON[973974]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:45:01.040066+07:00 app-5 CRON[974002]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:45:01.393491+07:00 app-5 CRON[992254]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:45:01.405491+07:00 app-5 CRON[992254]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:45:01.643031+07:00 app-5 CRON[974002]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:50:01.074078+07:00 app-5 CRON[992265]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:50:01.677131+07:00 app-5 CRON[992265]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:55:01.082062+07:00 app-5 CRON[992294]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:55:01.405195+07:00 app-5 CRON[1010508]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T11:55:01.417195+07:00 app-5 CRON[1010508]: pam_unix(cron:session): session closed for user root
+2026-03-05T11:55:01.685098+07:00 app-5 CRON[992294]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:00:01.047379+07:00 app-5 CRON[1010561]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:00:01.077202+07:00 app-5 CRON[1010530]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:00:01.650081+07:00 app-5 CRON[1010561]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:00:01.680391+07:00 app-5 CRON[1010530]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:05:01.034357+07:00 app-5 CRON[1010544]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:05:01.424718+07:00 app-5 CRON[1031211]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:05:01.436718+07:00 app-5 CRON[1031211]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:05:01.637109+07:00 app-5 CRON[1010544]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:10:01.011383+07:00 app-5 CRON[1031250]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:10:01.614276+07:00 app-5 CRON[1031250]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:15:01.050220+07:00 app-5 CRON[1031238]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:15:01.432806+07:00 app-5 CRON[1065227]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:15:01.444806+07:00 app-5 CRON[1065227]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:15:01.653171+07:00 app-5 CRON[1031238]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:17:01.443718+07:00 app-5 CRON[1065284]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:17:01.455718+07:00 app-5 CRON[1065284]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:20:01.060342+07:00 app-5 CRON[1065302]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:20:01.663265+07:00 app-5 CRON[1065302]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:25:01.062079+07:00 app-5 CRON[1065290]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:25:01.452339+07:00 app-5 CRON[1083470]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:25:01.464339+07:00 app-5 CRON[1083470]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:25:01.665151+07:00 app-5 CRON[1065290]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:30:01.008363+07:00 app-5 CRON[1083493]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:30:01.082395+07:00 app-5 CRON[1083478]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:30:01.611168+07:00 app-5 CRON[1083493]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:30:01.685321+07:00 app-5 CRON[1083478]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:35:01.040045+07:00 app-5 CRON[1083505]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:35:01.458425+07:00 app-5 CRON[1101769]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:35:01.470425+07:00 app-5 CRON[1101769]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:35:01.643094+07:00 app-5 CRON[1083505]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:40:01.006220+07:00 app-5 CRON[1101798]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:40:01.609287+07:00 app-5 CRON[1101798]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:45:01.013328+07:00 app-5 CRON[1101797]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:45:01.481011+07:00 app-5 CRON[1120019]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:45:01.493011+07:00 app-5 CRON[1120019]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:45:01.616238+07:00 app-5 CRON[1101797]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:50:01.028372+07:00 app-5 CRON[1120057]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:50:01.631027+07:00 app-5 CRON[1120057]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:55:01.078250+07:00 app-5 CRON[1120060]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:55:01.485063+07:00 app-5 CRON[1138241]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T12:55:01.497063+07:00 app-5 CRON[1138241]: pam_unix(cron:session): session closed for user root
+2026-03-05T12:55:01.681198+07:00 app-5 CRON[1120060]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:00:01.017350+07:00 app-5 CRON[1138268]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:00:01.020157+07:00 app-5 CRON[1138246]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:00:01.620149+07:00 app-5 CRON[1138268]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:00:01.623125+07:00 app-5 CRON[1138246]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:05:01.003347+07:00 app-5 CRON[1138255]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:05:01.496594+07:00 app-5 CRON[1156644]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:05:01.508594+07:00 app-5 CRON[1156644]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:05:01.606201+07:00 app-5 CRON[1138255]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:10:01.054112+07:00 app-5 CRON[1156673]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:10:01.657164+07:00 app-5 CRON[1156673]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:10:11.072096+07:00 app-5 sshd-session[1156676]: Accepted publickey for ops from 10.20.5.12 port 34799 ssh2: ED25519 SHA256:xOJZQtpZJ7gkH9X3WosWdBKbNxz/asHsMEMFiRgLmJM
+2026-03-05T13:10:11.075187+07:00 app-5 sshd-session[1156676]: pam_unix(sshd:session): session opened for user ops(uid=1103) by ops
+2026-03-05T13:10:51.072073+07:00 app-5 sudo[1156693]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/systemctl status booking
+2026-03-05T13:10:51.080044+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-05T13:10:51.772324+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-05T13:13:31.072117+07:00 app-5 sudo[1156656]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u booking -n 200
+2026-03-05T13:13:31.080165+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-05T13:13:31.772178+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-05T13:15:01.086365+07:00 app-5 CRON[1156690]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:15:01.503083+07:00 app-5 CRON[1174912]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:15:01.515083+07:00 app-5 CRON[1174912]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:15:01.689333+07:00 app-5 CRON[1156690]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:17:01.521627+07:00 app-5 CRON[1174945]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:17:01.533627+07:00 app-5 CRON[1174945]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:20:01.026133+07:00 app-5 CRON[1174995]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:20:01.629210+07:00 app-5 CRON[1174995]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:24:11.072345+07:00 app-5 sshd-session[1156676]: pam_unix(sshd:session): session closed for user ops
+2026-03-05T13:25:01.054318+07:00 app-5 CRON[1174983]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:25:01.530390+07:00 app-5 CRON[1193257]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:25:01.542390+07:00 app-5 CRON[1193257]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:25:01.657200+07:00 app-5 CRON[1174983]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:30:01.010215+07:00 app-5 CRON[1193315]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:30:01.613046+07:00 app-5 CRON[1193315]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:35:01.029149+07:00 app-5 CRON[1193282]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:35:01.537502+07:00 app-5 CRON[1211511]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:35:01.549502+07:00 app-5 CRON[1211511]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:35:01.632305+07:00 app-5 CRON[1193282]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:40:01.007231+07:00 app-5 CRON[1211542]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:40:01.610319+07:00 app-5 CRON[1211542]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:45:01.060366+07:00 app-5 CRON[1211524]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:45:01.545058+07:00 app-5 CRON[1229839]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:45:01.557058+07:00 app-5 CRON[1229839]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:45:01.663357+07:00 app-5 CRON[1211524]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:50:01.010072+07:00 app-5 CRON[1229897]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:50:01.613266+07:00 app-5 CRON[1229897]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:55:01.070058+07:00 app-5 CRON[1229893]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:55:01.552916+07:00 app-5 CRON[1251282]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T13:55:01.564916+07:00 app-5 CRON[1251282]: pam_unix(cron:session): session closed for user root
+2026-03-05T13:55:01.673123+07:00 app-5 CRON[1229893]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:00:01.005275+07:00 app-5 CRON[1251298]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:00:01.020098+07:00 app-5 CRON[1251319]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:00:01.608039+07:00 app-5 CRON[1251298]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:00:01.623068+07:00 app-5 CRON[1251319]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:05:01.080154+07:00 app-5 CRON[1251285]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:05:01.560193+07:00 app-5 CRON[1284453]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:05:01.572193+07:00 app-5 CRON[1284453]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:05:01.683194+07:00 app-5 CRON[1251285]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:10:01.004300+07:00 app-5 CRON[1284460]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:10:01.607136+07:00 app-5 CRON[1284460]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:15:01.055136+07:00 app-5 CRON[1284499]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:15:01.568693+07:00 app-5 CRON[1302712]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:15:01.580693+07:00 app-5 CRON[1302712]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:15:01.658310+07:00 app-5 CRON[1284499]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:17:01.577418+07:00 app-5 CRON[1302748]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:17:01.589418+07:00 app-5 CRON[1302748]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:20:01.009233+07:00 app-5 CRON[1302807]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:20:01.612283+07:00 app-5 CRON[1302807]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:25:01.051069+07:00 app-5 CRON[1302803]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:25:01.586280+07:00 app-5 CRON[1320977]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:25:01.598280+07:00 app-5 CRON[1320977]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:25:01.654002+07:00 app-5 CRON[1302803]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:30:01.063238+07:00 app-5 CRON[1320987]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:30:01.666348+07:00 app-5 CRON[1320987]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:35:01.064305+07:00 app-5 CRON[1321014]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:35:01.591576+07:00 app-5 CRON[1339214]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:35:01.603576+07:00 app-5 CRON[1339214]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:35:01.667170+07:00 app-5 CRON[1321014]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:40:01.025054+07:00 app-5 CRON[1339266]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:40:01.628276+07:00 app-5 CRON[1339266]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:45:01.071236+07:00 app-5 CRON[1339269]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:45:01.604129+07:00 app-5 CRON[1357559]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:45:01.616129+07:00 app-5 CRON[1357559]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:45:01.674034+07:00 app-5 CRON[1339269]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:50:01.064076+07:00 app-5 CRON[1357569]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:50:01.667275+07:00 app-5 CRON[1357569]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:55:01.057143+07:00 app-5 CRON[1357591]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:55:01.609466+07:00 app-5 CRON[1375818]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T14:55:01.621466+07:00 app-5 CRON[1375818]: pam_unix(cron:session): session closed for user root
+2026-03-05T14:55:01.660222+07:00 app-5 CRON[1357591]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:00:01.003104+07:00 app-5 CRON[1375830]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:00:01.035160+07:00 app-5 CRON[1375856]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:00:01.606093+07:00 app-5 CRON[1375830]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:00:01.638235+07:00 app-5 CRON[1375856]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:05:01.076176+07:00 app-5 CRON[1375866]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:05:01.621950+07:00 app-5 CRON[1394147]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:05:01.633950+07:00 app-5 CRON[1394147]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:05:01.679114+07:00 app-5 CRON[1375866]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:10:01.037220+07:00 app-5 CRON[1394169]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:10:01.640081+07:00 app-5 CRON[1394169]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:15:01.068358+07:00 app-5 CRON[1394177]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:15:01.630621+07:00 app-5 CRON[1412369]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:15:01.642621+07:00 app-5 CRON[1412369]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:15:01.671315+07:00 app-5 CRON[1394177]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:17:01.641154+07:00 app-5 CRON[1412411]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:17:01.653154+07:00 app-5 CRON[1412411]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:20:01.066084+07:00 app-5 CRON[1412440]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:20:01.669351+07:00 app-5 CRON[1412440]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:25:01.016307+07:00 app-5 CRON[1412446]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:25:01.619145+07:00 app-5 CRON[1412446]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:25:01.653579+07:00 app-5 CRON[1430655]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:25:01.665579+07:00 app-5 CRON[1430655]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:30:01.035103+07:00 app-5 CRON[1430703]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:30:01.638307+07:00 app-5 CRON[1430703]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:35:01.040355+07:00 app-5 CRON[1430710]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:35:01.643323+07:00 app-5 CRON[1430710]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:35:01.657822+07:00 app-5 CRON[1448885]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:35:01.669822+07:00 app-5 CRON[1448885]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:40:01.074247+07:00 app-5 CRON[1448945]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:40:01.677077+07:00 app-5 CRON[1448945]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:40:31.144286+07:00 app-5 sshd-session[1448891]: Accepted publickey for deploy from 10.20.9.50 port 38833 ssh2: ED25519 SHA256:VZRaOdL/iLK2rYiFF73+Dhl028RcUp6kfa9Eg86V59c
+2026-03-05T15:40:31.147319+07:00 app-5 sshd-session[1448891]: pam_unix(sshd:session): session opened for user deploy(uid=1102) by deploy
+2026-03-05T15:40:51.144031+07:00 app-5 sudo[1448934]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/rsync -a /srv/release/ /srv/booking/
+2026-03-05T15:40:51.152317+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-05T15:40:51.844020+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-05T15:42:06.144024+07:00 app-5 sudo[1448920]: deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart booking
+2026-03-05T15:42:06.152319+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy
+2026-03-05T15:42:06.844385+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-05T15:45:01.047104+07:00 app-5 CRON[1448917]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:45:01.650322+07:00 app-5 CRON[1448917]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:45:01.666655+07:00 app-5 CRON[1472104]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:45:01.678655+07:00 app-5 CRON[1472104]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:46:31.144324+07:00 app-5 sshd-session[1448891]: pam_unix(sshd:session): session closed for user deploy
+2026-03-05T15:50:01.049077+07:00 app-5 CRON[1472149]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:50:01.652348+07:00 app-5 CRON[1472149]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:55:01.013014+07:00 app-5 CRON[1472152]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:55:01.616129+07:00 app-5 CRON[1472152]: pam_unix(cron:session): session closed for user root
+2026-03-05T15:55:01.678650+07:00 app-5 CRON[1503539]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T15:55:01.690650+07:00 app-5 CRON[1503539]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:00:01.032042+07:00 app-5 CRON[1503564]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:00:01.045038+07:00 app-5 CRON[1503555]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:00:01.635317+07:00 app-5 CRON[1503564]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:00:01.648179+07:00 app-5 CRON[1503555]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:05:01.084205+07:00 app-5 CRON[1503593]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:05:01.684170+07:00 app-5 CRON[1522005]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:05:01.687105+07:00 app-5 CRON[1503593]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:05:01.696170+07:00 app-5 CRON[1522005]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:10:01.014040+07:00 app-5 CRON[1522029]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:10:01.617081+07:00 app-5 CRON[1522029]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:15:01.030188+07:00 app-5 CRON[1522051]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:15:01.633197+07:00 app-5 CRON[1522051]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:15:01.703286+07:00 app-5 CRON[1540466]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:15:01.715286+07:00 app-5 CRON[1540466]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:17:01.713997+07:00 app-5 CRON[1540521]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:17:01.725997+07:00 app-5 CRON[1540521]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:20:01.014092+07:00 app-5 CRON[1540574]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:20:01.617029+07:00 app-5 CRON[1540574]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:25:01.069215+07:00 app-5 CRON[1540556]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:25:01.672071+07:00 app-5 CRON[1540556]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:25:01.727080+07:00 app-5 CRON[1558768]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:25:01.739080+07:00 app-5 CRON[1558768]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:30:01.029189+07:00 app-5 CRON[1558821]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:30:01.632141+07:00 app-5 CRON[1558821]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:35:01.018319+07:00 app-5 CRON[1558778]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:35:01.621283+07:00 app-5 CRON[1558778]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:35:01.733053+07:00 app-5 CRON[1577040]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:35:01.745053+07:00 app-5 CRON[1577040]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:40:01.027327+07:00 app-5 CRON[1577045]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:40:01.630009+07:00 app-5 CRON[1577045]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:45:01.075099+07:00 app-5 CRON[1577065]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:45:01.678104+07:00 app-5 CRON[1577065]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:45:01.742612+07:00 app-5 CRON[1595387]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:45:01.754612+07:00 app-5 CRON[1595387]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:50:01.048122+07:00 app-5 CRON[1595407]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:50:01.651356+07:00 app-5 CRON[1595407]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:55:01.037146+07:00 app-5 CRON[1595436]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:55:01.640353+07:00 app-5 CRON[1595436]: pam_unix(cron:session): session closed for user root
+2026-03-05T16:55:01.751472+07:00 app-5 CRON[1613694]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T16:55:01.763472+07:00 app-5 CRON[1613694]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:00:01.055002+07:00 app-5 CRON[1613697]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:00:01.084338+07:00 app-5 CRON[1613738]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:00:01.658024+07:00 app-5 CRON[1613697]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:00:01.687133+07:00 app-5 CRON[1613738]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:05:01.011175+07:00 app-5 CRON[1613742]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:05:01.614333+07:00 app-5 CRON[1613742]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:05:01.762171+07:00 app-5 CRON[1632097]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:05:01.774171+07:00 app-5 CRON[1632097]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:10:01.081016+07:00 app-5 CRON[1632110]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:10:01.684188+07:00 app-5 CRON[1632110]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:13:11.068144+07:00 app-5 sshd-session[1632143]: Accepted publickey for ops from 10.20.5.12 port 51736 ssh2: ED25519 SHA256:xOJZQtpZJ7gkH9X3WosWdBKbNxz/asHsMEMFiRgLmJM
+2026-03-05T17:13:11.071373+07:00 app-5 sshd-session[1632143]: pam_unix(sshd:session): session opened for user ops(uid=1103) by ops
+2026-03-05T17:13:51.068111+07:00 app-5 sudo[1632130]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/systemctl status booking
+2026-03-05T17:13:51.076367+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-05T17:13:51.768117+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-05T17:15:01.011021+07:00 app-5 CRON[1632125]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:15:01.614152+07:00 app-5 CRON[1632125]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:15:01.771925+07:00 app-5 CRON[1650444]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:15:01.783925+07:00 app-5 CRON[1650444]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:16:31.068246+07:00 app-5 sudo[1650497]: ops : TTY=pts/1 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u booking -n 200
+2026-03-05T17:16:31.076122+07:00 app-5 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ops
+2026-03-05T17:16:31.768002+07:00 app-5 sudo: pam_unix(sudo:session): session closed for user root
+2026-03-05T17:17:01.783848+07:00 app-5 CRON[1668551]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:17:01.795848+07:00 app-5 CRON[1668551]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:20:01.048015+07:00 app-5 CRON[1668555]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:20:01.651116+07:00 app-5 CRON[1668555]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:25:01.066379+07:00 app-5 CRON[1668601]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:25:01.669039+07:00 app-5 CRON[1668601]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:25:01.799852+07:00 app-5 CRON[1668733]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:25:01.811852+07:00 app-5 CRON[1668733]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:27:11.068194+07:00 app-5 sshd-session[1632143]: pam_unix(sshd:session): session closed for user ops
+2026-03-05T17:30:01.025327+07:00 app-5 CRON[1668736]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:30:01.628043+07:00 app-5 CRON[1668736]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:35:01.008367+07:00 app-5 CRON[1668764]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:35:01.611153+07:00 app-5 CRON[1668764]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:35:01.807396+07:00 app-5 CRON[1689477]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:35:01.819396+07:00 app-5 CRON[1689477]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:40:01.032113+07:00 app-5 CRON[1689533]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:40:01.635144+07:00 app-5 CRON[1689533]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:45:01.027090+07:00 app-5 CRON[1689495]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:45:01.630379+07:00 app-5 CRON[1689495]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:45:01.818327+07:00 app-5 CRON[1723397]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:45:01.830327+07:00 app-5 CRON[1723397]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:50:01.047390+07:00 app-5 CRON[1723422]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:50:01.650337+07:00 app-5 CRON[1723422]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:55:01.071275+07:00 app-5 CRON[1723444]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:55:01.674141+07:00 app-5 CRON[1723444]: pam_unix(cron:session): session closed for user root
+2026-03-05T17:55:01.823354+07:00 app-5 CRON[1741631]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T17:55:01.835354+07:00 app-5 CRON[1741631]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:00:01.013260+07:00 app-5 CRON[1741670]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:00:01.045284+07:00 app-5 CRON[1741655]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:00:01.616177+07:00 app-5 CRON[1741670]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:00:01.648218+07:00 app-5 CRON[1741655]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:05:01.069121+07:00 app-5 CRON[1741660]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:05:01.672313+07:00 app-5 CRON[1741660]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:05:01.840279+07:00 app-5 CRON[1759927]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:05:01.852279+07:00 app-5 CRON[1759927]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:10:01.020314+07:00 app-5 CRON[1759963]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:10:01.623054+07:00 app-5 CRON[1759963]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:15:01.023320+07:00 app-5 CRON[1759938]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:15:01.626208+07:00 app-5 CRON[1759938]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:15:01.855025+07:00 app-5 CRON[1778218]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:15:01.867025+07:00 app-5 CRON[1778218]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:17:01.864312+07:00 app-5 CRON[1778276]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:17:01.876312+07:00 app-5 CRON[1778276]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:20:01.015288+07:00 app-5 CRON[1778327]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:20:01.618248+07:00 app-5 CRON[1778327]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:25:01.086114+07:00 app-5 CRON[1778303]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:25:01.689318+07:00 app-5 CRON[1778303]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:25:01.874599+07:00 app-5 CRON[1796468]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:25:01.886599+07:00 app-5 CRON[1796468]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:30:01.004352+07:00 app-5 CRON[1796495]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:30:01.034333+07:00 app-5 CRON[1796509]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:30:01.607165+07:00 app-5 CRON[1796495]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:30:01.637319+07:00 app-5 CRON[1796509]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:35:01.075137+07:00 app-5 CRON[1796493]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:35:01.678146+07:00 app-5 CRON[1796493]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:35:01.895995+07:00 app-5 CRON[1814690]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:35:01.907995+07:00 app-5 CRON[1814690]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:40:01.048327+07:00 app-5 CRON[1814725]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:40:01.651233+07:00 app-5 CRON[1814725]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:45:01.059130+07:00 app-5 CRON[1814745]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:45:01.662316+07:00 app-5 CRON[1814745]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:45:01.906135+07:00 app-5 CRON[1832938]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:45:01.918135+07:00 app-5 CRON[1832938]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:50:01.026077+07:00 app-5 CRON[1832948]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:50:01.629334+07:00 app-5 CRON[1832948]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:55:01.048018+07:00 app-5 CRON[1832951]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:55:01.651299+07:00 app-5 CRON[1832951]: pam_unix(cron:session): session closed for user root
+2026-03-05T18:55:01.913842+07:00 app-5 CRON[1852559]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T18:55:01.925842+07:00 app-5 CRON[1852559]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:00:01.005175+07:00 app-5 CRON[1852592]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:00:01.076111+07:00 app-5 CRON[1852578]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:00:01.608100+07:00 app-5 CRON[1852592]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:00:01.679279+07:00 app-5 CRON[1852578]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:05:01.079218+07:00 app-5 CRON[1852573]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:05:01.682235+07:00 app-5 CRON[1852573]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:05:01.924715+07:00 app-5 CRON[1870957]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:05:01.936715+07:00 app-5 CRON[1870957]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:10:01.028205+07:00 app-5 CRON[1871011]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:10:01.631271+07:00 app-5 CRON[1871011]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:15:01.034161+07:00 app-5 CRON[1870991]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:15:01.637057+07:00 app-5 CRON[1870991]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:15:01.930919+07:00 app-5 CRON[1889154]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:15:01.942919+07:00 app-5 CRON[1889154]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:17:01.937473+07:00 app-5 CRON[1907233]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:17:01.949473+07:00 app-5 CRON[1907233]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:20:01.086099+07:00 app-5 CRON[1907291]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:20:01.689102+07:00 app-5 CRON[1907291]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:25:01.028381+07:00 app-5 CRON[1907238]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:25:01.631364+07:00 app-5 CRON[1907238]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:25:01.948836+07:00 app-5 CRON[1907372]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:25:01.960836+07:00 app-5 CRON[1907372]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:30:01.027215+07:00 app-5 CRON[1907392]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:30:01.630367+07:00 app-5 CRON[1907392]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:35:01.039185+07:00 app-5 CRON[1907394]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:35:01.642316+07:00 app-5 CRON[1907394]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:35:01.958434+07:00 app-5 CRON[1943646]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:35:01.970434+07:00 app-5 CRON[1943646]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:40:01.024019+07:00 app-5 CRON[1943698]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:40:01.627007+07:00 app-5 CRON[1943698]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:45:01.012363+07:00 app-5 CRON[1943683]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:45:01.615036+07:00 app-5 CRON[1943683]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:45:01.967829+07:00 app-5 CRON[1961911]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:45:01.979829+07:00 app-5 CRON[1961911]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:50:01.045251+07:00 app-5 CRON[1961935]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:50:01.648044+07:00 app-5 CRON[1961935]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:55:01.002003+07:00 app-5 CRON[1961922]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:55:01.605257+07:00 app-5 CRON[1961922]: pam_unix(cron:session): session closed for user root
+2026-03-05T19:55:01.976122+07:00 app-5 CRON[1980156]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T19:55:01.988122+07:00 app-5 CRON[1980156]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:00:01.022074+07:00 app-5 CRON[1980201]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:00:01.056310+07:00 app-5 CRON[1980162]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:00:01.625167+07:00 app-5 CRON[1980201]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:00:01.659088+07:00 app-5 CRON[1980162]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:05:01.066362+07:00 app-5 CRON[1980206]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:05:01.669368+07:00 app-5 CRON[1980206]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:05:01.987854+07:00 app-5 CRON[1998451]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:05:01.999854+07:00 app-5 CRON[1998451]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:10:01.074189+07:00 app-5 CRON[1998485]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:10:01.677229+07:00 app-5 CRON[1998485]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:15:01.087251+07:00 app-5 CRON[1998508]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:15:01.690324+07:00 app-5 CRON[1998508]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:15:01.993537+07:00 app-5 CRON[2016685]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:15:02.005537+07:00 app-5 CRON[2016685]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:17:01.005453+07:00 app-5 CRON[2016719]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:17:01.017453+07:00 app-5 CRON[2016719]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:20:01.054243+07:00 app-5 CRON[2016751]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:20:01.657207+07:00 app-5 CRON[2016751]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:25:01.014294+07:00 app-5 CRON[2034900]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:25:01.026294+07:00 app-5 CRON[2034900]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:25:01.054318+07:00 app-5 CRON[2016724]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:25:01.657385+07:00 app-5 CRON[2016724]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:30:01.086140+07:00 app-5 CRON[2034938]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:30:01.689007+07:00 app-5 CRON[2034938]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:35:01.024298+07:00 app-5 CRON[2053222]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:35:01.036298+07:00 app-5 CRON[2053222]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:35:01.052009+07:00 app-5 CRON[2034912]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:35:01.655145+07:00 app-5 CRON[2034912]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:40:01.063157+07:00 app-5 CRON[2053231]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:40:01.666289+07:00 app-5 CRON[2053231]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:45:01.029243+07:00 app-5 CRON[2071491]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:45:01.041243+07:00 app-5 CRON[2071491]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:45:01.080098+07:00 app-5 CRON[2053262]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:45:01.683114+07:00 app-5 CRON[2053262]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:50:01.037009+07:00 app-5 CRON[2071540]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:50:01.640058+07:00 app-5 CRON[2071540]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:55:01.039124+07:00 app-5 CRON[2089820]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:55:01.051124+07:00 app-5 CRON[2089820]: pam_unix(cron:session): session closed for user root
+2026-03-05T20:55:01.060231+07:00 app-5 CRON[2071508]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T20:55:01.663159+07:00 app-5 CRON[2071508]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:00:01.073355+07:00 app-5 CRON[2089869]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:00:01.081155+07:00 app-5 CRON[2089866]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:00:01.676096+07:00 app-5 CRON[2089869]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:00:01.684166+07:00 app-5 CRON[2089866]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:05:01.002055+07:00 app-5 CRON[2089860]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:05:01.049795+07:00 app-5 CRON[2108136]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:05:01.061795+07:00 app-5 CRON[2108136]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:05:01.605094+07:00 app-5 CRON[2089860]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:10:01.019318+07:00 app-5 CRON[2108163]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:10:01.622181+07:00 app-5 CRON[2108163]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:15:01.055726+07:00 app-5 CRON[2126368]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:15:01.067726+07:00 app-5 CRON[2126368]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:15:01.082143+07:00 app-5 CRON[2108171]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:15:01.685295+07:00 app-5 CRON[2108171]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:17:01.065762+07:00 app-5 CRON[2144464]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:17:01.077762+07:00 app-5 CRON[2144464]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:20:01.047040+07:00 app-5 CRON[2144519]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:20:01.650181+07:00 app-5 CRON[2144519]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:25:01.052042+07:00 app-5 CRON[2144487]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:25:01.075168+07:00 app-5 CRON[2162696]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:25:01.087168+07:00 app-5 CRON[2162696]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:25:01.655253+07:00 app-5 CRON[2144487]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:30:01.048034+07:00 app-5 CRON[2162741]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:30:01.651182+07:00 app-5 CRON[2162741]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:35:01.022004+07:00 app-5 CRON[2162710]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:35:01.080630+07:00 app-5 CRON[2180919]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:35:01.092630+07:00 app-5 CRON[2180919]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:35:01.625036+07:00 app-5 CRON[2162710]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:40:01.049016+07:00 app-5 CRON[2180975]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:40:01.652131+07:00 app-5 CRON[2180975]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:45:01.042096+07:00 app-5 CRON[2180978]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:45:01.088612+07:00 app-5 CRON[2199204]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:45:01.100612+07:00 app-5 CRON[2199204]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:45:01.645130+07:00 app-5 CRON[2180978]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:50:01.047125+07:00 app-5 CRON[2199213]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:50:01.650218+07:00 app-5 CRON[2199213]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:55:01.087289+07:00 app-5 CRON[2199250]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:55:01.097411+07:00 app-5 CRON[2217484]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T21:55:01.109411+07:00 app-5 CRON[2217484]: pam_unix(cron:session): session closed for user root
+2026-03-05T21:55:01.690284+07:00 app-5 CRON[2199250]: pam_unix(cron:session): session closed for user root
+2026-03-05T22:00:01.068223+07:00 app-5 CRON[2217503]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T22:00:01.086122+07:00 app-5 CRON[2217512]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T22:00:01.671335+07:00 app-5 CRON[2217503]: pam_unix(cron:session): session closed for user root
+2026-03-05T22:00:01.689170+07:00 app-5 CRON[2217512]: pam_unix(cron:session): session closed for user root
+2026-03-05T22:05:01.024360+07:00 app-5 CRON[2217490]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T22:05:01.106733+07:00 app-5 CRON[2236223]: pam_unix(cron:session): session opened for user root(uid=0) by root
+2026-03-05T22:05:01.118733+07:00 app-5 CRON[2236223]: pam_unix(cron:session): session closed for user root
+2026-03-05T22:05:01.627277+07:00 app-5 CRON[2217490]: pam_unix(cron:session): session closed for user root

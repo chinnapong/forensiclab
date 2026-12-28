@@ -1,0 +1,5 @@
+change,start_utc,end_utc,host,account,source_ip,activity,status
+CHG-526,2026-03-06T03:00:00Z,2026-03-06T03:30:00Z,DESK-14,itadmin,10.20.5.5,printer driver check,approved
+CHG-530,2026-03-06T04:15:00Z,2026-03-06T05:00:00Z,DESK-14,sec-test,10.20.5.40,endpoint detection test with a known credential tool; output in C:\Tools\CHG-530.txt,approved
+standing,,,all desktops,SYSTEM,,"health.ps1 in C:\Ops, every hour, contacts 10.20.9.11",approved
+standing,,,DESK-14,SYSTEM,,daily archive of C:\Forms in C:\Backups,approved

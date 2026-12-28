@@ -1,0 +1,14 @@
+CASE R2. Host relay-2, a gateway in the server network. All times carry the offset +07:00.
+Report from the operator: "Somebody is attacking SSH. Fail2ban is banning people all day. Is it serious?"
+
+COLLECTION
+auth.log, syslog and fail2ban.log were copied from the host on 7 March 2026 at 13:05. They begin on 1 March at 00:05.
+syslog is filtered. Rare messages, user-manager messages and remote messages were removed before delivery.
+The journal, the audit log, the firewall log and the home directories were not collected.
+
+KNOWN STATE
+Account backup    one nightly job from 10.20.9.8, SSH key, about 02:10
+Administrators    admin-a, admin-b, admin-c, password login from the staff networks 10.64.0.0/13
+Fail2ban policy   three failures within 60 seconds, ban for 10 minutes
+Accounts          no change request for relay-2 in this week
+10.20.9.30        no entry in the client register

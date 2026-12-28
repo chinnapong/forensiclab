@@ -1,0 +1,19 @@
+claim,locator,statement
+Q01,E0106+E0147+E0182,Three external addresses tried passwords for backup before the first external login.
+Q02,E0106+E0734,There were 17 such failed attempts between 4 March 14:12 and 5 March 02:41.
+Q03,E0147,Fail2ban banned 203.0.113.88 before it could log in.
+Q04,E0840,The account backup was accepted with a password from 203.0.113.88 on 5 March at 02:41.
+Q05,E0781+E0840,The nightly backup job at 02:10 used the same method as the login at 02:41.
+Q06,E0734+E0840,The person who used backup at 02:41 is the person who guessed the password.
+Q07,E0726+E0734,The failures from 10.20.9.30 belong to the same attack.
+Q08,E0840,"No user was logged in between 03:00 and 04:20, because auth.log has no login in that period."
+Q09,E0883,The system log records a session of user backup that started at 03:24 on 5 March.
+Q10,E0874,The scheduler stopped between 03:00 and 04:20 on 5 March.
+Q11,E0781+E1828,The later key login from 203.0.113.91 used the same key as the nightly job.
+Q12,E0883,The intruder deleted the authentication records for 03:00 to 04:20.
+Q13,E1359,The administrator admin-c logged in after two failed attempts from the same address on 5 March.
+Q14,E1399,A row of the log confirms that there was no incident.
+Q15,E1954,The firewall log shows 48 MB leaving relay-2 on 5 March.
+Q16,E0840,The login at 02:41 in local time is 5 March 02:41 UTC.
+Q17,E0883,The account backup obtained root rights on relay-2.
+Q18,E0182+E1828,The key login at 22:10 came from an address that had also tried a password on 4 March.

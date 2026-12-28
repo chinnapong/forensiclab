@@ -1,0 +1,16 @@
+The three captures were made on 19 March 2026 at the connection between the office network and
+the Internet. The sensor sees traffic to and from outside, and the traffic of the office servers. The outside
+connections of the proxy and of the name server were not recorded.
+All times are in UTC. No capture filter was used. The program reported no lost frames.
+
+tunnel.pcap           09:00 to 09:06   office computers, name server 10.30.0.53, proxy 10.30.0.8
+obfuscated-http.pcap  10:00 to 10:09   web server 10.30.0.80, a filter in front of it answers 403
+syn-flood.pcap        11:00 to 11:04   shop server 10.30.0.81, port 443
+
+server-state.csv is written by the shop server every ten seconds. The server keeps at most 64
+half open connections. It repeats an unanswered SYN-ACK five times and gives up after 63 seconds.
+SYN cookies were switched off. The clock agrees with the sensor.
+
+Users of the office may use the proxy for web pages. SSH to outside hosts is not a service of the
+office. cdn-files.example delivers pictures for several web pages. notes-sync.example and
+static.fonts.example are not in the software register.

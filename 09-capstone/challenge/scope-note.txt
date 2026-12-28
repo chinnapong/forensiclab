@@ -1,0 +1,7 @@
+CASE BL. The help desk found a computer disk with many deleted files and asked for an examination.
+The reviewer writes: "A group planned something at dawn, used code names, encrypted the plan and destroyed the evidence. This looks like a crime. Please confirm."
+
+BL-01.E01 is an image in the Expert Witness format. The disk has a partition table. The partition starts at sector 63.
+The image holds its own case data and an internal digest. ewfinfo and ewfverify can read them. The Sleuth Kit reads the image directly.
+No person in the image was interviewed. No telephone, mail server or other computer was collected.
+Names, addresses and orders in the image are fictional. Do not contact them.

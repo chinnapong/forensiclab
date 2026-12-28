@@ -1,0 +1,7 @@
+change,start,end,system,account,source,activity,status
+CHG-500,2026-03-03T14:00:00+07:00,2026-03-03T15:00:00+07:00,app-1 to app-5; db-1,ops,10.20.5.12,add scheduled job backup-check,approved
+CHG-503,2026-03-03T10:00:00+07:00,2026-03-05T16:30:00+07:00,app-1 to app-5,deploy,10.20.9.50,application release twice a day at 10:05 and 15:40,approved
+CHG-507,2026-03-04T16:00:00+07:00,2026-03-04T17:00:00+07:00,app-1 to app-5,ops,10.20.5.12,add scheduled job log-trim,approved
+CHG-509,2026-02-24T09:00:00+07:00,2026-02-24T10:00:00+07:00,app-3,ops,10.20.5.12,add scheduled job cert-renew,approved
+CHG-498,2026-02-10T09:00:00+07:00,2026-02-10T10:00:00+07:00,db-1,ops,10.20.5.12,add scheduled job pg-vacuum,approved
+CHG-512,2026-03-05T09:00:00+07:00,2026-03-05T12:00:00+07:00,app-5,ops,10.20.5.12,review of service health checks; no change on the host,draft

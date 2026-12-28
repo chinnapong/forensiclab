@@ -1,10 +1,10 @@
-# From Normal Behavior to Forensic Evidence
+# Lab 1: Compare reference and incident evidence
 
-Compare the incident excerpt with the two reference runs. The project compiled the fictional reference table from scheduler and receiver observations for two earlier runs of the same workflow. The incident excerpt is registered separately as E01.
+This is the short case for the section *Lab 1* of the book. The questions are given there. Read the reference runs, case brief, scheduler excerpt, evidence register and custody ledger. Compare `JOB-07` with the two reference runs, state two explanations and find the custody row that leaves a question open.
 
 ## Submit
 
-Submit the baseline and its limits, the deviation, two hypotheses, one custody exception, and a supported finding.
+One page with the investigation worksheet. Cite an exact row or timestamp for each statement.
 
 ## Provenance
 
@@ -12,9 +12,10 @@ The project authored these fictional exhibits for this lab. They adapt concepts 
 
 ## Included evidence
 
-- Reference runs for 1 and 2 February in the companion CSV
-
 - `case-brief.txt`
 - `custody.csv`
 - `evidence-register.csv`
+- `reference-runs.csv`
 - `scheduler-excerpt.log`
+
+The directory `challenge/` holds the evidence for *Challenge 1*. It has its own README and manifest.

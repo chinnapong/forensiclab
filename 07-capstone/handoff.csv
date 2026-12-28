@@ -1,5 +1,0 @@
-id,file,producer,collection_utc,collected_by,handoff_detail
-C01,linux-auth.log,labgw,2026-02-04T09:00:00Z,Collection officer,text excerpt
-C02,windows-security.csv,LABWIN-C,2026-02-04T09:08:00Z,Collection officer,filtered Security export
-C03,receiver.csv,receiver-1,2026-02-04T09:12:00Z,Receiver operator,selected records
-C04,room-export.jpg,,2026-02-04T09:13:00Z,Help desk,forwarded file with original source unrecorded

@@ -1,10 +1,10 @@
-# When a File Looks Like Something Else
+# Lab 3: Describe each layer
 
-Compare file names with signatures and structures. Compare the images visually and compare their bytes. Distinguish a documented metadata field, bytes after a standard end marker, and a pixel difference whose cause is unknown.
+This is the short case for the section *Lab 3* of the book. The questions are given there. Use `sample-a.png` as the reference. For each other exhibit, compare the presented type with the observed structure and give an exact locator.
 
 ## Submit
 
-Submit a table of presented type, supported interpretation, exact location or structure, and one benign alternative for each discrepancy.
+A table with four columns: presented type, observed structure, locator and alternative explanation.
 
 ## Provenance
 
@@ -12,10 +12,11 @@ The project authored these fictional exhibits for this lab. They adapt concepts 
 
 ## Lab notes
 
-Use `file`, `xxd`, and a text viewer. The samples carry only inert classroom data. The two near-identical image renderings illustrate ambiguity and do not require a hidden-message decoder.
+Use `file`, `xxd`, and a text viewer. The samples carry only inert classroom data. The file `cover-damaged.png` does not open in a viewer. Repair a copy and leave the exhibit unchanged. The two near-identical image renderings illustrate ambiguity and do not require a hidden-message decoder.
 
 ## Included evidence
 
+- `cover-damaged.png`
 - `label-encoded.txt`
 - `minutes.dat`
 - `receipt.jpg`
@@ -23,3 +24,5 @@ Use `file`, `xxd`, and a text viewer. The samples carry only inert classroom dat
 - `sample-b.png`
 - `sample-c.png`
 - `sample-d.png`
+
+The directory `challenge/` holds the evidence for *Challenge 3*. It has its own README and manifest.

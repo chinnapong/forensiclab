@@ -1,0 +1,8 @@
+RECOVERED KEYCARD
+Cipher: AES-256-CBC
+KDF: PBKDF2-HMAC-SHA256
+Iterations: 100000
+Container: CTF1 | salt (16 bytes) | IV (16 bytes) | ciphertext
+Passphrase pattern: CALLSIGN-LOCKER
+Callsign: MOONLIGHT
+Locker: 17

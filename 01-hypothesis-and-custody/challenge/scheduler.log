@@ -1,0 +1,1823 @@
+2026-01-05T00:45:00Z schedule-01 MAP-01-19 MAP_REFRESH started
+2026-01-05T00:45:18Z schedule-01 MAP-01-19 MAP_REFRESH local process finished status=0
+2026-01-05T01:00:00Z schedule-01 STA-01 STAFF_SYNC started
+2026-01-05T01:00:35Z schedule-01 STA-01 STAFF_SYNC local process finished status=0
+2026-01-05T01:45:00Z schedule-01 MAP-01-20 MAP_REFRESH started
+2026-01-05T01:45:37Z schedule-01 MAP-01-20 MAP_REFRESH local process finished status=0
+2026-01-05T02:30:00Z schedule-01 LOG-01 LOG_ARCHIVE started
+2026-01-05T02:30:42Z schedule-01 LOG-01 LOG_ARCHIVE local process finished status=0
+2026-01-05T02:45:00Z schedule-01 MAP-01-21 MAP_REFRESH started
+2026-01-05T02:45:25Z schedule-01 MAP-01-21 MAP_REFRESH local process finished status=0
+2026-01-05T03:45:00Z schedule-01 MAP-01-22 MAP_REFRESH started
+2026-01-05T03:45:31Z schedule-01 MAP-01-22 MAP_REFRESH local process finished status=0
+2026-01-05T04:45:00Z schedule-01 MAP-01-23 MAP_REFRESH started
+2026-01-05T04:45:49Z schedule-01 MAP-01-23 MAP_REFRESH local process finished status=0
+2026-01-05T05:45:00Z schedule-01 MAP-01-00 MAP_REFRESH started
+2026-01-05T05:45:10Z schedule-01 MAP-01-00 MAP_REFRESH local process finished status=0
+2026-01-05T06:20:00Z schedule-01 NOT-01 NOTICE_MAIL started
+2026-01-05T06:20:05Z schedule-01 NOT-01 NOTICE_MAIL local process finished status=0
+2026-01-05T06:45:00Z schedule-01 MAP-01-01 MAP_REFRESH started
+2026-01-05T06:45:25Z schedule-01 MAP-01-01 MAP_REFRESH local process finished status=0
+2026-01-05T07:10:00Z schedule-01 ROO-01 ROOM_EXPORT started
+2026-01-05T07:10:01Z schedule-01 ROO-01 ROOM_EXPORT staged name=ROOMS.CSV bytes=50610
+2026-01-05T07:10:02Z schedule-01 ROO-01 ROOM_EXPORT local process finished status=0
+2026-01-05T07:45:00Z schedule-01 MAP-01-02 MAP_REFRESH started
+2026-01-05T07:45:19Z schedule-01 MAP-01-02 MAP_REFRESH local process finished status=0
+2026-01-05T08:45:00Z schedule-01 MAP-01-03 MAP_REFRESH started
+2026-01-05T08:45:40Z schedule-01 MAP-01-03 MAP_REFRESH local process finished status=0
+2026-01-05T09:45:00Z schedule-01 MAP-01-04 MAP_REFRESH started
+2026-01-05T09:45:03Z schedule-01 MAP-01-04 MAP_REFRESH local process finished status=0
+2026-01-05T10:45:00Z schedule-01 MAP-01-05 MAP_REFRESH started
+2026-01-05T10:45:34Z schedule-01 MAP-01-05 MAP_REFRESH local process finished status=0
+2026-01-05T11:45:00Z schedule-01 MAP-01-06 MAP_REFRESH started
+2026-01-05T11:45:22Z schedule-01 MAP-01-06 MAP_REFRESH local process finished status=0
+2026-01-05T12:45:00Z schedule-01 MAP-01-07 MAP_REFRESH started
+2026-01-05T12:45:39Z schedule-01 MAP-01-07 MAP_REFRESH local process finished status=0
+2026-01-05T13:45:00Z schedule-01 MAP-01-08 MAP_REFRESH started
+2026-01-05T13:45:16Z schedule-01 MAP-01-08 MAP_REFRESH local process finished status=0
+2026-01-05T14:45:00Z schedule-01 MAP-01-09 MAP_REFRESH started
+2026-01-05T14:45:12Z schedule-01 MAP-01-09 MAP_REFRESH local process finished status=0
+2026-01-05T15:45:00Z schedule-01 MAP-01-10 MAP_REFRESH started
+2026-01-05T15:45:17Z schedule-01 MAP-01-10 MAP_REFRESH local process finished status=0
+2026-01-05T16:45:00Z schedule-01 MAP-01-11 MAP_REFRESH started
+2026-01-05T16:45:11Z schedule-01 MAP-01-11 MAP_REFRESH local process finished status=0
+2026-01-05T17:45:00Z schedule-01 MAP-01-12 MAP_REFRESH started
+2026-01-05T17:45:18Z schedule-01 MAP-01-12 MAP_REFRESH local process finished status=0
+2026-01-05T18:45:00Z schedule-01 MAP-01-13 MAP_REFRESH started
+2026-01-05T18:45:08Z schedule-01 MAP-01-13 MAP_REFRESH local process finished status=0
+2026-01-05T19:45:00Z schedule-01 MAP-01-14 MAP_REFRESH started
+2026-01-05T19:45:14Z schedule-01 MAP-01-14 MAP_REFRESH local process finished status=0
+2026-01-05T20:45:00Z schedule-01 MAP-01-15 MAP_REFRESH started
+2026-01-05T20:45:47Z schedule-01 MAP-01-15 MAP_REFRESH local process finished status=0
+2026-01-05T21:45:00Z schedule-01 MAP-01-16 MAP_REFRESH started
+2026-01-05T21:45:43Z schedule-01 MAP-01-16 MAP_REFRESH local process finished status=0
+2026-01-05T22:45:00Z schedule-01 MAP-01-17 MAP_REFRESH started
+2026-01-05T22:45:22Z schedule-01 MAP-01-17 MAP_REFRESH local process finished status=0
+2026-01-05T23:45:00Z schedule-01 MAP-01-18 MAP_REFRESH started
+2026-01-05T23:45:47Z schedule-01 MAP-01-18 MAP_REFRESH local process finished status=0
+2026-01-06T00:45:00Z schedule-01 MAP-02-19 MAP_REFRESH started
+2026-01-06T00:45:40Z schedule-01 MAP-02-19 MAP_REFRESH local process finished status=0
+2026-01-06T01:00:00Z schedule-01 STA-02 STAFF_SYNC started
+2026-01-06T01:00:35Z schedule-01 STA-02 STAFF_SYNC local process finished status=0
+2026-01-06T01:45:00Z schedule-01 MAP-02-20 MAP_REFRESH started
+2026-01-06T01:45:04Z schedule-01 MAP-02-20 MAP_REFRESH local process finished status=0
+2026-01-06T02:30:00Z schedule-01 LOG-02 LOG_ARCHIVE started
+2026-01-06T02:30:34Z schedule-01 LOG-02 LOG_ARCHIVE local process finished status=0
+2026-01-06T02:45:00Z schedule-01 MAP-02-21 MAP_REFRESH started
+2026-01-06T02:45:16Z schedule-01 MAP-02-21 MAP_REFRESH local process finished status=0
+2026-01-06T03:45:00Z schedule-01 MAP-02-22 MAP_REFRESH started
+2026-01-06T03:45:06Z schedule-01 MAP-02-22 MAP_REFRESH local process finished status=0
+2026-01-06T04:45:00Z schedule-01 MAP-02-23 MAP_REFRESH started
+2026-01-06T04:45:49Z schedule-01 MAP-02-23 MAP_REFRESH local process finished status=0
+2026-01-06T05:45:00Z schedule-01 MAP-02-00 MAP_REFRESH started
+2026-01-06T05:45:31Z schedule-01 MAP-02-00 MAP_REFRESH local process finished status=0
+2026-01-06T06:20:00Z schedule-01 NOT-02 NOTICE_MAIL started
+2026-01-06T06:20:32Z schedule-01 NOT-02 NOTICE_MAIL local process finished status=0
+2026-01-06T06:45:00Z schedule-01 MAP-02-01 MAP_REFRESH started
+2026-01-06T06:45:20Z schedule-01 MAP-02-01 MAP_REFRESH local process finished status=0
+2026-01-06T07:10:00Z schedule-01 ROO-02 ROOM_EXPORT started
+2026-01-06T07:10:01Z schedule-01 ROO-02 ROOM_EXPORT staged name=ROOMS.CSV bytes=50041
+2026-01-06T07:10:02Z schedule-01 ROO-02 ROOM_EXPORT local process finished status=0
+2026-01-06T07:45:00Z schedule-01 MAP-02-02 MAP_REFRESH started
+2026-01-06T07:45:12Z schedule-01 MAP-02-02 MAP_REFRESH local process finished status=0
+2026-01-06T08:45:00Z schedule-01 MAP-02-03 MAP_REFRESH started
+2026-01-06T08:45:39Z schedule-01 MAP-02-03 MAP_REFRESH local process finished status=0
+2026-01-06T09:45:00Z schedule-01 MAP-02-04 MAP_REFRESH started
+2026-01-06T09:45:42Z schedule-01 MAP-02-04 MAP_REFRESH local process finished status=0
+2026-01-06T10:45:00Z schedule-01 MAP-02-05 MAP_REFRESH started
+2026-01-06T10:45:39Z schedule-01 MAP-02-05 MAP_REFRESH local process finished status=0
+2026-01-06T11:45:00Z schedule-01 MAP-02-06 MAP_REFRESH started
+2026-01-06T11:45:31Z schedule-01 MAP-02-06 MAP_REFRESH local process finished status=0
+2026-01-06T12:45:00Z schedule-01 MAP-02-07 MAP_REFRESH started
+2026-01-06T12:45:20Z schedule-01 MAP-02-07 MAP_REFRESH local process finished status=0
+2026-01-06T13:45:00Z schedule-01 MAP-02-08 MAP_REFRESH started
+2026-01-06T13:45:19Z schedule-01 MAP-02-08 MAP_REFRESH local process finished status=0
+2026-01-06T14:45:00Z schedule-01 MAP-02-09 MAP_REFRESH started
+2026-01-06T14:45:31Z schedule-01 MAP-02-09 MAP_REFRESH local process finished status=0
+2026-01-06T15:45:00Z schedule-01 MAP-02-10 MAP_REFRESH started
+2026-01-06T15:45:42Z schedule-01 MAP-02-10 MAP_REFRESH local process finished status=0
+2026-01-06T16:45:00Z schedule-01 MAP-02-11 MAP_REFRESH started
+2026-01-06T16:45:37Z schedule-01 MAP-02-11 MAP_REFRESH local process finished status=0
+2026-01-06T17:45:00Z schedule-01 MAP-02-12 MAP_REFRESH started
+2026-01-06T17:45:38Z schedule-01 MAP-02-12 MAP_REFRESH local process finished status=0
+2026-01-06T18:45:00Z schedule-01 MAP-02-13 MAP_REFRESH started
+2026-01-06T18:45:01Z schedule-01 MAP-02-13 MAP_REFRESH local process finished status=0
+2026-01-06T19:45:00Z schedule-01 MAP-02-14 MAP_REFRESH started
+2026-01-06T19:45:05Z schedule-01 MAP-02-14 MAP_REFRESH local process finished status=0
+2026-01-06T20:45:00Z schedule-01 MAP-02-15 MAP_REFRESH started
+2026-01-06T20:45:17Z schedule-01 MAP-02-15 MAP_REFRESH local process finished status=0
+2026-01-06T21:45:00Z schedule-01 MAP-02-16 MAP_REFRESH started
+2026-01-06T21:45:07Z schedule-01 MAP-02-16 MAP_REFRESH local process finished status=0
+2026-01-06T22:45:00Z schedule-01 MAP-02-17 MAP_REFRESH started
+2026-01-06T22:45:38Z schedule-01 MAP-02-17 MAP_REFRESH local process finished status=0
+2026-01-06T23:45:00Z schedule-01 MAP-02-18 MAP_REFRESH started
+2026-01-06T23:45:49Z schedule-01 MAP-02-18 MAP_REFRESH local process finished status=0
+2026-01-07T00:45:00Z schedule-01 MAP-03-19 MAP_REFRESH started
+2026-01-07T00:45:13Z schedule-01 MAP-03-19 MAP_REFRESH local process finished status=0
+2026-01-07T01:00:00Z schedule-01 STA-03 STAFF_SYNC started
+2026-01-07T01:00:05Z schedule-01 STA-03 STAFF_SYNC local process finished status=0
+2026-01-07T01:45:00Z schedule-01 MAP-03-20 MAP_REFRESH started
+2026-01-07T01:45:29Z schedule-01 MAP-03-20 MAP_REFRESH local process finished status=0
+2026-01-07T02:30:00Z schedule-01 LOG-03 LOG_ARCHIVE started
+2026-01-07T02:30:24Z schedule-01 LOG-03 LOG_ARCHIVE local process finished status=0
+2026-01-07T02:45:00Z schedule-01 MAP-03-21 MAP_REFRESH started
+2026-01-07T02:45:13Z schedule-01 MAP-03-21 MAP_REFRESH local process finished status=0
+2026-01-07T03:45:00Z schedule-01 MAP-03-22 MAP_REFRESH started
+2026-01-07T03:45:16Z schedule-01 MAP-03-22 MAP_REFRESH local process finished status=0
+2026-01-07T04:45:00Z schedule-01 MAP-03-23 MAP_REFRESH started
+2026-01-07T04:45:20Z schedule-01 MAP-03-23 MAP_REFRESH local process finished status=0
+2026-01-07T05:45:00Z schedule-01 MAP-03-00 MAP_REFRESH started
+2026-01-07T05:45:05Z schedule-01 MAP-03-00 MAP_REFRESH local process finished status=0
+2026-01-07T06:20:00Z schedule-01 NOT-03 NOTICE_MAIL started
+2026-01-07T06:20:01Z schedule-01 NOT-03 NOTICE_MAIL local process finished status=0
+2026-01-07T06:45:00Z schedule-01 MAP-03-01 MAP_REFRESH started
+2026-01-07T06:45:25Z schedule-01 MAP-03-01 MAP_REFRESH local process finished status=0
+2026-01-07T07:10:00Z schedule-01 ROO-03 ROOM_EXPORT started
+2026-01-07T07:10:01Z schedule-01 ROO-03 ROOM_EXPORT staged name=ROOMS.CSV bytes=50508
+2026-01-07T07:10:02Z schedule-01 ROO-03 ROOM_EXPORT local process finished status=0
+2026-01-07T07:45:00Z schedule-01 MAP-03-02 MAP_REFRESH started
+2026-01-07T07:45:30Z schedule-01 MAP-03-02 MAP_REFRESH local process finished status=0
+2026-01-07T08:45:00Z schedule-01 MAP-03-03 MAP_REFRESH started
+2026-01-07T08:45:08Z schedule-01 MAP-03-03 MAP_REFRESH local process finished status=0
+2026-01-07T09:45:00Z schedule-01 MAP-03-04 MAP_REFRESH started
+2026-01-07T09:45:07Z schedule-01 MAP-03-04 MAP_REFRESH local process finished status=0
+2026-01-07T10:45:00Z schedule-01 MAP-03-05 MAP_REFRESH started
+2026-01-07T10:45:23Z schedule-01 MAP-03-05 MAP_REFRESH local process finished status=0
+2026-01-07T11:45:00Z schedule-01 MAP-03-06 MAP_REFRESH started
+2026-01-07T11:45:11Z schedule-01 MAP-03-06 MAP_REFRESH local process finished status=0
+2026-01-07T12:45:00Z schedule-01 MAP-03-07 MAP_REFRESH started
+2026-01-07T12:45:14Z schedule-01 MAP-03-07 MAP_REFRESH local process finished status=0
+2026-01-07T13:45:00Z schedule-01 MAP-03-08 MAP_REFRESH started
+2026-01-07T13:45:10Z schedule-01 MAP-03-08 MAP_REFRESH local process finished status=0
+2026-01-07T14:45:00Z schedule-01 MAP-03-09 MAP_REFRESH started
+2026-01-07T14:45:18Z schedule-01 MAP-03-09 MAP_REFRESH local process finished status=0
+2026-01-07T15:45:00Z schedule-01 MAP-03-10 MAP_REFRESH started
+2026-01-07T15:45:08Z schedule-01 MAP-03-10 MAP_REFRESH local process finished status=0
+2026-01-07T16:45:00Z schedule-01 MAP-03-11 MAP_REFRESH started
+2026-01-07T16:45:08Z schedule-01 MAP-03-11 MAP_REFRESH local process finished status=0
+2026-01-07T17:45:00Z schedule-01 MAP-03-12 MAP_REFRESH started
+2026-01-07T17:45:43Z schedule-01 MAP-03-12 MAP_REFRESH local process finished status=0
+2026-01-07T18:45:00Z schedule-01 MAP-03-13 MAP_REFRESH started
+2026-01-07T18:45:20Z schedule-01 MAP-03-13 MAP_REFRESH local process finished status=0
+2026-01-07T19:45:00Z schedule-01 MAP-03-14 MAP_REFRESH started
+2026-01-07T19:45:41Z schedule-01 MAP-03-14 MAP_REFRESH local process finished status=0
+2026-01-07T20:45:00Z schedule-01 MAP-03-15 MAP_REFRESH started
+2026-01-07T20:45:40Z schedule-01 MAP-03-15 MAP_REFRESH local process finished status=0
+2026-01-07T21:45:00Z schedule-01 MAP-03-16 MAP_REFRESH started
+2026-01-07T21:45:18Z schedule-01 MAP-03-16 MAP_REFRESH local process finished status=0
+2026-01-07T22:45:00Z schedule-01 MAP-03-17 MAP_REFRESH started
+2026-01-07T22:45:36Z schedule-01 MAP-03-17 MAP_REFRESH local process finished status=0
+2026-01-07T23:45:00Z schedule-01 MAP-03-18 MAP_REFRESH started
+2026-01-07T23:45:15Z schedule-01 MAP-03-18 MAP_REFRESH local process finished status=0
+2026-01-08T00:45:00Z schedule-01 MAP-04-19 MAP_REFRESH started
+2026-01-08T00:45:20Z schedule-01 MAP-04-19 MAP_REFRESH local process finished status=0
+2026-01-08T01:00:00Z schedule-01 STA-04 STAFF_SYNC started
+2026-01-08T01:00:35Z schedule-01 STA-04 STAFF_SYNC local process finished status=0
+2026-01-08T01:45:00Z schedule-01 MAP-04-20 MAP_REFRESH started
+2026-01-08T01:45:38Z schedule-01 MAP-04-20 MAP_REFRESH local process finished status=0
+2026-01-08T02:30:00Z schedule-01 LOG-04 LOG_ARCHIVE started
+2026-01-08T02:30:16Z schedule-01 LOG-04 LOG_ARCHIVE local process finished status=0
+2026-01-08T02:45:00Z schedule-01 MAP-04-21 MAP_REFRESH started
+2026-01-08T02:45:34Z schedule-01 MAP-04-21 MAP_REFRESH local process finished status=0
+2026-01-08T03:45:00Z schedule-01 MAP-04-22 MAP_REFRESH started
+2026-01-08T03:45:32Z schedule-01 MAP-04-22 MAP_REFRESH local process finished status=0
+2026-01-08T04:45:00Z schedule-01 MAP-04-23 MAP_REFRESH started
+2026-01-08T04:45:16Z schedule-01 MAP-04-23 MAP_REFRESH local process finished status=0
+2026-01-08T05:45:00Z schedule-01 MAP-04-00 MAP_REFRESH started
+2026-01-08T05:45:01Z schedule-01 MAP-04-00 MAP_REFRESH local process finished status=0
+2026-01-08T06:20:00Z schedule-01 NOT-04 NOTICE_MAIL started
+2026-01-08T06:20:48Z schedule-01 NOT-04 NOTICE_MAIL local process finished status=0
+2026-01-08T06:45:00Z schedule-01 MAP-04-01 MAP_REFRESH started
+2026-01-08T06:45:16Z schedule-01 MAP-04-01 MAP_REFRESH local process finished status=0
+2026-01-08T07:10:00Z schedule-01 ROO-04 ROOM_EXPORT started
+2026-01-08T07:10:01Z schedule-01 ROO-04 ROOM_EXPORT staged name=ROOMS.CSV bytes=47801
+2026-01-08T07:10:02Z schedule-01 ROO-04 ROOM_EXPORT local process finished status=0
+2026-01-08T07:45:00Z schedule-01 MAP-04-02 MAP_REFRESH started
+2026-01-08T07:45:13Z schedule-01 MAP-04-02 MAP_REFRESH local process finished status=0
+2026-01-08T08:45:00Z schedule-01 MAP-04-03 MAP_REFRESH started
+2026-01-08T08:45:40Z schedule-01 MAP-04-03 MAP_REFRESH local process finished status=0
+2026-01-08T09:45:00Z schedule-01 MAP-04-04 MAP_REFRESH started
+2026-01-08T09:45:19Z schedule-01 MAP-04-04 MAP_REFRESH local process finished status=0
+2026-01-08T10:45:00Z schedule-01 MAP-04-05 MAP_REFRESH started
+2026-01-08T10:45:21Z schedule-01 MAP-04-05 MAP_REFRESH local process finished status=0
+2026-01-08T11:45:00Z schedule-01 MAP-04-06 MAP_REFRESH started
+2026-01-08T11:45:18Z schedule-01 MAP-04-06 MAP_REFRESH local process finished status=0
+2026-01-08T12:45:00Z schedule-01 MAP-04-07 MAP_REFRESH started
+2026-01-08T12:45:44Z schedule-01 MAP-04-07 MAP_REFRESH local process finished status=0
+2026-01-08T13:45:00Z schedule-01 MAP-04-08 MAP_REFRESH started
+2026-01-08T13:45:41Z schedule-01 MAP-04-08 MAP_REFRESH local process finished status=0
+2026-01-08T14:45:00Z schedule-01 MAP-04-09 MAP_REFRESH started
+2026-01-08T14:45:39Z schedule-01 MAP-04-09 MAP_REFRESH local process finished status=0
+2026-01-08T15:45:00Z schedule-01 MAP-04-10 MAP_REFRESH started
+2026-01-08T15:45:05Z schedule-01 MAP-04-10 MAP_REFRESH local process finished status=0
+2026-01-08T16:45:00Z schedule-01 MAP-04-11 MAP_REFRESH started
+2026-01-08T16:45:23Z schedule-01 MAP-04-11 MAP_REFRESH local process finished status=0
+2026-01-08T17:45:00Z schedule-01 MAP-04-12 MAP_REFRESH started
+2026-01-08T17:45:06Z schedule-01 MAP-04-12 MAP_REFRESH local process finished status=0
+2026-01-08T18:45:00Z schedule-01 MAP-04-13 MAP_REFRESH started
+2026-01-08T18:45:15Z schedule-01 MAP-04-13 MAP_REFRESH local process finished status=0
+2026-01-08T19:45:00Z schedule-01 MAP-04-14 MAP_REFRESH started
+2026-01-08T19:45:17Z schedule-01 MAP-04-14 MAP_REFRESH local process finished status=0
+2026-01-08T20:45:00Z schedule-01 MAP-04-15 MAP_REFRESH started
+2026-01-08T20:45:07Z schedule-01 MAP-04-15 MAP_REFRESH local process finished status=0
+2026-01-08T21:45:00Z schedule-01 MAP-04-16 MAP_REFRESH started
+2026-01-08T21:45:41Z schedule-01 MAP-04-16 MAP_REFRESH local process finished status=0
+2026-01-08T22:45:00Z schedule-01 MAP-04-17 MAP_REFRESH started
+2026-01-08T22:45:22Z schedule-01 MAP-04-17 MAP_REFRESH local process finished status=0
+2026-01-08T23:45:00Z schedule-01 MAP-04-18 MAP_REFRESH started
+2026-01-08T23:45:50Z schedule-01 MAP-04-18 MAP_REFRESH local process finished status=0
+2026-01-09T00:45:00Z schedule-01 MAP-05-19 MAP_REFRESH started
+2026-01-09T00:45:46Z schedule-01 MAP-05-19 MAP_REFRESH local process finished status=0
+2026-01-09T01:00:00Z schedule-01 STA-05 STAFF_SYNC started
+2026-01-09T01:00:08Z schedule-01 STA-05 STAFF_SYNC local process finished status=0
+2026-01-09T01:45:00Z schedule-01 MAP-05-20 MAP_REFRESH started
+2026-01-09T01:45:38Z schedule-01 MAP-05-20 MAP_REFRESH local process finished status=0
+2026-01-09T02:30:00Z schedule-01 LOG-05 LOG_ARCHIVE started
+2026-01-09T02:30:09Z schedule-01 LOG-05 LOG_ARCHIVE local process finished status=0
+2026-01-09T02:45:00Z schedule-01 MAP-05-21 MAP_REFRESH started
+2026-01-09T02:45:24Z schedule-01 MAP-05-21 MAP_REFRESH local process finished status=0
+2026-01-09T03:45:00Z schedule-01 MAP-05-22 MAP_REFRESH started
+2026-01-09T03:45:07Z schedule-01 MAP-05-22 MAP_REFRESH local process finished status=0
+2026-01-09T04:45:00Z schedule-01 MAP-05-23 MAP_REFRESH started
+2026-01-09T04:45:35Z schedule-01 MAP-05-23 MAP_REFRESH local process finished status=0
+2026-01-09T05:45:00Z schedule-01 MAP-05-00 MAP_REFRESH started
+2026-01-09T05:45:41Z schedule-01 MAP-05-00 MAP_REFRESH local process finished status=0
+2026-01-09T06:20:00Z schedule-01 NOT-05 NOTICE_MAIL started
+2026-01-09T06:20:36Z schedule-01 NOT-05 NOTICE_MAIL local process finished status=0
+2026-01-09T06:45:00Z schedule-01 MAP-05-01 MAP_REFRESH started
+2026-01-09T06:45:30Z schedule-01 MAP-05-01 MAP_REFRESH local process finished status=0
+2026-01-09T07:10:00Z schedule-01 ROO-05 ROOM_EXPORT started
+2026-01-09T07:10:01Z schedule-01 ROO-05 ROOM_EXPORT staged name=ROOMS.CSV bytes=50143
+2026-01-09T07:10:02Z schedule-01 ROO-05 ROOM_EXPORT local process finished status=0
+2026-01-09T07:45:00Z schedule-01 MAP-05-02 MAP_REFRESH started
+2026-01-09T07:45:19Z schedule-01 MAP-05-02 MAP_REFRESH local process finished status=0
+2026-01-09T08:45:00Z schedule-01 MAP-05-03 MAP_REFRESH started
+2026-01-09T08:45:13Z schedule-01 MAP-05-03 MAP_REFRESH local process finished status=0
+2026-01-09T09:45:00Z schedule-01 MAP-05-04 MAP_REFRESH started
+2026-01-09T09:45:10Z schedule-01 MAP-05-04 MAP_REFRESH local process finished status=0
+2026-01-09T10:45:00Z schedule-01 MAP-05-05 MAP_REFRESH started
+2026-01-09T10:45:09Z schedule-01 MAP-05-05 MAP_REFRESH local process finished status=0
+2026-01-09T11:45:00Z schedule-01 MAP-05-06 MAP_REFRESH started
+2026-01-09T11:45:45Z schedule-01 MAP-05-06 MAP_REFRESH local process finished status=0
+2026-01-09T12:45:00Z schedule-01 MAP-05-07 MAP_REFRESH started
+2026-01-09T12:45:03Z schedule-01 MAP-05-07 MAP_REFRESH local process finished status=0
+2026-01-09T13:45:00Z schedule-01 MAP-05-08 MAP_REFRESH started
+2026-01-09T13:45:13Z schedule-01 MAP-05-08 MAP_REFRESH local process finished status=0
+2026-01-09T14:45:00Z schedule-01 MAP-05-09 MAP_REFRESH started
+2026-01-09T14:45:18Z schedule-01 MAP-05-09 MAP_REFRESH local process finished status=0
+2026-01-09T15:45:00Z schedule-01 MAP-05-10 MAP_REFRESH started
+2026-01-09T15:45:19Z schedule-01 MAP-05-10 MAP_REFRESH local process finished status=0
+2026-01-09T16:45:00Z schedule-01 MAP-05-11 MAP_REFRESH started
+2026-01-09T16:45:03Z schedule-01 MAP-05-11 MAP_REFRESH local process finished status=0
+2026-01-09T17:45:00Z schedule-01 MAP-05-12 MAP_REFRESH started
+2026-01-09T17:45:20Z schedule-01 MAP-05-12 MAP_REFRESH local process finished status=0
+2026-01-09T18:45:00Z schedule-01 MAP-05-13 MAP_REFRESH started
+2026-01-09T18:45:05Z schedule-01 MAP-05-13 MAP_REFRESH local process finished status=0
+2026-01-09T19:45:00Z schedule-01 MAP-05-14 MAP_REFRESH started
+2026-01-09T19:45:02Z schedule-01 MAP-05-14 MAP_REFRESH local process finished status=0
+2026-01-09T20:45:00Z schedule-01 MAP-05-15 MAP_REFRESH started
+2026-01-09T20:45:30Z schedule-01 MAP-05-15 MAP_REFRESH local process finished status=0
+2026-01-09T21:45:00Z schedule-01 MAP-05-16 MAP_REFRESH started
+2026-01-09T21:45:43Z schedule-01 MAP-05-16 MAP_REFRESH local process finished status=0
+2026-01-09T22:45:00Z schedule-01 MAP-05-17 MAP_REFRESH started
+2026-01-09T22:45:18Z schedule-01 MAP-05-17 MAP_REFRESH local process finished status=0
+2026-01-09T23:45:00Z schedule-01 MAP-05-18 MAP_REFRESH started
+2026-01-09T23:45:48Z schedule-01 MAP-05-18 MAP_REFRESH local process finished status=0
+2026-01-10T00:45:00Z schedule-01 MAP-06-19 MAP_REFRESH started
+2026-01-10T00:45:43Z schedule-01 MAP-06-19 MAP_REFRESH local process finished status=0
+2026-01-10T01:00:00Z schedule-01 STA-06 STAFF_SYNC started
+2026-01-10T01:00:09Z schedule-01 STA-06 STAFF_SYNC local process finished status=0
+2026-01-10T01:45:00Z schedule-01 MAP-06-20 MAP_REFRESH started
+2026-01-10T01:45:27Z schedule-01 MAP-06-20 MAP_REFRESH local process finished status=0
+2026-01-10T02:30:00Z schedule-01 LOG-06 LOG_ARCHIVE started
+2026-01-10T02:30:30Z schedule-01 LOG-06 LOG_ARCHIVE local process finished status=0
+2026-01-10T02:45:00Z schedule-01 MAP-06-21 MAP_REFRESH started
+2026-01-10T02:45:24Z schedule-01 MAP-06-21 MAP_REFRESH local process finished status=0
+2026-01-10T03:45:00Z schedule-01 MAP-06-22 MAP_REFRESH started
+2026-01-10T03:45:36Z schedule-01 MAP-06-22 MAP_REFRESH local process finished status=0
+2026-01-10T04:45:00Z schedule-01 MAP-06-23 MAP_REFRESH started
+2026-01-10T04:45:14Z schedule-01 MAP-06-23 MAP_REFRESH local process finished status=0
+2026-01-10T05:45:00Z schedule-01 MAP-06-00 MAP_REFRESH started
+2026-01-10T05:45:50Z schedule-01 MAP-06-00 MAP_REFRESH local process finished status=0
+2026-01-10T06:20:00Z schedule-01 NOT-06 NOTICE_MAIL started
+2026-01-10T06:20:03Z schedule-01 NOT-06 NOTICE_MAIL local process finished status=1
+2026-01-10T06:45:00Z schedule-01 MAP-06-01 MAP_REFRESH started
+2026-01-10T06:45:13Z schedule-01 MAP-06-01 MAP_REFRESH local process finished status=0
+2026-01-10T07:10:00Z schedule-01 ROO-06 ROOM_EXPORT started
+2026-01-10T07:10:01Z schedule-01 ROO-06 ROOM_EXPORT staged name=ROOMS.CSV bytes=50641
+2026-01-10T07:10:02Z schedule-01 ROO-06 ROOM_EXPORT local process finished status=0
+2026-01-10T07:45:00Z schedule-01 MAP-06-02 MAP_REFRESH started
+2026-01-10T07:45:45Z schedule-01 MAP-06-02 MAP_REFRESH local process finished status=0
+2026-01-10T08:45:00Z schedule-01 MAP-06-03 MAP_REFRESH started
+2026-01-10T08:45:01Z schedule-01 MAP-06-03 MAP_REFRESH local process finished status=0
+2026-01-10T09:45:00Z schedule-01 MAP-06-04 MAP_REFRESH started
+2026-01-10T09:45:12Z schedule-01 MAP-06-04 MAP_REFRESH local process finished status=0
+2026-01-10T10:45:00Z schedule-01 MAP-06-05 MAP_REFRESH started
+2026-01-10T10:45:07Z schedule-01 MAP-06-05 MAP_REFRESH local process finished status=0
+2026-01-10T11:45:00Z schedule-01 MAP-06-06 MAP_REFRESH started
+2026-01-10T11:45:45Z schedule-01 MAP-06-06 MAP_REFRESH local process finished status=0
+2026-01-10T12:45:00Z schedule-01 MAP-06-07 MAP_REFRESH started
+2026-01-10T12:45:26Z schedule-01 MAP-06-07 MAP_REFRESH local process finished status=0
+2026-01-10T13:45:00Z schedule-01 MAP-06-08 MAP_REFRESH started
+2026-01-10T13:45:38Z schedule-01 MAP-06-08 MAP_REFRESH local process finished status=0
+2026-01-10T14:45:00Z schedule-01 MAP-06-09 MAP_REFRESH started
+2026-01-10T14:45:03Z schedule-01 MAP-06-09 MAP_REFRESH local process finished status=0
+2026-01-10T15:45:00Z schedule-01 MAP-06-10 MAP_REFRESH started
+2026-01-10T15:45:19Z schedule-01 MAP-06-10 MAP_REFRESH local process finished status=0
+2026-01-10T16:45:00Z schedule-01 MAP-06-11 MAP_REFRESH started
+2026-01-10T16:45:38Z schedule-01 MAP-06-11 MAP_REFRESH local process finished status=0
+2026-01-10T17:45:00Z schedule-01 MAP-06-12 MAP_REFRESH started
+2026-01-10T17:45:30Z schedule-01 MAP-06-12 MAP_REFRESH local process finished status=0
+2026-01-10T18:45:00Z schedule-01 MAP-06-13 MAP_REFRESH started
+2026-01-10T18:45:02Z schedule-01 MAP-06-13 MAP_REFRESH local process finished status=0
+2026-01-10T19:45:00Z schedule-01 MAP-06-14 MAP_REFRESH started
+2026-01-10T19:45:12Z schedule-01 MAP-06-14 MAP_REFRESH local process finished status=0
+2026-01-10T20:45:00Z schedule-01 MAP-06-15 MAP_REFRESH started
+2026-01-10T20:45:12Z schedule-01 MAP-06-15 MAP_REFRESH local process finished status=0
+2026-01-10T21:45:00Z schedule-01 MAP-06-16 MAP_REFRESH started
+2026-01-10T21:45:23Z schedule-01 MAP-06-16 MAP_REFRESH local process finished status=0
+2026-01-10T22:45:00Z schedule-01 MAP-06-17 MAP_REFRESH started
+2026-01-10T22:45:09Z schedule-01 MAP-06-17 MAP_REFRESH local process finished status=0
+2026-01-10T23:45:00Z schedule-01 MAP-06-18 MAP_REFRESH started
+2026-01-10T23:45:47Z schedule-01 MAP-06-18 MAP_REFRESH local process finished status=0
+2026-01-11T00:45:00Z schedule-01 MAP-07-19 MAP_REFRESH started
+2026-01-11T00:45:20Z schedule-01 MAP-07-19 MAP_REFRESH local process finished status=0
+2026-01-11T01:00:00Z schedule-01 STA-07 STAFF_SYNC started
+2026-01-11T01:00:15Z schedule-01 STA-07 STAFF_SYNC local process finished status=0
+2026-01-11T01:45:00Z schedule-01 MAP-07-20 MAP_REFRESH started
+2026-01-11T01:45:18Z schedule-01 MAP-07-20 MAP_REFRESH local process finished status=0
+2026-01-11T02:30:00Z schedule-01 LOG-07 LOG_ARCHIVE started
+2026-01-11T02:30:14Z schedule-01 LOG-07 LOG_ARCHIVE local process finished status=0
+2026-01-11T02:45:00Z schedule-01 MAP-07-21 MAP_REFRESH started
+2026-01-11T02:45:20Z schedule-01 MAP-07-21 MAP_REFRESH local process finished status=0
+2026-01-11T03:45:00Z schedule-01 MAP-07-22 MAP_REFRESH started
+2026-01-11T03:45:39Z schedule-01 MAP-07-22 MAP_REFRESH local process finished status=0
+2026-01-11T04:45:00Z schedule-01 MAP-07-23 MAP_REFRESH started
+2026-01-11T04:45:08Z schedule-01 MAP-07-23 MAP_REFRESH local process finished status=0
+2026-01-11T05:45:00Z schedule-01 MAP-07-00 MAP_REFRESH started
+2026-01-11T05:45:32Z schedule-01 MAP-07-00 MAP_REFRESH local process finished status=0
+2026-01-11T06:20:00Z schedule-01 NOT-07 NOTICE_MAIL started
+2026-01-11T06:20:01Z schedule-01 NOT-07 NOTICE_MAIL local process finished status=0
+2026-01-11T06:45:00Z schedule-01 MAP-07-01 MAP_REFRESH started
+2026-01-11T06:45:07Z schedule-01 MAP-07-01 MAP_REFRESH local process finished status=0
+2026-01-11T07:10:00Z schedule-01 ROO-07 ROOM_EXPORT started
+2026-01-11T07:10:01Z schedule-01 ROO-07 ROOM_EXPORT staged name=ROOMS.CSV bytes=47846
+2026-01-11T07:10:02Z schedule-01 ROO-07 ROOM_EXPORT local process finished status=0
+2026-01-11T07:45:00Z schedule-01 MAP-07-02 MAP_REFRESH started
+2026-01-11T07:45:02Z schedule-01 MAP-07-02 MAP_REFRESH local process finished status=0
+2026-01-11T08:45:00Z schedule-01 MAP-07-03 MAP_REFRESH started
+2026-01-11T08:45:46Z schedule-01 MAP-07-03 MAP_REFRESH local process finished status=0
+2026-01-11T09:45:00Z schedule-01 MAP-07-04 MAP_REFRESH started
+2026-01-11T09:45:20Z schedule-01 MAP-07-04 MAP_REFRESH local process finished status=0
+2026-01-11T10:45:00Z schedule-01 MAP-07-05 MAP_REFRESH started
+2026-01-11T10:45:27Z schedule-01 MAP-07-05 MAP_REFRESH local process finished status=0
+2026-01-11T11:45:00Z schedule-01 MAP-07-06 MAP_REFRESH started
+2026-01-11T11:45:42Z schedule-01 MAP-07-06 MAP_REFRESH local process finished status=0
+2026-01-11T12:45:00Z schedule-01 MAP-07-07 MAP_REFRESH started
+2026-01-11T12:45:08Z schedule-01 MAP-07-07 MAP_REFRESH local process finished status=0
+2026-01-11T13:45:00Z schedule-01 MAP-07-08 MAP_REFRESH started
+2026-01-11T13:45:35Z schedule-01 MAP-07-08 MAP_REFRESH local process finished status=0
+2026-01-11T14:45:00Z schedule-01 MAP-07-09 MAP_REFRESH started
+2026-01-11T14:45:25Z schedule-01 MAP-07-09 MAP_REFRESH local process finished status=0
+2026-01-11T15:45:00Z schedule-01 MAP-07-10 MAP_REFRESH started
+2026-01-11T15:45:15Z schedule-01 MAP-07-10 MAP_REFRESH local process finished status=0
+2026-01-11T16:45:00Z schedule-01 MAP-07-11 MAP_REFRESH started
+2026-01-11T16:45:06Z schedule-01 MAP-07-11 MAP_REFRESH local process finished status=0
+2026-01-11T17:45:00Z schedule-01 MAP-07-12 MAP_REFRESH started
+2026-01-11T17:45:18Z schedule-01 MAP-07-12 MAP_REFRESH local process finished status=0
+2026-01-11T18:45:00Z schedule-01 MAP-07-13 MAP_REFRESH started
+2026-01-11T18:45:47Z schedule-01 MAP-07-13 MAP_REFRESH local process finished status=0
+2026-01-11T19:45:00Z schedule-01 MAP-07-14 MAP_REFRESH started
+2026-01-11T19:45:27Z schedule-01 MAP-07-14 MAP_REFRESH local process finished status=0
+2026-01-11T20:45:00Z schedule-01 MAP-07-15 MAP_REFRESH started
+2026-01-11T20:45:27Z schedule-01 MAP-07-15 MAP_REFRESH local process finished status=0
+2026-01-11T21:45:00Z schedule-01 MAP-07-16 MAP_REFRESH started
+2026-01-11T21:45:23Z schedule-01 MAP-07-16 MAP_REFRESH local process finished status=0
+2026-01-11T22:45:00Z schedule-01 MAP-07-17 MAP_REFRESH started
+2026-01-11T22:45:06Z schedule-01 MAP-07-17 MAP_REFRESH local process finished status=0
+2026-01-11T23:45:00Z schedule-01 MAP-07-18 MAP_REFRESH started
+2026-01-11T23:45:31Z schedule-01 MAP-07-18 MAP_REFRESH local process finished status=0
+2026-01-12T00:45:00Z schedule-01 MAP-08-19 MAP_REFRESH started
+2026-01-12T00:45:27Z schedule-01 MAP-08-19 MAP_REFRESH local process finished status=0
+2026-01-12T01:00:00Z schedule-01 STA-08 STAFF_SYNC started
+2026-01-12T01:00:50Z schedule-01 STA-08 STAFF_SYNC local process finished status=0
+2026-01-12T01:45:00Z schedule-01 MAP-08-20 MAP_REFRESH started
+2026-01-12T01:45:05Z schedule-01 MAP-08-20 MAP_REFRESH local process finished status=0
+2026-01-12T02:30:00Z schedule-01 LOG-08 LOG_ARCHIVE started
+2026-01-12T02:30:50Z schedule-01 LOG-08 LOG_ARCHIVE local process finished status=0
+2026-01-12T02:45:00Z schedule-01 MAP-08-21 MAP_REFRESH started
+2026-01-12T02:45:21Z schedule-01 MAP-08-21 MAP_REFRESH local process finished status=0
+2026-01-12T03:45:00Z schedule-01 MAP-08-22 MAP_REFRESH started
+2026-01-12T03:45:23Z schedule-01 MAP-08-22 MAP_REFRESH local process finished status=0
+2026-01-12T04:45:00Z schedule-01 MAP-08-23 MAP_REFRESH started
+2026-01-12T04:45:18Z schedule-01 MAP-08-23 MAP_REFRESH local process finished status=0
+2026-01-12T05:45:00Z schedule-01 MAP-08-00 MAP_REFRESH started
+2026-01-12T05:45:41Z schedule-01 MAP-08-00 MAP_REFRESH local process finished status=0
+2026-01-12T06:20:00Z schedule-01 NOT-08 NOTICE_MAIL started
+2026-01-12T06:20:17Z schedule-01 NOT-08 NOTICE_MAIL local process finished status=0
+2026-01-12T06:45:00Z schedule-01 MAP-08-01 MAP_REFRESH started
+2026-01-12T06:45:01Z schedule-01 MAP-08-01 MAP_REFRESH local process finished status=0
+2026-01-12T07:10:00Z schedule-01 ROO-08 ROOM_EXPORT started
+2026-01-12T07:10:01Z schedule-01 ROO-08 ROOM_EXPORT staged name=ROOMS.CSV bytes=48470
+2026-01-12T07:10:02Z schedule-01 ROO-08 ROOM_EXPORT local process finished status=0
+2026-01-12T07:45:00Z schedule-01 MAP-08-02 MAP_REFRESH started
+2026-01-12T07:45:13Z schedule-01 MAP-08-02 MAP_REFRESH local process finished status=0
+2026-01-12T08:45:00Z schedule-01 MAP-08-03 MAP_REFRESH started
+2026-01-12T08:45:37Z schedule-01 MAP-08-03 MAP_REFRESH local process finished status=0
+2026-01-12T09:45:00Z schedule-01 MAP-08-04 MAP_REFRESH started
+2026-01-12T09:45:33Z schedule-01 MAP-08-04 MAP_REFRESH local process finished status=0
+2026-01-12T10:45:00Z schedule-01 MAP-08-05 MAP_REFRESH started
+2026-01-12T10:45:48Z schedule-01 MAP-08-05 MAP_REFRESH local process finished status=0
+2026-01-12T11:45:00Z schedule-01 MAP-08-06 MAP_REFRESH started
+2026-01-12T11:45:38Z schedule-01 MAP-08-06 MAP_REFRESH local process finished status=0
+2026-01-12T12:45:00Z schedule-01 MAP-08-07 MAP_REFRESH started
+2026-01-12T12:45:50Z schedule-01 MAP-08-07 MAP_REFRESH local process finished status=0
+2026-01-12T13:45:00Z schedule-01 MAP-08-08 MAP_REFRESH started
+2026-01-12T13:45:05Z schedule-01 MAP-08-08 MAP_REFRESH local process finished status=0
+2026-01-12T14:45:00Z schedule-01 MAP-08-09 MAP_REFRESH started
+2026-01-12T14:45:11Z schedule-01 MAP-08-09 MAP_REFRESH local process finished status=0
+2026-01-12T15:45:00Z schedule-01 MAP-08-10 MAP_REFRESH started
+2026-01-12T15:45:34Z schedule-01 MAP-08-10 MAP_REFRESH local process finished status=0
+2026-01-12T16:45:00Z schedule-01 MAP-08-11 MAP_REFRESH started
+2026-01-12T16:45:12Z schedule-01 MAP-08-11 MAP_REFRESH local process finished status=0
+2026-01-12T17:45:00Z schedule-01 MAP-08-12 MAP_REFRESH started
+2026-01-12T17:45:10Z schedule-01 MAP-08-12 MAP_REFRESH local process finished status=0
+2026-01-12T18:45:00Z schedule-01 MAP-08-13 MAP_REFRESH started
+2026-01-12T18:45:17Z schedule-01 MAP-08-13 MAP_REFRESH local process finished status=0
+2026-01-12T19:45:00Z schedule-01 MAP-08-14 MAP_REFRESH started
+2026-01-12T19:45:36Z schedule-01 MAP-08-14 MAP_REFRESH local process finished status=0
+2026-01-12T20:45:00Z schedule-01 MAP-08-15 MAP_REFRESH started
+2026-01-12T20:45:39Z schedule-01 MAP-08-15 MAP_REFRESH local process finished status=0
+2026-01-12T21:45:00Z schedule-01 MAP-08-16 MAP_REFRESH started
+2026-01-12T21:45:40Z schedule-01 MAP-08-16 MAP_REFRESH local process finished status=0
+2026-01-12T22:45:00Z schedule-01 MAP-08-17 MAP_REFRESH started
+2026-01-12T22:45:47Z schedule-01 MAP-08-17 MAP_REFRESH local process finished status=0
+2026-01-12T23:45:00Z schedule-01 MAP-08-18 MAP_REFRESH started
+2026-01-12T23:45:39Z schedule-01 MAP-08-18 MAP_REFRESH local process finished status=0
+2026-01-13T00:45:00Z schedule-01 MAP-09-19 MAP_REFRESH started
+2026-01-13T00:45:36Z schedule-01 MAP-09-19 MAP_REFRESH local process finished status=0
+2026-01-13T01:00:00Z schedule-01 STA-09 STAFF_SYNC started
+2026-01-13T01:00:39Z schedule-01 STA-09 STAFF_SYNC local process finished status=0
+2026-01-13T01:45:00Z schedule-01 MAP-09-20 MAP_REFRESH started
+2026-01-13T01:45:28Z schedule-01 MAP-09-20 MAP_REFRESH local process finished status=0
+2026-01-13T02:30:00Z schedule-01 LOG-09 LOG_ARCHIVE started
+2026-01-13T02:30:31Z schedule-01 LOG-09 LOG_ARCHIVE local process finished status=0
+2026-01-13T02:45:00Z schedule-01 MAP-09-21 MAP_REFRESH started
+2026-01-13T02:45:29Z schedule-01 MAP-09-21 MAP_REFRESH local process finished status=0
+2026-01-13T03:45:00Z schedule-01 MAP-09-22 MAP_REFRESH started
+2026-01-13T03:45:08Z schedule-01 MAP-09-22 MAP_REFRESH local process finished status=0
+2026-01-13T04:45:00Z schedule-01 MAP-09-23 MAP_REFRESH started
+2026-01-13T04:45:48Z schedule-01 MAP-09-23 MAP_REFRESH local process finished status=0
+2026-01-13T05:45:00Z schedule-01 MAP-09-00 MAP_REFRESH started
+2026-01-13T05:45:47Z schedule-01 MAP-09-00 MAP_REFRESH local process finished status=0
+2026-01-13T06:20:00Z schedule-01 NOT-09 NOTICE_MAIL started
+2026-01-13T06:20:14Z schedule-01 NOT-09 NOTICE_MAIL local process finished status=1
+2026-01-13T06:45:00Z schedule-01 MAP-09-01 MAP_REFRESH started
+2026-01-13T06:45:04Z schedule-01 MAP-09-01 MAP_REFRESH local process finished status=0
+2026-01-13T07:10:00Z schedule-01 ROO-09 ROOM_EXPORT started
+2026-01-13T07:10:01Z schedule-01 ROO-09 ROOM_EXPORT staged name=ROOMS.CSV bytes=48886
+2026-01-13T07:10:02Z schedule-01 ROO-09 ROOM_EXPORT local process finished status=0
+2026-01-13T07:40:00Z schedule-01 ROO-09 ROOM_EXPORT retry
+2026-01-13T07:40:02Z schedule-01 ROO-09 ROOM_EXPORT local process finished status=0
+2026-01-13T07:45:00Z schedule-01 MAP-09-02 MAP_REFRESH started
+2026-01-13T07:45:14Z schedule-01 MAP-09-02 MAP_REFRESH local process finished status=0
+2026-01-13T08:45:00Z schedule-01 MAP-09-03 MAP_REFRESH started
+2026-01-13T08:45:28Z schedule-01 MAP-09-03 MAP_REFRESH local process finished status=0
+2026-01-13T09:45:00Z schedule-01 MAP-09-04 MAP_REFRESH started
+2026-01-13T09:45:24Z schedule-01 MAP-09-04 MAP_REFRESH local process finished status=0
+2026-01-13T10:45:00Z schedule-01 MAP-09-05 MAP_REFRESH started
+2026-01-13T10:45:39Z schedule-01 MAP-09-05 MAP_REFRESH local process finished status=0
+2026-01-13T11:45:00Z schedule-01 MAP-09-06 MAP_REFRESH started
+2026-01-13T11:45:47Z schedule-01 MAP-09-06 MAP_REFRESH local process finished status=0
+2026-01-13T12:45:00Z schedule-01 MAP-09-07 MAP_REFRESH started
+2026-01-13T12:45:46Z schedule-01 MAP-09-07 MAP_REFRESH local process finished status=0
+2026-01-13T13:45:00Z schedule-01 MAP-09-08 MAP_REFRESH started
+2026-01-13T13:45:07Z schedule-01 MAP-09-08 MAP_REFRESH local process finished status=0
+2026-01-13T14:45:00Z schedule-01 MAP-09-09 MAP_REFRESH started
+2026-01-13T14:45:33Z schedule-01 MAP-09-09 MAP_REFRESH local process finished status=0
+2026-01-13T15:45:00Z schedule-01 MAP-09-10 MAP_REFRESH started
+2026-01-13T15:45:33Z schedule-01 MAP-09-10 MAP_REFRESH local process finished status=0
+2026-01-13T16:45:00Z schedule-01 MAP-09-11 MAP_REFRESH started
+2026-01-13T16:45:03Z schedule-01 MAP-09-11 MAP_REFRESH local process finished status=0
+2026-01-13T17:45:00Z schedule-01 MAP-09-12 MAP_REFRESH started
+2026-01-13T17:45:22Z schedule-01 MAP-09-12 MAP_REFRESH local process finished status=0
+2026-01-13T18:45:00Z schedule-01 MAP-09-13 MAP_REFRESH started
+2026-01-13T18:45:45Z schedule-01 MAP-09-13 MAP_REFRESH local process finished status=0
+2026-01-13T19:45:00Z schedule-01 MAP-09-14 MAP_REFRESH started
+2026-01-13T19:45:43Z schedule-01 MAP-09-14 MAP_REFRESH local process finished status=0
+2026-01-13T20:45:00Z schedule-01 MAP-09-15 MAP_REFRESH started
+2026-01-13T20:45:27Z schedule-01 MAP-09-15 MAP_REFRESH local process finished status=0
+2026-01-13T21:45:00Z schedule-01 MAP-09-16 MAP_REFRESH started
+2026-01-13T21:45:42Z schedule-01 MAP-09-16 MAP_REFRESH local process finished status=0
+2026-01-13T22:45:00Z schedule-01 MAP-09-17 MAP_REFRESH started
+2026-01-13T22:45:44Z schedule-01 MAP-09-17 MAP_REFRESH local process finished status=0
+2026-01-13T23:45:00Z schedule-01 MAP-09-18 MAP_REFRESH started
+2026-01-13T23:45:17Z schedule-01 MAP-09-18 MAP_REFRESH local process finished status=0
+2026-01-14T00:45:00Z schedule-01 MAP-10-19 MAP_REFRESH started
+2026-01-14T00:45:38Z schedule-01 MAP-10-19 MAP_REFRESH local process finished status=0
+2026-01-14T01:00:00Z schedule-01 STA-10 STAFF_SYNC started
+2026-01-14T01:00:26Z schedule-01 STA-10 STAFF_SYNC local process finished status=0
+2026-01-14T01:45:00Z schedule-01 MAP-10-20 MAP_REFRESH started
+2026-01-14T01:45:44Z schedule-01 MAP-10-20 MAP_REFRESH local process finished status=0
+2026-01-14T02:30:00Z schedule-01 LOG-10 LOG_ARCHIVE started
+2026-01-14T02:30:39Z schedule-01 LOG-10 LOG_ARCHIVE local process finished status=0
+2026-01-14T02:45:00Z schedule-01 MAP-10-21 MAP_REFRESH started
+2026-01-14T02:45:40Z schedule-01 MAP-10-21 MAP_REFRESH local process finished status=0
+2026-01-14T03:45:00Z schedule-01 MAP-10-22 MAP_REFRESH started
+2026-01-14T03:45:05Z schedule-01 MAP-10-22 MAP_REFRESH local process finished status=0
+2026-01-14T04:45:00Z schedule-01 MAP-10-23 MAP_REFRESH started
+2026-01-14T04:45:47Z schedule-01 MAP-10-23 MAP_REFRESH local process finished status=0
+2026-01-14T05:45:00Z schedule-01 MAP-10-00 MAP_REFRESH started
+2026-01-14T05:45:41Z schedule-01 MAP-10-00 MAP_REFRESH local process finished status=0
+2026-01-14T06:20:00Z schedule-01 NOT-10 NOTICE_MAIL started
+2026-01-14T06:20:07Z schedule-01 NOT-10 NOTICE_MAIL local process finished status=0
+2026-01-14T06:45:00Z schedule-01 MAP-10-01 MAP_REFRESH started
+2026-01-14T06:45:08Z schedule-01 MAP-10-01 MAP_REFRESH local process finished status=0
+2026-01-14T07:10:00Z schedule-01 ROO-10 ROOM_EXPORT started
+2026-01-14T07:10:01Z schedule-01 ROO-10 ROOM_EXPORT staged name=ROOMS.CSV bytes=48935
+2026-01-14T07:10:02Z schedule-01 ROO-10 ROOM_EXPORT local process finished status=0
+2026-01-14T07:45:00Z schedule-01 MAP-10-02 MAP_REFRESH started
+2026-01-14T07:45:07Z schedule-01 MAP-10-02 MAP_REFRESH local process finished status=0
+2026-01-14T08:45:00Z schedule-01 MAP-10-03 MAP_REFRESH started
+2026-01-14T08:45:48Z schedule-01 MAP-10-03 MAP_REFRESH local process finished status=0
+2026-01-14T09:45:00Z schedule-01 MAP-10-04 MAP_REFRESH started
+2026-01-14T09:45:25Z schedule-01 MAP-10-04 MAP_REFRESH local process finished status=0
+2026-01-14T10:45:00Z schedule-01 MAP-10-05 MAP_REFRESH started
+2026-01-14T10:45:47Z schedule-01 MAP-10-05 MAP_REFRESH local process finished status=0
+2026-01-14T11:45:00Z schedule-01 MAP-10-06 MAP_REFRESH started
+2026-01-14T11:45:16Z schedule-01 MAP-10-06 MAP_REFRESH local process finished status=0
+2026-01-14T12:45:00Z schedule-01 MAP-10-07 MAP_REFRESH started
+2026-01-14T12:45:35Z schedule-01 MAP-10-07 MAP_REFRESH local process finished status=0
+2026-01-14T13:45:00Z schedule-01 MAP-10-08 MAP_REFRESH started
+2026-01-14T13:45:26Z schedule-01 MAP-10-08 MAP_REFRESH local process finished status=0
+2026-01-14T14:45:00Z schedule-01 MAP-10-09 MAP_REFRESH started
+2026-01-14T14:45:25Z schedule-01 MAP-10-09 MAP_REFRESH local process finished status=0
+2026-01-14T15:45:00Z schedule-01 MAP-10-10 MAP_REFRESH started
+2026-01-14T15:45:44Z schedule-01 MAP-10-10 MAP_REFRESH local process finished status=0
+2026-01-14T16:45:00Z schedule-01 MAP-10-11 MAP_REFRESH started
+2026-01-14T16:45:45Z schedule-01 MAP-10-11 MAP_REFRESH local process finished status=0
+2026-01-14T17:45:00Z schedule-01 MAP-10-12 MAP_REFRESH started
+2026-01-14T17:45:49Z schedule-01 MAP-10-12 MAP_REFRESH local process finished status=0
+2026-01-14T18:45:00Z schedule-01 MAP-10-13 MAP_REFRESH started
+2026-01-14T18:45:07Z schedule-01 MAP-10-13 MAP_REFRESH local process finished status=0
+2026-01-14T19:45:00Z schedule-01 MAP-10-14 MAP_REFRESH started
+2026-01-14T19:45:47Z schedule-01 MAP-10-14 MAP_REFRESH local process finished status=0
+2026-01-14T20:45:00Z schedule-01 MAP-10-15 MAP_REFRESH started
+2026-01-14T20:45:26Z schedule-01 MAP-10-15 MAP_REFRESH local process finished status=0
+2026-01-14T21:45:00Z schedule-01 MAP-10-16 MAP_REFRESH started
+2026-01-14T21:45:10Z schedule-01 MAP-10-16 MAP_REFRESH local process finished status=0
+2026-01-14T22:45:00Z schedule-01 MAP-10-17 MAP_REFRESH started
+2026-01-14T22:45:25Z schedule-01 MAP-10-17 MAP_REFRESH local process finished status=0
+2026-01-14T23:45:00Z schedule-01 MAP-10-18 MAP_REFRESH started
+2026-01-14T23:45:01Z schedule-01 MAP-10-18 MAP_REFRESH local process finished status=0
+2026-01-15T00:45:00Z schedule-01 MAP-11-19 MAP_REFRESH started
+2026-01-15T00:45:50Z schedule-01 MAP-11-19 MAP_REFRESH local process finished status=0
+2026-01-15T01:00:00Z schedule-01 STA-11 STAFF_SYNC started
+2026-01-15T01:00:45Z schedule-01 STA-11 STAFF_SYNC local process finished status=0
+2026-01-15T01:45:00Z schedule-01 MAP-11-20 MAP_REFRESH started
+2026-01-15T01:45:07Z schedule-01 MAP-11-20 MAP_REFRESH local process finished status=0
+2026-01-15T02:30:00Z schedule-01 LOG-11 LOG_ARCHIVE started
+2026-01-15T02:30:16Z schedule-01 LOG-11 LOG_ARCHIVE local process finished status=0
+2026-01-15T02:45:00Z schedule-01 MAP-11-21 MAP_REFRESH started
+2026-01-15T02:45:08Z schedule-01 MAP-11-21 MAP_REFRESH local process finished status=0
+2026-01-15T03:45:00Z schedule-01 MAP-11-22 MAP_REFRESH started
+2026-01-15T03:45:38Z schedule-01 MAP-11-22 MAP_REFRESH local process finished status=0
+2026-01-15T04:45:00Z schedule-01 MAP-11-23 MAP_REFRESH started
+2026-01-15T04:45:35Z schedule-01 MAP-11-23 MAP_REFRESH local process finished status=0
+2026-01-15T05:45:00Z schedule-01 MAP-11-00 MAP_REFRESH started
+2026-01-15T05:45:20Z schedule-01 MAP-11-00 MAP_REFRESH local process finished status=0
+2026-01-15T06:20:00Z schedule-01 NOT-11 NOTICE_MAIL started
+2026-01-15T06:20:26Z schedule-01 NOT-11 NOTICE_MAIL local process finished status=0
+2026-01-15T06:45:00Z schedule-01 MAP-11-01 MAP_REFRESH started
+2026-01-15T06:45:28Z schedule-01 MAP-11-01 MAP_REFRESH local process finished status=0
+2026-01-15T07:10:00Z schedule-01 ROO-11 ROOM_EXPORT started
+2026-01-15T07:10:01Z schedule-01 ROO-11 ROOM_EXPORT staged name=ROOMS.CSV bytes=48599
+2026-01-15T07:10:02Z schedule-01 ROO-11 ROOM_EXPORT local process finished status=0
+2026-01-15T07:45:00Z schedule-01 MAP-11-02 MAP_REFRESH started
+2026-01-15T07:45:50Z schedule-01 MAP-11-02 MAP_REFRESH local process finished status=0
+2026-01-15T08:45:00Z schedule-01 MAP-11-03 MAP_REFRESH started
+2026-01-15T08:45:30Z schedule-01 MAP-11-03 MAP_REFRESH local process finished status=0
+2026-01-15T09:45:00Z schedule-01 MAP-11-04 MAP_REFRESH started
+2026-01-15T09:45:29Z schedule-01 MAP-11-04 MAP_REFRESH local process finished status=0
+2026-01-15T10:45:00Z schedule-01 MAP-11-05 MAP_REFRESH started
+2026-01-15T10:45:03Z schedule-01 MAP-11-05 MAP_REFRESH local process finished status=0
+2026-01-15T11:45:00Z schedule-01 MAP-11-06 MAP_REFRESH started
+2026-01-15T11:45:42Z schedule-01 MAP-11-06 MAP_REFRESH local process finished status=0
+2026-01-15T12:45:00Z schedule-01 MAP-11-07 MAP_REFRESH started
+2026-01-15T12:45:38Z schedule-01 MAP-11-07 MAP_REFRESH local process finished status=0
+2026-01-15T13:45:00Z schedule-01 MAP-11-08 MAP_REFRESH started
+2026-01-15T13:45:28Z schedule-01 MAP-11-08 MAP_REFRESH local process finished status=0
+2026-01-15T14:45:00Z schedule-01 MAP-11-09 MAP_REFRESH started
+2026-01-15T14:45:38Z schedule-01 MAP-11-09 MAP_REFRESH local process finished status=0
+2026-01-15T15:45:00Z schedule-01 MAP-11-10 MAP_REFRESH started
+2026-01-15T15:45:08Z schedule-01 MAP-11-10 MAP_REFRESH local process finished status=0
+2026-01-15T16:45:00Z schedule-01 MAP-11-11 MAP_REFRESH started
+2026-01-15T16:45:47Z schedule-01 MAP-11-11 MAP_REFRESH local process finished status=0
+2026-01-15T17:45:00Z schedule-01 MAP-11-12 MAP_REFRESH started
+2026-01-15T17:45:27Z schedule-01 MAP-11-12 MAP_REFRESH local process finished status=0
+2026-01-15T18:45:00Z schedule-01 MAP-11-13 MAP_REFRESH started
+2026-01-15T18:45:25Z schedule-01 MAP-11-13 MAP_REFRESH local process finished status=0
+2026-01-15T19:45:00Z schedule-01 MAP-11-14 MAP_REFRESH started
+2026-01-15T19:45:50Z schedule-01 MAP-11-14 MAP_REFRESH local process finished status=0
+2026-01-15T20:45:00Z schedule-01 MAP-11-15 MAP_REFRESH started
+2026-01-15T20:45:48Z schedule-01 MAP-11-15 MAP_REFRESH local process finished status=0
+2026-01-15T21:45:00Z schedule-01 MAP-11-16 MAP_REFRESH started
+2026-01-15T21:45:24Z schedule-01 MAP-11-16 MAP_REFRESH local process finished status=0
+2026-01-15T22:45:00Z schedule-01 MAP-11-17 MAP_REFRESH started
+2026-01-15T22:45:22Z schedule-01 MAP-11-17 MAP_REFRESH local process finished status=0
+2026-01-15T23:45:00Z schedule-01 MAP-11-18 MAP_REFRESH started
+2026-01-15T23:45:40Z schedule-01 MAP-11-18 MAP_REFRESH local process finished status=0
+2026-01-16T00:45:00Z schedule-01 MAP-12-19 MAP_REFRESH started
+2026-01-16T00:45:23Z schedule-01 MAP-12-19 MAP_REFRESH local process finished status=0
+2026-01-16T01:00:00Z schedule-01 STA-12 STAFF_SYNC started
+2026-01-16T01:00:35Z schedule-01 STA-12 STAFF_SYNC local process finished status=0
+2026-01-16T01:45:00Z schedule-01 MAP-12-20 MAP_REFRESH started
+2026-01-16T01:45:49Z schedule-01 MAP-12-20 MAP_REFRESH local process finished status=0
+2026-01-16T02:30:00Z schedule-01 LOG-12 LOG_ARCHIVE started
+2026-01-16T02:30:50Z schedule-01 LOG-12 LOG_ARCHIVE local process finished status=0
+2026-01-16T02:45:00Z schedule-01 MAP-12-21 MAP_REFRESH started
+2026-01-16T02:45:37Z schedule-01 MAP-12-21 MAP_REFRESH local process finished status=0
+2026-01-16T03:45:00Z schedule-01 MAP-12-22 MAP_REFRESH started
+2026-01-16T03:45:44Z schedule-01 MAP-12-22 MAP_REFRESH local process finished status=0
+2026-01-16T04:45:00Z schedule-01 MAP-12-23 MAP_REFRESH started
+2026-01-16T04:45:27Z schedule-01 MAP-12-23 MAP_REFRESH local process finished status=0
+2026-01-16T05:45:00Z schedule-01 MAP-12-00 MAP_REFRESH started
+2026-01-16T05:45:30Z schedule-01 MAP-12-00 MAP_REFRESH local process finished status=0
+2026-01-16T06:20:00Z schedule-01 NOT-12 NOTICE_MAIL started
+2026-01-16T06:20:46Z schedule-01 NOT-12 NOTICE_MAIL local process finished status=0
+2026-01-16T06:45:00Z schedule-01 MAP-12-01 MAP_REFRESH started
+2026-01-16T06:45:14Z schedule-01 MAP-12-01 MAP_REFRESH local process finished status=0
+2026-01-16T07:10:00Z schedule-01 ROO-12 ROOM_EXPORT started
+2026-01-16T07:10:01Z schedule-01 ROO-12 ROOM_EXPORT staged name=ROOMS.CSV bytes=48798
+2026-01-16T07:10:02Z schedule-01 ROO-12 ROOM_EXPORT local process finished status=0
+2026-01-16T07:45:00Z schedule-01 MAP-12-02 MAP_REFRESH started
+2026-01-16T07:45:44Z schedule-01 MAP-12-02 MAP_REFRESH local process finished status=0
+2026-01-16T08:45:00Z schedule-01 MAP-12-03 MAP_REFRESH started
+2026-01-16T08:45:26Z schedule-01 MAP-12-03 MAP_REFRESH local process finished status=0
+2026-01-16T09:45:00Z schedule-01 MAP-12-04 MAP_REFRESH started
+2026-01-16T09:45:28Z schedule-01 MAP-12-04 MAP_REFRESH local process finished status=0
+2026-01-16T10:45:00Z schedule-01 MAP-12-05 MAP_REFRESH started
+2026-01-16T10:45:08Z schedule-01 MAP-12-05 MAP_REFRESH local process finished status=0
+2026-01-16T11:45:00Z schedule-01 MAP-12-06 MAP_REFRESH started
+2026-01-16T11:45:50Z schedule-01 MAP-12-06 MAP_REFRESH local process finished status=0
+2026-01-16T12:45:00Z schedule-01 MAP-12-07 MAP_REFRESH started
+2026-01-16T12:45:25Z schedule-01 MAP-12-07 MAP_REFRESH local process finished status=0
+2026-01-16T13:45:00Z schedule-01 MAP-12-08 MAP_REFRESH started
+2026-01-16T13:45:33Z schedule-01 MAP-12-08 MAP_REFRESH local process finished status=0
+2026-01-16T14:45:00Z schedule-01 MAP-12-09 MAP_REFRESH started
+2026-01-16T14:45:48Z schedule-01 MAP-12-09 MAP_REFRESH local process finished status=0
+2026-01-16T15:45:00Z schedule-01 MAP-12-10 MAP_REFRESH started
+2026-01-16T15:45:44Z schedule-01 MAP-12-10 MAP_REFRESH local process finished status=0
+2026-01-16T16:45:00Z schedule-01 MAP-12-11 MAP_REFRESH started
+2026-01-16T16:45:19Z schedule-01 MAP-12-11 MAP_REFRESH local process finished status=0
+2026-01-16T17:45:00Z schedule-01 MAP-12-12 MAP_REFRESH started
+2026-01-16T17:45:29Z schedule-01 MAP-12-12 MAP_REFRESH local process finished status=0
+2026-01-16T18:45:00Z schedule-01 MAP-12-13 MAP_REFRESH started
+2026-01-16T18:45:45Z schedule-01 MAP-12-13 MAP_REFRESH local process finished status=0
+2026-01-16T19:45:00Z schedule-01 MAP-12-14 MAP_REFRESH started
+2026-01-16T19:45:04Z schedule-01 MAP-12-14 MAP_REFRESH local process finished status=0
+2026-01-16T20:45:00Z schedule-01 MAP-12-15 MAP_REFRESH started
+2026-01-16T20:45:27Z schedule-01 MAP-12-15 MAP_REFRESH local process finished status=0
+2026-01-16T21:45:00Z schedule-01 MAP-12-16 MAP_REFRESH started
+2026-01-16T21:45:39Z schedule-01 MAP-12-16 MAP_REFRESH local process finished status=0
+2026-01-16T22:45:00Z schedule-01 MAP-12-17 MAP_REFRESH started
+2026-01-16T22:45:05Z schedule-01 MAP-12-17 MAP_REFRESH local process finished status=0
+2026-01-16T23:45:00Z schedule-01 MAP-12-18 MAP_REFRESH started
+2026-01-16T23:45:21Z schedule-01 MAP-12-18 MAP_REFRESH local process finished status=0
+2026-01-17T00:45:00Z schedule-01 MAP-13-19 MAP_REFRESH started
+2026-01-17T00:45:04Z schedule-01 MAP-13-19 MAP_REFRESH local process finished status=0
+2026-01-17T01:00:00Z schedule-01 STA-13 STAFF_SYNC started
+2026-01-17T01:00:39Z schedule-01 STA-13 STAFF_SYNC local process finished status=0
+2026-01-17T01:45:00Z schedule-01 MAP-13-20 MAP_REFRESH started
+2026-01-17T01:45:29Z schedule-01 MAP-13-20 MAP_REFRESH local process finished status=0
+2026-01-17T02:30:00Z schedule-01 LOG-13 LOG_ARCHIVE started
+2026-01-17T02:30:39Z schedule-01 LOG-13 LOG_ARCHIVE local process finished status=0
+2026-01-17T02:45:00Z schedule-01 MAP-13-21 MAP_REFRESH started
+2026-01-17T02:45:31Z schedule-01 MAP-13-21 MAP_REFRESH local process finished status=0
+2026-01-17T03:45:00Z schedule-01 MAP-13-22 MAP_REFRESH started
+2026-01-17T03:45:11Z schedule-01 MAP-13-22 MAP_REFRESH local process finished status=0
+2026-01-17T04:45:00Z schedule-01 MAP-13-23 MAP_REFRESH started
+2026-01-17T04:45:50Z schedule-01 MAP-13-23 MAP_REFRESH local process finished status=0
+2026-01-17T05:45:00Z schedule-01 MAP-13-00 MAP_REFRESH started
+2026-01-17T05:45:09Z schedule-01 MAP-13-00 MAP_REFRESH local process finished status=0
+2026-01-17T06:20:00Z schedule-01 NOT-13 NOTICE_MAIL started
+2026-01-17T06:20:07Z schedule-01 NOT-13 NOTICE_MAIL local process finished status=1
+2026-01-17T06:45:00Z schedule-01 MAP-13-01 MAP_REFRESH started
+2026-01-17T06:45:11Z schedule-01 MAP-13-01 MAP_REFRESH local process finished status=0
+2026-01-17T07:45:00Z schedule-01 MAP-13-02 MAP_REFRESH started
+2026-01-17T07:45:09Z schedule-01 MAP-13-02 MAP_REFRESH local process finished status=0
+2026-01-17T08:45:00Z schedule-01 MAP-13-03 MAP_REFRESH started
+2026-01-17T08:45:34Z schedule-01 MAP-13-03 MAP_REFRESH local process finished status=0
+2026-01-17T09:45:00Z schedule-01 MAP-13-04 MAP_REFRESH started
+2026-01-17T09:45:17Z schedule-01 MAP-13-04 MAP_REFRESH local process finished status=0
+2026-01-17T10:45:00Z schedule-01 MAP-13-05 MAP_REFRESH started
+2026-01-17T10:45:38Z schedule-01 MAP-13-05 MAP_REFRESH local process finished status=0
+2026-01-17T11:45:00Z schedule-01 MAP-13-06 MAP_REFRESH started
+2026-01-17T11:45:22Z schedule-01 MAP-13-06 MAP_REFRESH local process finished status=0
+2026-01-17T12:45:00Z schedule-01 MAP-13-07 MAP_REFRESH started
+2026-01-17T12:45:08Z schedule-01 MAP-13-07 MAP_REFRESH local process finished status=0
+2026-01-17T13:45:00Z schedule-01 MAP-13-08 MAP_REFRESH started
+2026-01-17T13:45:45Z schedule-01 MAP-13-08 MAP_REFRESH local process finished status=0
+2026-01-17T14:45:00Z schedule-01 MAP-13-09 MAP_REFRESH started
+2026-01-17T14:45:06Z schedule-01 MAP-13-09 MAP_REFRESH local process finished status=0
+2026-01-17T15:45:00Z schedule-01 MAP-13-10 MAP_REFRESH started
+2026-01-17T15:45:08Z schedule-01 MAP-13-10 MAP_REFRESH local process finished status=0
+2026-01-17T16:45:00Z schedule-01 MAP-13-11 MAP_REFRESH started
+2026-01-17T16:45:42Z schedule-01 MAP-13-11 MAP_REFRESH local process finished status=0
+2026-01-17T17:45:00Z schedule-01 MAP-13-12 MAP_REFRESH started
+2026-01-17T17:45:35Z schedule-01 MAP-13-12 MAP_REFRESH local process finished status=0
+2026-01-17T18:45:00Z schedule-01 MAP-13-13 MAP_REFRESH started
+2026-01-17T18:45:01Z schedule-01 MAP-13-13 MAP_REFRESH local process finished status=0
+2026-01-17T19:45:00Z schedule-01 MAP-13-14 MAP_REFRESH started
+2026-01-17T19:45:07Z schedule-01 MAP-13-14 MAP_REFRESH local process finished status=0
+2026-01-17T20:45:00Z schedule-01 MAP-13-15 MAP_REFRESH started
+2026-01-17T20:45:10Z schedule-01 MAP-13-15 MAP_REFRESH local process finished status=0
+2026-01-17T21:45:00Z schedule-01 MAP-13-16 MAP_REFRESH started
+2026-01-17T21:45:20Z schedule-01 MAP-13-16 MAP_REFRESH local process finished status=0
+2026-01-17T22:45:00Z schedule-01 MAP-13-17 MAP_REFRESH started
+2026-01-17T22:45:40Z schedule-01 MAP-13-17 MAP_REFRESH local process finished status=0
+2026-01-17T23:45:00Z schedule-01 MAP-13-18 MAP_REFRESH started
+2026-01-17T23:45:06Z schedule-01 MAP-13-18 MAP_REFRESH local process finished status=0
+2026-01-18T00:45:00Z schedule-01 MAP-14-19 MAP_REFRESH started
+2026-01-18T00:45:37Z schedule-01 MAP-14-19 MAP_REFRESH local process finished status=0
+2026-01-18T01:00:00Z schedule-01 STA-14 STAFF_SYNC started
+2026-01-18T01:00:46Z schedule-01 STA-14 STAFF_SYNC local process finished status=0
+2026-01-18T01:45:00Z schedule-01 MAP-14-20 MAP_REFRESH started
+2026-01-18T01:45:14Z schedule-01 MAP-14-20 MAP_REFRESH local process finished status=0
+2026-01-18T02:30:00Z schedule-01 LOG-14 LOG_ARCHIVE started
+2026-01-18T02:30:14Z schedule-01 LOG-14 LOG_ARCHIVE local process finished status=0
+2026-01-18T02:45:00Z schedule-01 MAP-14-21 MAP_REFRESH started
+2026-01-18T02:45:10Z schedule-01 MAP-14-21 MAP_REFRESH local process finished status=0
+2026-01-18T03:45:00Z schedule-01 MAP-14-22 MAP_REFRESH started
+2026-01-18T03:45:42Z schedule-01 MAP-14-22 MAP_REFRESH local process finished status=0
+2026-01-18T04:45:00Z schedule-01 MAP-14-23 MAP_REFRESH started
+2026-01-18T04:45:41Z schedule-01 MAP-14-23 MAP_REFRESH local process finished status=0
+2026-01-18T05:45:00Z schedule-01 MAP-14-00 MAP_REFRESH started
+2026-01-18T05:45:27Z schedule-01 MAP-14-00 MAP_REFRESH local process finished status=0
+2026-01-18T06:20:00Z schedule-01 NOT-14 NOTICE_MAIL started
+2026-01-18T06:20:02Z schedule-01 NOT-14 NOTICE_MAIL local process finished status=0
+2026-01-18T06:45:00Z schedule-01 MAP-14-01 MAP_REFRESH started
+2026-01-18T06:45:40Z schedule-01 MAP-14-01 MAP_REFRESH local process finished status=0
+2026-01-18T07:10:00Z schedule-01 ROO-14 ROOM_EXPORT started
+2026-01-18T07:10:01Z schedule-01 ROO-14 ROOM_EXPORT staged name=ROOMS.CSV bytes=47760
+2026-01-18T07:10:02Z schedule-01 ROO-14 ROOM_EXPORT local process finished status=0
+2026-01-18T07:45:00Z schedule-01 MAP-14-02 MAP_REFRESH started
+2026-01-18T07:45:16Z schedule-01 MAP-14-02 MAP_REFRESH local process finished status=0
+2026-01-18T08:45:00Z schedule-01 MAP-14-03 MAP_REFRESH started
+2026-01-18T08:45:15Z schedule-01 MAP-14-03 MAP_REFRESH local process finished status=0
+2026-01-18T09:45:00Z schedule-01 MAP-14-04 MAP_REFRESH started
+2026-01-18T09:45:26Z schedule-01 MAP-14-04 MAP_REFRESH local process finished status=0
+2026-01-18T10:45:00Z schedule-01 MAP-14-05 MAP_REFRESH started
+2026-01-18T10:45:48Z schedule-01 MAP-14-05 MAP_REFRESH local process finished status=0
+2026-01-18T11:45:00Z schedule-01 MAP-14-06 MAP_REFRESH started
+2026-01-18T11:45:44Z schedule-01 MAP-14-06 MAP_REFRESH local process finished status=0
+2026-01-18T12:45:00Z schedule-01 MAP-14-07 MAP_REFRESH started
+2026-01-18T12:45:17Z schedule-01 MAP-14-07 MAP_REFRESH local process finished status=0
+2026-01-18T13:45:00Z schedule-01 MAP-14-08 MAP_REFRESH started
+2026-01-18T13:45:15Z schedule-01 MAP-14-08 MAP_REFRESH local process finished status=0
+2026-01-18T14:45:00Z schedule-01 MAP-14-09 MAP_REFRESH started
+2026-01-18T14:45:20Z schedule-01 MAP-14-09 MAP_REFRESH local process finished status=0
+2026-01-18T15:45:00Z schedule-01 MAP-14-10 MAP_REFRESH started
+2026-01-18T15:45:50Z schedule-01 MAP-14-10 MAP_REFRESH local process finished status=0
+2026-01-18T16:45:00Z schedule-01 MAP-14-11 MAP_REFRESH started
+2026-01-18T16:45:05Z schedule-01 MAP-14-11 MAP_REFRESH local process finished status=0
+2026-01-18T17:45:00Z schedule-01 MAP-14-12 MAP_REFRESH started
+2026-01-18T17:45:49Z schedule-01 MAP-14-12 MAP_REFRESH local process finished status=0
+2026-01-18T18:45:00Z schedule-01 MAP-14-13 MAP_REFRESH started
+2026-01-18T18:45:08Z schedule-01 MAP-14-13 MAP_REFRESH local process finished status=0
+2026-01-18T19:45:00Z schedule-01 MAP-14-14 MAP_REFRESH started
+2026-01-18T19:45:18Z schedule-01 MAP-14-14 MAP_REFRESH local process finished status=0
+2026-01-18T20:45:00Z schedule-01 MAP-14-15 MAP_REFRESH started
+2026-01-18T20:45:17Z schedule-01 MAP-14-15 MAP_REFRESH local process finished status=0
+2026-01-18T21:45:00Z schedule-01 MAP-14-16 MAP_REFRESH started
+2026-01-18T21:45:05Z schedule-01 MAP-14-16 MAP_REFRESH local process finished status=0
+2026-01-18T22:45:00Z schedule-01 MAP-14-17 MAP_REFRESH started
+2026-01-18T22:45:35Z schedule-01 MAP-14-17 MAP_REFRESH local process finished status=0
+2026-01-18T23:45:00Z schedule-01 MAP-14-18 MAP_REFRESH started
+2026-01-18T23:45:08Z schedule-01 MAP-14-18 MAP_REFRESH local process finished status=0
+2026-01-19T00:45:00Z schedule-01 MAP-15-19 MAP_REFRESH started
+2026-01-19T00:45:24Z schedule-01 MAP-15-19 MAP_REFRESH local process finished status=0
+2026-01-19T01:00:00Z schedule-01 STA-15 STAFF_SYNC started
+2026-01-19T01:00:01Z schedule-01 STA-15 STAFF_SYNC local process finished status=0
+2026-01-19T01:45:00Z schedule-01 MAP-15-20 MAP_REFRESH started
+2026-01-19T01:45:27Z schedule-01 MAP-15-20 MAP_REFRESH local process finished status=0
+2026-01-19T02:30:00Z schedule-01 LOG-15 LOG_ARCHIVE started
+2026-01-19T02:30:47Z schedule-01 LOG-15 LOG_ARCHIVE local process finished status=0
+2026-01-19T02:45:00Z schedule-01 MAP-15-21 MAP_REFRESH started
+2026-01-19T02:45:01Z schedule-01 MAP-15-21 MAP_REFRESH local process finished status=0
+2026-01-19T03:45:00Z schedule-01 MAP-15-22 MAP_REFRESH started
+2026-01-19T03:45:41Z schedule-01 MAP-15-22 MAP_REFRESH local process finished status=0
+2026-01-19T04:45:00Z schedule-01 MAP-15-23 MAP_REFRESH started
+2026-01-19T04:45:01Z schedule-01 MAP-15-23 MAP_REFRESH local process finished status=0
+2026-01-19T05:45:00Z schedule-01 MAP-15-00 MAP_REFRESH started
+2026-01-19T05:45:14Z schedule-01 MAP-15-00 MAP_REFRESH local process finished status=0
+2026-01-19T06:20:00Z schedule-01 NOT-15 NOTICE_MAIL started
+2026-01-19T06:20:35Z schedule-01 NOT-15 NOTICE_MAIL local process finished status=0
+2026-01-19T06:45:00Z schedule-01 MAP-15-01 MAP_REFRESH started
+2026-01-19T06:45:43Z schedule-01 MAP-15-01 MAP_REFRESH local process finished status=0
+2026-01-19T07:10:00Z schedule-01 ROO-15 ROOM_EXPORT started
+2026-01-19T07:10:01Z schedule-01 ROO-15 ROOM_EXPORT staged name=ROOMS.CSV bytes=48867
+2026-01-19T07:10:02Z schedule-01 ROO-15 ROOM_EXPORT local process finished status=0
+2026-01-19T07:45:00Z schedule-01 MAP-15-02 MAP_REFRESH started
+2026-01-19T07:45:04Z schedule-01 MAP-15-02 MAP_REFRESH local process finished status=0
+2026-01-19T08:45:00Z schedule-01 MAP-15-03 MAP_REFRESH started
+2026-01-19T08:45:26Z schedule-01 MAP-15-03 MAP_REFRESH local process finished status=0
+2026-01-19T09:45:00Z schedule-01 MAP-15-04 MAP_REFRESH started
+2026-01-19T09:45:38Z schedule-01 MAP-15-04 MAP_REFRESH local process finished status=0
+2026-01-19T10:45:00Z schedule-01 MAP-15-05 MAP_REFRESH started
+2026-01-19T10:45:29Z schedule-01 MAP-15-05 MAP_REFRESH local process finished status=0
+2026-01-19T11:45:00Z schedule-01 MAP-15-06 MAP_REFRESH started
+2026-01-19T11:45:43Z schedule-01 MAP-15-06 MAP_REFRESH local process finished status=0
+2026-01-19T12:45:00Z schedule-01 MAP-15-07 MAP_REFRESH started
+2026-01-19T12:45:19Z schedule-01 MAP-15-07 MAP_REFRESH local process finished status=0
+2026-01-19T13:45:00Z schedule-01 MAP-15-08 MAP_REFRESH started
+2026-01-19T13:45:02Z schedule-01 MAP-15-08 MAP_REFRESH local process finished status=0
+2026-01-19T14:45:00Z schedule-01 MAP-15-09 MAP_REFRESH started
+2026-01-19T14:45:21Z schedule-01 MAP-15-09 MAP_REFRESH local process finished status=0
+2026-01-19T15:45:00Z schedule-01 MAP-15-10 MAP_REFRESH started
+2026-01-19T15:45:39Z schedule-01 MAP-15-10 MAP_REFRESH local process finished status=0
+2026-01-19T16:45:00Z schedule-01 MAP-15-11 MAP_REFRESH started
+2026-01-19T16:45:35Z schedule-01 MAP-15-11 MAP_REFRESH local process finished status=0
+2026-01-19T17:45:00Z schedule-01 MAP-15-12 MAP_REFRESH started
+2026-01-19T17:45:02Z schedule-01 MAP-15-12 MAP_REFRESH local process finished status=0
+2026-01-19T18:45:00Z schedule-01 MAP-15-13 MAP_REFRESH started
+2026-01-19T18:45:46Z schedule-01 MAP-15-13 MAP_REFRESH local process finished status=0
+2026-01-19T19:45:00Z schedule-01 MAP-15-14 MAP_REFRESH started
+2026-01-19T19:45:34Z schedule-01 MAP-15-14 MAP_REFRESH local process finished status=0
+2026-01-19T20:45:00Z schedule-01 MAP-15-15 MAP_REFRESH started
+2026-01-19T20:45:04Z schedule-01 MAP-15-15 MAP_REFRESH local process finished status=0
+2026-01-19T21:45:00Z schedule-01 MAP-15-16 MAP_REFRESH started
+2026-01-19T21:45:36Z schedule-01 MAP-15-16 MAP_REFRESH local process finished status=0
+2026-01-19T22:45:00Z schedule-01 MAP-15-17 MAP_REFRESH started
+2026-01-19T22:45:49Z schedule-01 MAP-15-17 MAP_REFRESH local process finished status=0
+2026-01-19T23:45:00Z schedule-01 MAP-15-18 MAP_REFRESH started
+2026-01-19T23:45:28Z schedule-01 MAP-15-18 MAP_REFRESH local process finished status=0
+2026-01-20T00:45:00Z schedule-01 MAP-16-19 MAP_REFRESH started
+2026-01-20T00:45:33Z schedule-01 MAP-16-19 MAP_REFRESH local process finished status=0
+2026-01-20T01:00:00Z schedule-01 STA-16 STAFF_SYNC started
+2026-01-20T01:00:37Z schedule-01 STA-16 STAFF_SYNC local process finished status=0
+2026-01-20T01:45:00Z schedule-01 MAP-16-20 MAP_REFRESH started
+2026-01-20T01:45:12Z schedule-01 MAP-16-20 MAP_REFRESH local process finished status=0
+2026-01-20T02:30:00Z schedule-01 LOG-16 LOG_ARCHIVE started
+2026-01-20T02:30:06Z schedule-01 LOG-16 LOG_ARCHIVE local process finished status=0
+2026-01-20T02:45:00Z schedule-01 MAP-16-21 MAP_REFRESH started
+2026-01-20T02:45:43Z schedule-01 MAP-16-21 MAP_REFRESH local process finished status=0
+2026-01-20T03:45:00Z schedule-01 MAP-16-22 MAP_REFRESH started
+2026-01-20T03:45:25Z schedule-01 MAP-16-22 MAP_REFRESH local process finished status=0
+2026-01-20T04:45:00Z schedule-01 MAP-16-23 MAP_REFRESH started
+2026-01-20T04:45:22Z schedule-01 MAP-16-23 MAP_REFRESH local process finished status=0
+2026-01-20T05:45:00Z schedule-01 MAP-16-00 MAP_REFRESH started
+2026-01-20T05:45:18Z schedule-01 MAP-16-00 MAP_REFRESH local process finished status=0
+2026-01-20T06:20:00Z schedule-01 NOT-16 NOTICE_MAIL started
+2026-01-20T06:20:25Z schedule-01 NOT-16 NOTICE_MAIL local process finished status=0
+2026-01-20T06:45:00Z schedule-01 MAP-16-01 MAP_REFRESH started
+2026-01-20T06:45:34Z schedule-01 MAP-16-01 MAP_REFRESH local process finished status=0
+2026-01-20T07:10:00Z schedule-01 ROO-16 ROOM_EXPORT started
+2026-01-20T07:10:01Z schedule-01 ROO-16 ROOM_EXPORT staged name=ROOMS.CSV bytes=48030
+2026-01-20T07:10:02Z schedule-01 ROO-16 ROOM_EXPORT local process finished status=0
+2026-01-20T07:45:00Z schedule-01 MAP-16-02 MAP_REFRESH started
+2026-01-20T07:45:19Z schedule-01 MAP-16-02 MAP_REFRESH local process finished status=0
+2026-01-20T08:45:00Z schedule-01 MAP-16-03 MAP_REFRESH started
+2026-01-20T08:45:04Z schedule-01 MAP-16-03 MAP_REFRESH local process finished status=0
+2026-01-20T09:45:00Z schedule-01 MAP-16-04 MAP_REFRESH started
+2026-01-20T09:45:30Z schedule-01 MAP-16-04 MAP_REFRESH local process finished status=0
+2026-01-20T10:45:00Z schedule-01 MAP-16-05 MAP_REFRESH started
+2026-01-20T10:45:35Z schedule-01 MAP-16-05 MAP_REFRESH local process finished status=0
+2026-01-20T11:45:00Z schedule-01 MAP-16-06 MAP_REFRESH started
+2026-01-20T11:45:38Z schedule-01 MAP-16-06 MAP_REFRESH local process finished status=0
+2026-01-20T12:45:00Z schedule-01 MAP-16-07 MAP_REFRESH started
+2026-01-20T12:45:18Z schedule-01 MAP-16-07 MAP_REFRESH local process finished status=0
+2026-01-20T13:45:00Z schedule-01 MAP-16-08 MAP_REFRESH started
+2026-01-20T13:45:20Z schedule-01 MAP-16-08 MAP_REFRESH local process finished status=0
+2026-01-20T14:45:00Z schedule-01 MAP-16-09 MAP_REFRESH started
+2026-01-20T14:45:27Z schedule-01 MAP-16-09 MAP_REFRESH local process finished status=0
+2026-01-20T15:45:00Z schedule-01 MAP-16-10 MAP_REFRESH started
+2026-01-20T15:45:04Z schedule-01 MAP-16-10 MAP_REFRESH local process finished status=0
+2026-01-20T16:45:00Z schedule-01 MAP-16-11 MAP_REFRESH started
+2026-01-20T16:45:36Z schedule-01 MAP-16-11 MAP_REFRESH local process finished status=0
+2026-01-20T17:45:00Z schedule-01 MAP-16-12 MAP_REFRESH started
+2026-01-20T17:45:29Z schedule-01 MAP-16-12 MAP_REFRESH local process finished status=0
+2026-01-20T18:45:00Z schedule-01 MAP-16-13 MAP_REFRESH started
+2026-01-20T18:45:09Z schedule-01 MAP-16-13 MAP_REFRESH local process finished status=0
+2026-01-20T19:45:00Z schedule-01 MAP-16-14 MAP_REFRESH started
+2026-01-20T19:45:26Z schedule-01 MAP-16-14 MAP_REFRESH local process finished status=0
+2026-01-20T20:45:00Z schedule-01 MAP-16-15 MAP_REFRESH started
+2026-01-20T20:45:36Z schedule-01 MAP-16-15 MAP_REFRESH local process finished status=0
+2026-01-20T21:45:00Z schedule-01 MAP-16-16 MAP_REFRESH started
+2026-01-20T21:45:17Z schedule-01 MAP-16-16 MAP_REFRESH local process finished status=0
+2026-01-20T22:45:00Z schedule-01 MAP-16-17 MAP_REFRESH started
+2026-01-20T22:45:37Z schedule-01 MAP-16-17 MAP_REFRESH local process finished status=0
+2026-01-20T23:45:00Z schedule-01 MAP-16-18 MAP_REFRESH started
+2026-01-20T23:45:30Z schedule-01 MAP-16-18 MAP_REFRESH local process finished status=0
+2026-01-21T00:45:00Z schedule-01 MAP-17-19 MAP_REFRESH started
+2026-01-21T00:45:09Z schedule-01 MAP-17-19 MAP_REFRESH local process finished status=0
+2026-01-21T01:00:00Z schedule-01 STA-17 STAFF_SYNC started
+2026-01-21T01:00:26Z schedule-01 STA-17 STAFF_SYNC local process finished status=0
+2026-01-21T01:45:00Z schedule-01 MAP-17-20 MAP_REFRESH started
+2026-01-21T01:45:18Z schedule-01 MAP-17-20 MAP_REFRESH local process finished status=0
+2026-01-21T02:30:00Z schedule-01 LOG-17 LOG_ARCHIVE started
+2026-01-21T02:30:23Z schedule-01 LOG-17 LOG_ARCHIVE local process finished status=0
+2026-01-21T02:45:00Z schedule-01 MAP-17-21 MAP_REFRESH started
+2026-01-21T02:45:26Z schedule-01 MAP-17-21 MAP_REFRESH local process finished status=0
+2026-01-21T03:45:00Z schedule-01 MAP-17-22 MAP_REFRESH started
+2026-01-21T03:45:32Z schedule-01 MAP-17-22 MAP_REFRESH local process finished status=0
+2026-01-21T04:45:00Z schedule-01 MAP-17-23 MAP_REFRESH started
+2026-01-21T04:45:45Z schedule-01 MAP-17-23 MAP_REFRESH local process finished status=0
+2026-01-21T05:45:00Z schedule-01 MAP-17-00 MAP_REFRESH started
+2026-01-21T05:45:43Z schedule-01 MAP-17-00 MAP_REFRESH local process finished status=0
+2026-01-21T06:20:00Z schedule-01 NOT-17 NOTICE_MAIL started
+2026-01-21T06:20:38Z schedule-01 NOT-17 NOTICE_MAIL local process finished status=0
+2026-01-21T06:45:00Z schedule-01 MAP-17-01 MAP_REFRESH started
+2026-01-21T06:45:10Z schedule-01 MAP-17-01 MAP_REFRESH local process finished status=0
+2026-01-21T07:10:00Z schedule-01 ROO-17 ROOM_EXPORT started
+2026-01-21T07:10:01Z schedule-01 ROO-17 ROOM_EXPORT staged name=ROOMS.CSV bytes=50089
+2026-01-21T07:10:02Z schedule-01 ROO-17 ROOM_EXPORT local process finished status=0
+2026-01-21T07:45:00Z schedule-01 MAP-17-02 MAP_REFRESH started
+2026-01-21T07:45:50Z schedule-01 MAP-17-02 MAP_REFRESH local process finished status=0
+2026-01-21T08:45:00Z schedule-01 MAP-17-03 MAP_REFRESH started
+2026-01-21T08:45:23Z schedule-01 MAP-17-03 MAP_REFRESH local process finished status=0
+2026-01-21T09:45:00Z schedule-01 MAP-17-04 MAP_REFRESH started
+2026-01-21T09:45:06Z schedule-01 MAP-17-04 MAP_REFRESH local process finished status=0
+2026-01-21T10:45:00Z schedule-01 MAP-17-05 MAP_REFRESH started
+2026-01-21T10:45:26Z schedule-01 MAP-17-05 MAP_REFRESH local process finished status=0
+2026-01-21T11:45:00Z schedule-01 MAP-17-06 MAP_REFRESH started
+2026-01-21T11:45:26Z schedule-01 MAP-17-06 MAP_REFRESH local process finished status=0
+2026-01-21T12:45:00Z schedule-01 MAP-17-07 MAP_REFRESH started
+2026-01-21T12:45:04Z schedule-01 MAP-17-07 MAP_REFRESH local process finished status=0
+2026-01-21T13:45:00Z schedule-01 MAP-17-08 MAP_REFRESH started
+2026-01-21T13:45:12Z schedule-01 MAP-17-08 MAP_REFRESH local process finished status=0
+2026-01-21T14:45:00Z schedule-01 MAP-17-09 MAP_REFRESH started
+2026-01-21T14:45:25Z schedule-01 MAP-17-09 MAP_REFRESH local process finished status=0
+2026-01-21T15:45:00Z schedule-01 MAP-17-10 MAP_REFRESH started
+2026-01-21T15:45:18Z schedule-01 MAP-17-10 MAP_REFRESH local process finished status=0
+2026-01-21T16:45:00Z schedule-01 MAP-17-11 MAP_REFRESH started
+2026-01-21T16:45:01Z schedule-01 MAP-17-11 MAP_REFRESH local process finished status=0
+2026-01-21T17:45:00Z schedule-01 MAP-17-12 MAP_REFRESH started
+2026-01-21T17:45:31Z schedule-01 MAP-17-12 MAP_REFRESH local process finished status=0
+2026-01-21T18:45:00Z schedule-01 MAP-17-13 MAP_REFRESH started
+2026-01-21T18:45:23Z schedule-01 MAP-17-13 MAP_REFRESH local process finished status=0
+2026-01-21T19:45:00Z schedule-01 MAP-17-14 MAP_REFRESH started
+2026-01-21T19:45:21Z schedule-01 MAP-17-14 MAP_REFRESH local process finished status=0
+2026-01-21T20:45:00Z schedule-01 MAP-17-15 MAP_REFRESH started
+2026-01-21T20:45:36Z schedule-01 MAP-17-15 MAP_REFRESH local process finished status=0
+2026-01-21T21:45:00Z schedule-01 MAP-17-16 MAP_REFRESH started
+2026-01-21T21:45:49Z schedule-01 MAP-17-16 MAP_REFRESH local process finished status=0
+2026-01-21T22:45:00Z schedule-01 MAP-17-17 MAP_REFRESH started
+2026-01-21T22:45:40Z schedule-01 MAP-17-17 MAP_REFRESH local process finished status=0
+2026-01-21T23:45:00Z schedule-01 MAP-17-18 MAP_REFRESH started
+2026-01-21T23:45:46Z schedule-01 MAP-17-18 MAP_REFRESH local process finished status=0
+2026-01-22T00:45:00Z schedule-01 MAP-18-19 MAP_REFRESH started
+2026-01-22T00:45:44Z schedule-01 MAP-18-19 MAP_REFRESH local process finished status=0
+2026-01-22T01:00:00Z schedule-01 STA-18 STAFF_SYNC started
+2026-01-22T01:00:15Z schedule-01 STA-18 STAFF_SYNC local process finished status=0
+2026-01-22T01:45:00Z schedule-01 MAP-18-20 MAP_REFRESH started
+2026-01-22T01:45:28Z schedule-01 MAP-18-20 MAP_REFRESH local process finished status=0
+2026-01-22T02:30:00Z schedule-01 LOG-18 LOG_ARCHIVE started
+2026-01-22T02:30:05Z schedule-01 LOG-18 LOG_ARCHIVE local process finished status=0
+2026-01-22T02:45:00Z schedule-01 MAP-18-21 MAP_REFRESH started
+2026-01-22T02:45:30Z schedule-01 MAP-18-21 MAP_REFRESH local process finished status=0
+2026-01-22T03:45:00Z schedule-01 MAP-18-22 MAP_REFRESH started
+2026-01-22T03:45:24Z schedule-01 MAP-18-22 MAP_REFRESH local process finished status=0
+2026-01-22T04:45:00Z schedule-01 MAP-18-23 MAP_REFRESH started
+2026-01-22T04:45:04Z schedule-01 MAP-18-23 MAP_REFRESH local process finished status=0
+2026-01-22T05:45:00Z schedule-01 MAP-18-00 MAP_REFRESH started
+2026-01-22T05:45:06Z schedule-01 MAP-18-00 MAP_REFRESH local process finished status=0
+2026-01-22T06:20:00Z schedule-01 NOT-18 NOTICE_MAIL started
+2026-01-22T06:20:21Z schedule-01 NOT-18 NOTICE_MAIL local process finished status=1
+2026-01-22T06:45:00Z schedule-01 MAP-18-01 MAP_REFRESH started
+2026-01-22T06:45:26Z schedule-01 MAP-18-01 MAP_REFRESH local process finished status=0
+2026-01-22T07:10:00Z schedule-01 ROO-18 ROOM_EXPORT started
+2026-01-22T07:10:01Z schedule-01 ROO-18 ROOM_EXPORT staged name=ROOMS.CSV bytes=49397
+2026-01-22T07:10:02Z schedule-01 ROO-18 ROOM_EXPORT local process finished status=0
+2026-01-22T07:45:00Z schedule-01 MAP-18-02 MAP_REFRESH started
+2026-01-22T07:45:08Z schedule-01 MAP-18-02 MAP_REFRESH local process finished status=0
+2026-01-22T08:45:00Z schedule-01 MAP-18-03 MAP_REFRESH started
+2026-01-22T08:45:44Z schedule-01 MAP-18-03 MAP_REFRESH local process finished status=0
+2026-01-22T09:45:00Z schedule-01 MAP-18-04 MAP_REFRESH started
+2026-01-22T09:45:50Z schedule-01 MAP-18-04 MAP_REFRESH local process finished status=0
+2026-01-22T10:45:00Z schedule-01 MAP-18-05 MAP_REFRESH started
+2026-01-22T10:45:43Z schedule-01 MAP-18-05 MAP_REFRESH local process finished status=0
+2026-01-22T11:45:00Z schedule-01 MAP-18-06 MAP_REFRESH started
+2026-01-22T11:45:06Z schedule-01 MAP-18-06 MAP_REFRESH local process finished status=0
+2026-01-22T12:45:00Z schedule-01 MAP-18-07 MAP_REFRESH started
+2026-01-22T12:45:07Z schedule-01 MAP-18-07 MAP_REFRESH local process finished status=0
+2026-01-22T13:45:00Z schedule-01 MAP-18-08 MAP_REFRESH started
+2026-01-22T13:45:27Z schedule-01 MAP-18-08 MAP_REFRESH local process finished status=0
+2026-01-22T14:45:00Z schedule-01 MAP-18-09 MAP_REFRESH started
+2026-01-22T14:45:35Z schedule-01 MAP-18-09 MAP_REFRESH local process finished status=0
+2026-01-22T15:45:00Z schedule-01 MAP-18-10 MAP_REFRESH started
+2026-01-22T15:45:41Z schedule-01 MAP-18-10 MAP_REFRESH local process finished status=0
+2026-01-22T16:45:00Z schedule-01 MAP-18-11 MAP_REFRESH started
+2026-01-22T16:45:27Z schedule-01 MAP-18-11 MAP_REFRESH local process finished status=0
+2026-01-22T17:45:00Z schedule-01 MAP-18-12 MAP_REFRESH started
+2026-01-22T17:45:45Z schedule-01 MAP-18-12 MAP_REFRESH local process finished status=0
+2026-01-22T18:45:00Z schedule-01 MAP-18-13 MAP_REFRESH started
+2026-01-22T18:45:19Z schedule-01 MAP-18-13 MAP_REFRESH local process finished status=0
+2026-01-22T19:45:00Z schedule-01 MAP-18-14 MAP_REFRESH started
+2026-01-22T19:45:36Z schedule-01 MAP-18-14 MAP_REFRESH local process finished status=0
+2026-01-22T20:45:00Z schedule-01 MAP-18-15 MAP_REFRESH started
+2026-01-22T20:45:23Z schedule-01 MAP-18-15 MAP_REFRESH local process finished status=0
+2026-01-22T21:45:00Z schedule-01 MAP-18-16 MAP_REFRESH started
+2026-01-22T21:45:05Z schedule-01 MAP-18-16 MAP_REFRESH local process finished status=0
+2026-01-22T22:45:00Z schedule-01 MAP-18-17 MAP_REFRESH started
+2026-01-22T22:45:37Z schedule-01 MAP-18-17 MAP_REFRESH local process finished status=0
+2026-01-22T23:45:00Z schedule-01 MAP-18-18 MAP_REFRESH started
+2026-01-22T23:45:07Z schedule-01 MAP-18-18 MAP_REFRESH local process finished status=0
+2026-01-23T00:45:00Z schedule-01 MAP-19-19 MAP_REFRESH started
+2026-01-23T00:45:09Z schedule-01 MAP-19-19 MAP_REFRESH local process finished status=0
+2026-01-23T01:00:00Z schedule-01 STA-19 STAFF_SYNC started
+2026-01-23T01:00:28Z schedule-01 STA-19 STAFF_SYNC local process finished status=0
+2026-01-23T01:45:00Z schedule-01 MAP-19-20 MAP_REFRESH started
+2026-01-23T01:45:20Z schedule-01 MAP-19-20 MAP_REFRESH local process finished status=0
+2026-01-23T02:30:00Z schedule-01 LOG-19 LOG_ARCHIVE started
+2026-01-23T02:30:02Z schedule-01 LOG-19 LOG_ARCHIVE local process finished status=0
+2026-01-23T02:45:00Z schedule-01 MAP-19-21 MAP_REFRESH started
+2026-01-23T02:45:11Z schedule-01 MAP-19-21 MAP_REFRESH local process finished status=0
+2026-01-23T03:45:00Z schedule-01 MAP-19-22 MAP_REFRESH started
+2026-01-23T03:45:28Z schedule-01 MAP-19-22 MAP_REFRESH local process finished status=0
+2026-01-23T04:45:00Z schedule-01 MAP-19-23 MAP_REFRESH started
+2026-01-23T04:45:46Z schedule-01 MAP-19-23 MAP_REFRESH local process finished status=0
+2026-01-23T05:45:00Z schedule-01 MAP-19-00 MAP_REFRESH started
+2026-01-23T05:45:45Z schedule-01 MAP-19-00 MAP_REFRESH local process finished status=0
+2026-01-23T06:20:00Z schedule-01 NOT-19 NOTICE_MAIL started
+2026-01-23T06:20:36Z schedule-01 NOT-19 NOTICE_MAIL local process finished status=0
+2026-01-23T06:45:00Z schedule-01 MAP-19-01 MAP_REFRESH started
+2026-01-23T06:45:46Z schedule-01 MAP-19-01 MAP_REFRESH local process finished status=0
+2026-01-23T07:10:00Z schedule-01 ROO-19 ROOM_EXPORT started
+2026-01-23T07:10:01Z schedule-01 ROO-19 ROOM_EXPORT staged name=ROOMS.CSV bytes=47508
+2026-01-23T07:10:02Z schedule-01 ROO-19 ROOM_EXPORT local process finished status=0
+2026-01-23T07:45:00Z schedule-01 MAP-19-02 MAP_REFRESH started
+2026-01-23T07:45:24Z schedule-01 MAP-19-02 MAP_REFRESH local process finished status=0
+2026-01-23T08:45:00Z schedule-01 MAP-19-03 MAP_REFRESH started
+2026-01-23T08:45:19Z schedule-01 MAP-19-03 MAP_REFRESH local process finished status=0
+2026-01-23T09:45:00Z schedule-01 MAP-19-04 MAP_REFRESH started
+2026-01-23T09:45:49Z schedule-01 MAP-19-04 MAP_REFRESH local process finished status=0
+2026-01-23T10:45:00Z schedule-01 MAP-19-05 MAP_REFRESH started
+2026-01-23T10:45:17Z schedule-01 MAP-19-05 MAP_REFRESH local process finished status=0
+2026-01-23T11:45:00Z schedule-01 MAP-19-06 MAP_REFRESH started
+2026-01-23T11:45:31Z schedule-01 MAP-19-06 MAP_REFRESH local process finished status=0
+2026-01-23T12:45:00Z schedule-01 MAP-19-07 MAP_REFRESH started
+2026-01-23T12:45:48Z schedule-01 MAP-19-07 MAP_REFRESH local process finished status=0
+2026-01-23T13:45:00Z schedule-01 MAP-19-08 MAP_REFRESH started
+2026-01-23T13:45:11Z schedule-01 MAP-19-08 MAP_REFRESH local process finished status=0
+2026-01-23T14:45:00Z schedule-01 MAP-19-09 MAP_REFRESH started
+2026-01-23T14:45:37Z schedule-01 MAP-19-09 MAP_REFRESH local process finished status=0
+2026-01-23T15:45:00Z schedule-01 MAP-19-10 MAP_REFRESH started
+2026-01-23T15:45:36Z schedule-01 MAP-19-10 MAP_REFRESH local process finished status=0
+2026-01-23T16:45:00Z schedule-01 MAP-19-11 MAP_REFRESH started
+2026-01-23T16:45:39Z schedule-01 MAP-19-11 MAP_REFRESH local process finished status=0
+2026-01-23T17:45:00Z schedule-01 MAP-19-12 MAP_REFRESH started
+2026-01-23T17:45:18Z schedule-01 MAP-19-12 MAP_REFRESH local process finished status=0
+2026-01-23T18:45:00Z schedule-01 MAP-19-13 MAP_REFRESH started
+2026-01-23T18:45:31Z schedule-01 MAP-19-13 MAP_REFRESH local process finished status=0
+2026-01-23T19:45:00Z schedule-01 MAP-19-14 MAP_REFRESH started
+2026-01-23T19:45:03Z schedule-01 MAP-19-14 MAP_REFRESH local process finished status=0
+2026-01-23T20:45:00Z schedule-01 MAP-19-15 MAP_REFRESH started
+2026-01-23T20:45:13Z schedule-01 MAP-19-15 MAP_REFRESH local process finished status=0
+2026-01-23T21:45:00Z schedule-01 MAP-19-16 MAP_REFRESH started
+2026-01-23T21:45:12Z schedule-01 MAP-19-16 MAP_REFRESH local process finished status=0
+2026-01-23T22:45:00Z schedule-01 MAP-19-17 MAP_REFRESH started
+2026-01-23T22:45:04Z schedule-01 MAP-19-17 MAP_REFRESH local process finished status=0
+2026-01-23T23:45:00Z schedule-01 MAP-19-18 MAP_REFRESH started
+2026-01-23T23:45:29Z schedule-01 MAP-19-18 MAP_REFRESH local process finished status=0
+2026-01-24T00:45:00Z schedule-01 MAP-20-19 MAP_REFRESH started
+2026-01-24T00:45:11Z schedule-01 MAP-20-19 MAP_REFRESH local process finished status=0
+2026-01-24T01:00:00Z schedule-01 STA-20 STAFF_SYNC started
+2026-01-24T01:00:07Z schedule-01 STA-20 STAFF_SYNC local process finished status=0
+2026-01-24T01:45:00Z schedule-01 MAP-20-20 MAP_REFRESH started
+2026-01-24T01:45:43Z schedule-01 MAP-20-20 MAP_REFRESH local process finished status=0
+2026-01-24T02:30:00Z schedule-01 LOG-20 LOG_ARCHIVE started
+2026-01-24T02:30:15Z schedule-01 LOG-20 LOG_ARCHIVE local process finished status=0
+2026-01-24T02:45:00Z schedule-01 MAP-20-21 MAP_REFRESH started
+2026-01-24T02:45:21Z schedule-01 MAP-20-21 MAP_REFRESH local process finished status=0
+2026-01-24T03:45:00Z schedule-01 MAP-20-22 MAP_REFRESH started
+2026-01-24T03:45:03Z schedule-01 MAP-20-22 MAP_REFRESH local process finished status=0
+2026-01-24T04:45:00Z schedule-01 MAP-20-23 MAP_REFRESH started
+2026-01-24T04:45:03Z schedule-01 MAP-20-23 MAP_REFRESH local process finished status=0
+2026-01-24T05:45:00Z schedule-01 MAP-20-00 MAP_REFRESH started
+2026-01-24T05:45:09Z schedule-01 MAP-20-00 MAP_REFRESH local process finished status=0
+2026-01-24T06:20:00Z schedule-01 NOT-20 NOTICE_MAIL started
+2026-01-24T06:20:07Z schedule-01 NOT-20 NOTICE_MAIL local process finished status=0
+2026-01-24T06:45:00Z schedule-01 MAP-20-01 MAP_REFRESH started
+2026-01-24T06:45:45Z schedule-01 MAP-20-01 MAP_REFRESH local process finished status=0
+2026-01-24T07:10:00Z schedule-01 ROO-20 ROOM_EXPORT started
+2026-01-24T07:10:01Z schedule-01 ROO-20 ROOM_EXPORT staged name=ROOMS.CSV bytes=212
+2026-01-24T07:10:02Z schedule-01 ROO-20 ROOM_EXPORT local process finished status=0
+2026-01-24T07:45:00Z schedule-01 MAP-20-02 MAP_REFRESH started
+2026-01-24T07:45:22Z schedule-01 MAP-20-02 MAP_REFRESH local process finished status=0
+2026-01-24T08:45:00Z schedule-01 MAP-20-03 MAP_REFRESH started
+2026-01-24T08:45:04Z schedule-01 MAP-20-03 MAP_REFRESH local process finished status=0
+2026-01-24T09:45:00Z schedule-01 MAP-20-04 MAP_REFRESH started
+2026-01-24T09:45:41Z schedule-01 MAP-20-04 MAP_REFRESH local process finished status=0
+2026-01-24T10:45:00Z schedule-01 MAP-20-05 MAP_REFRESH started
+2026-01-24T10:45:15Z schedule-01 MAP-20-05 MAP_REFRESH local process finished status=0
+2026-01-24T11:45:00Z schedule-01 MAP-20-06 MAP_REFRESH started
+2026-01-24T11:45:15Z schedule-01 MAP-20-06 MAP_REFRESH local process finished status=0
+2026-01-24T12:45:00Z schedule-01 MAP-20-07 MAP_REFRESH started
+2026-01-24T12:45:17Z schedule-01 MAP-20-07 MAP_REFRESH local process finished status=0
+2026-01-24T13:45:00Z schedule-01 MAP-20-08 MAP_REFRESH started
+2026-01-24T13:45:50Z schedule-01 MAP-20-08 MAP_REFRESH local process finished status=0
+2026-01-24T14:45:00Z schedule-01 MAP-20-09 MAP_REFRESH started
+2026-01-24T14:45:48Z schedule-01 MAP-20-09 MAP_REFRESH local process finished status=0
+2026-01-24T15:45:00Z schedule-01 MAP-20-10 MAP_REFRESH started
+2026-01-24T15:45:40Z schedule-01 MAP-20-10 MAP_REFRESH local process finished status=0
+2026-01-24T16:45:00Z schedule-01 MAP-20-11 MAP_REFRESH started
+2026-01-24T16:45:38Z schedule-01 MAP-20-11 MAP_REFRESH local process finished status=0
+2026-01-24T17:45:00Z schedule-01 MAP-20-12 MAP_REFRESH started
+2026-01-24T17:45:46Z schedule-01 MAP-20-12 MAP_REFRESH local process finished status=0
+2026-01-24T18:45:00Z schedule-01 MAP-20-13 MAP_REFRESH started
+2026-01-24T18:45:47Z schedule-01 MAP-20-13 MAP_REFRESH local process finished status=0
+2026-01-24T19:45:00Z schedule-01 MAP-20-14 MAP_REFRESH started
+2026-01-24T19:45:04Z schedule-01 MAP-20-14 MAP_REFRESH local process finished status=0
+2026-01-24T20:45:00Z schedule-01 MAP-20-15 MAP_REFRESH started
+2026-01-24T20:45:40Z schedule-01 MAP-20-15 MAP_REFRESH local process finished status=0
+2026-01-24T21:45:00Z schedule-01 MAP-20-16 MAP_REFRESH started
+2026-01-24T21:45:38Z schedule-01 MAP-20-16 MAP_REFRESH local process finished status=0
+2026-01-24T22:45:00Z schedule-01 MAP-20-17 MAP_REFRESH started
+2026-01-24T22:45:23Z schedule-01 MAP-20-17 MAP_REFRESH local process finished status=0
+2026-01-24T23:45:00Z schedule-01 MAP-20-18 MAP_REFRESH started
+2026-01-24T23:45:44Z schedule-01 MAP-20-18 MAP_REFRESH local process finished status=0
+2026-01-25T00:45:00Z schedule-01 MAP-21-19 MAP_REFRESH started
+2026-01-25T00:45:30Z schedule-01 MAP-21-19 MAP_REFRESH local process finished status=0
+2026-01-25T01:00:00Z schedule-01 STA-21 STAFF_SYNC started
+2026-01-25T01:00:21Z schedule-01 STA-21 STAFF_SYNC local process finished status=0
+2026-01-25T01:45:00Z schedule-01 MAP-21-20 MAP_REFRESH started
+2026-01-25T01:45:29Z schedule-01 MAP-21-20 MAP_REFRESH local process finished status=0
+2026-01-25T02:30:00Z schedule-01 LOG-21 LOG_ARCHIVE started
+2026-01-25T02:30:38Z schedule-01 LOG-21 LOG_ARCHIVE local process finished status=0
+2026-01-25T02:45:00Z schedule-01 MAP-21-21 MAP_REFRESH started
+2026-01-25T02:45:27Z schedule-01 MAP-21-21 MAP_REFRESH local process finished status=0
+2026-01-25T03:45:00Z schedule-01 MAP-21-22 MAP_REFRESH started
+2026-01-25T03:45:05Z schedule-01 MAP-21-22 MAP_REFRESH local process finished status=0
+2026-01-25T04:45:00Z schedule-01 MAP-21-23 MAP_REFRESH started
+2026-01-25T04:45:30Z schedule-01 MAP-21-23 MAP_REFRESH local process finished status=0
+2026-01-25T05:45:00Z schedule-01 MAP-21-00 MAP_REFRESH started
+2026-01-25T05:45:16Z schedule-01 MAP-21-00 MAP_REFRESH local process finished status=0
+2026-01-25T06:20:00Z schedule-01 NOT-21 NOTICE_MAIL started
+2026-01-25T06:20:16Z schedule-01 NOT-21 NOTICE_MAIL local process finished status=0
+2026-01-25T06:45:00Z schedule-01 MAP-21-01 MAP_REFRESH started
+2026-01-25T06:45:32Z schedule-01 MAP-21-01 MAP_REFRESH local process finished status=0
+2026-01-25T07:10:00Z schedule-01 ROO-21 ROOM_EXPORT started
+2026-01-25T07:10:01Z schedule-01 ROO-21 ROOM_EXPORT staged name=ROOMS.CSV bytes=50479
+2026-01-25T07:10:02Z schedule-01 ROO-21 ROOM_EXPORT local process finished status=0
+2026-01-25T07:45:00Z schedule-01 MAP-21-02 MAP_REFRESH started
+2026-01-25T07:45:44Z schedule-01 MAP-21-02 MAP_REFRESH local process finished status=0
+2026-01-25T08:45:00Z schedule-01 MAP-21-03 MAP_REFRESH started
+2026-01-25T08:45:32Z schedule-01 MAP-21-03 MAP_REFRESH local process finished status=0
+2026-01-25T09:45:00Z schedule-01 MAP-21-04 MAP_REFRESH started
+2026-01-25T09:45:06Z schedule-01 MAP-21-04 MAP_REFRESH local process finished status=0
+2026-01-25T10:45:00Z schedule-01 MAP-21-05 MAP_REFRESH started
+2026-01-25T10:45:13Z schedule-01 MAP-21-05 MAP_REFRESH local process finished status=0
+2026-01-25T11:45:00Z schedule-01 MAP-21-06 MAP_REFRESH started
+2026-01-25T11:45:18Z schedule-01 MAP-21-06 MAP_REFRESH local process finished status=0
+2026-01-25T12:45:00Z schedule-01 MAP-21-07 MAP_REFRESH started
+2026-01-25T12:45:40Z schedule-01 MAP-21-07 MAP_REFRESH local process finished status=0
+2026-01-25T13:45:00Z schedule-01 MAP-21-08 MAP_REFRESH started
+2026-01-25T13:45:31Z schedule-01 MAP-21-08 MAP_REFRESH local process finished status=0
+2026-01-25T14:45:00Z schedule-01 MAP-21-09 MAP_REFRESH started
+2026-01-25T14:45:07Z schedule-01 MAP-21-09 MAP_REFRESH local process finished status=0
+2026-01-25T15:45:00Z schedule-01 MAP-21-10 MAP_REFRESH started
+2026-01-25T15:45:41Z schedule-01 MAP-21-10 MAP_REFRESH local process finished status=0
+2026-01-25T16:45:00Z schedule-01 MAP-21-11 MAP_REFRESH started
+2026-01-25T16:45:13Z schedule-01 MAP-21-11 MAP_REFRESH local process finished status=0
+2026-01-25T17:45:00Z schedule-01 MAP-21-12 MAP_REFRESH started
+2026-01-25T17:45:40Z schedule-01 MAP-21-12 MAP_REFRESH local process finished status=0
+2026-01-25T18:45:00Z schedule-01 MAP-21-13 MAP_REFRESH started
+2026-01-25T18:45:32Z schedule-01 MAP-21-13 MAP_REFRESH local process finished status=0
+2026-01-25T19:45:00Z schedule-01 MAP-21-14 MAP_REFRESH started
+2026-01-25T19:45:42Z schedule-01 MAP-21-14 MAP_REFRESH local process finished status=0
+2026-01-25T20:45:00Z schedule-01 MAP-21-15 MAP_REFRESH started
+2026-01-25T20:45:12Z schedule-01 MAP-21-15 MAP_REFRESH local process finished status=0
+2026-01-25T21:45:00Z schedule-01 MAP-21-16 MAP_REFRESH started
+2026-01-25T21:45:34Z schedule-01 MAP-21-16 MAP_REFRESH local process finished status=0
+2026-01-25T22:45:00Z schedule-01 MAP-21-17 MAP_REFRESH started
+2026-01-25T22:45:11Z schedule-01 MAP-21-17 MAP_REFRESH local process finished status=0
+2026-01-25T23:45:00Z schedule-01 MAP-21-18 MAP_REFRESH started
+2026-01-25T23:45:14Z schedule-01 MAP-21-18 MAP_REFRESH local process finished status=0
+2026-01-26T00:45:00Z schedule-01 MAP-22-19 MAP_REFRESH started
+2026-01-26T00:45:02Z schedule-01 MAP-22-19 MAP_REFRESH local process finished status=0
+2026-01-26T01:00:00Z schedule-01 STA-22 STAFF_SYNC started
+2026-01-26T01:00:06Z schedule-01 STA-22 STAFF_SYNC local process finished status=0
+2026-01-26T01:45:00Z schedule-01 MAP-22-20 MAP_REFRESH started
+2026-01-26T01:45:35Z schedule-01 MAP-22-20 MAP_REFRESH local process finished status=0
+2026-01-26T02:30:00Z schedule-01 LOG-22 LOG_ARCHIVE started
+2026-01-26T02:30:05Z schedule-01 LOG-22 LOG_ARCHIVE local process finished status=0
+2026-01-26T02:45:00Z schedule-01 MAP-22-21 MAP_REFRESH started
+2026-01-26T02:45:34Z schedule-01 MAP-22-21 MAP_REFRESH local process finished status=0
+2026-01-26T03:45:00Z schedule-01 MAP-22-22 MAP_REFRESH started
+2026-01-26T03:45:23Z schedule-01 MAP-22-22 MAP_REFRESH local process finished status=0
+2026-01-26T04:45:00Z schedule-01 MAP-22-23 MAP_REFRESH started
+2026-01-26T04:45:37Z schedule-01 MAP-22-23 MAP_REFRESH local process finished status=0
+2026-01-26T05:45:00Z schedule-01 MAP-22-00 MAP_REFRESH started
+2026-01-26T05:45:10Z schedule-01 MAP-22-00 MAP_REFRESH local process finished status=0
+2026-01-26T06:20:00Z schedule-01 NOT-22 NOTICE_MAIL started
+2026-01-26T06:20:32Z schedule-01 NOT-22 NOTICE_MAIL local process finished status=0
+2026-01-26T06:45:00Z schedule-01 MAP-22-01 MAP_REFRESH started
+2026-01-26T06:45:23Z schedule-01 MAP-22-01 MAP_REFRESH local process finished status=0
+2026-01-26T07:10:00Z schedule-01 ROO-22 ROOM_EXPORT started
+2026-01-26T07:10:01Z schedule-01 ROO-22 ROOM_EXPORT staged name=ROOMS.CSV bytes=48998
+2026-01-26T07:10:02Z schedule-01 ROO-22 ROOM_EXPORT local process finished status=0
+2026-01-26T07:45:00Z schedule-01 MAP-22-02 MAP_REFRESH started
+2026-01-26T07:45:41Z schedule-01 MAP-22-02 MAP_REFRESH local process finished status=0
+2026-01-26T08:45:00Z schedule-01 MAP-22-03 MAP_REFRESH started
+2026-01-26T08:45:29Z schedule-01 MAP-22-03 MAP_REFRESH local process finished status=0
+2026-01-26T09:45:00Z schedule-01 MAP-22-04 MAP_REFRESH started
+2026-01-26T09:45:49Z schedule-01 MAP-22-04 MAP_REFRESH local process finished status=0
+2026-01-26T10:45:00Z schedule-01 MAP-22-05 MAP_REFRESH started
+2026-01-26T10:45:15Z schedule-01 MAP-22-05 MAP_REFRESH local process finished status=0
+2026-01-26T11:45:00Z schedule-01 MAP-22-06 MAP_REFRESH started
+2026-01-26T11:45:06Z schedule-01 MAP-22-06 MAP_REFRESH local process finished status=0
+2026-01-26T12:45:00Z schedule-01 MAP-22-07 MAP_REFRESH started
+2026-01-26T12:45:25Z schedule-01 MAP-22-07 MAP_REFRESH local process finished status=0
+2026-01-26T13:45:00Z schedule-01 MAP-22-08 MAP_REFRESH started
+2026-01-26T13:45:31Z schedule-01 MAP-22-08 MAP_REFRESH local process finished status=0
+2026-01-26T14:45:00Z schedule-01 MAP-22-09 MAP_REFRESH started
+2026-01-26T14:45:19Z schedule-01 MAP-22-09 MAP_REFRESH local process finished status=0
+2026-01-26T15:45:00Z schedule-01 MAP-22-10 MAP_REFRESH started
+2026-01-26T15:45:05Z schedule-01 MAP-22-10 MAP_REFRESH local process finished status=0
+2026-01-26T16:45:00Z schedule-01 MAP-22-11 MAP_REFRESH started
+2026-01-26T16:45:21Z schedule-01 MAP-22-11 MAP_REFRESH local process finished status=0
+2026-01-26T17:45:00Z schedule-01 MAP-22-12 MAP_REFRESH started
+2026-01-26T17:45:18Z schedule-01 MAP-22-12 MAP_REFRESH local process finished status=0
+2026-01-26T18:45:00Z schedule-01 MAP-22-13 MAP_REFRESH started
+2026-01-26T18:45:16Z schedule-01 MAP-22-13 MAP_REFRESH local process finished status=0
+2026-01-26T19:45:00Z schedule-01 MAP-22-14 MAP_REFRESH started
+2026-01-26T19:45:27Z schedule-01 MAP-22-14 MAP_REFRESH local process finished status=0
+2026-01-26T20:45:00Z schedule-01 MAP-22-15 MAP_REFRESH started
+2026-01-26T20:45:14Z schedule-01 MAP-22-15 MAP_REFRESH local process finished status=0
+2026-01-26T21:45:00Z schedule-01 MAP-22-16 MAP_REFRESH started
+2026-01-26T21:45:01Z schedule-01 MAP-22-16 MAP_REFRESH local process finished status=0
+2026-01-26T22:45:00Z schedule-01 MAP-22-17 MAP_REFRESH started
+2026-01-26T22:45:41Z schedule-01 MAP-22-17 MAP_REFRESH local process finished status=0
+2026-01-26T23:45:00Z schedule-01 MAP-22-18 MAP_REFRESH started
+2026-01-26T23:45:48Z schedule-01 MAP-22-18 MAP_REFRESH local process finished status=0
+2026-01-27T00:45:00Z schedule-01 MAP-23-19 MAP_REFRESH started
+2026-01-27T00:45:47Z schedule-01 MAP-23-19 MAP_REFRESH local process finished status=0
+2026-01-27T01:00:00Z schedule-01 STA-23 STAFF_SYNC started
+2026-01-27T01:00:09Z schedule-01 STA-23 STAFF_SYNC local process finished status=0
+2026-01-27T01:45:00Z schedule-01 MAP-23-20 MAP_REFRESH started
+2026-01-27T01:45:11Z schedule-01 MAP-23-20 MAP_REFRESH local process finished status=0
+2026-01-27T02:30:00Z schedule-01 LOG-23 LOG_ARCHIVE started
+2026-01-27T02:30:27Z schedule-01 LOG-23 LOG_ARCHIVE local process finished status=0
+2026-01-27T02:45:00Z schedule-01 MAP-23-21 MAP_REFRESH started
+2026-01-27T02:45:28Z schedule-01 MAP-23-21 MAP_REFRESH local process finished status=0
+2026-01-27T03:45:00Z schedule-01 MAP-23-22 MAP_REFRESH started
+2026-01-27T03:45:35Z schedule-01 MAP-23-22 MAP_REFRESH local process finished status=0
+2026-01-27T04:45:00Z schedule-01 MAP-23-23 MAP_REFRESH started
+2026-01-27T04:45:18Z schedule-01 MAP-23-23 MAP_REFRESH local process finished status=0
+2026-01-27T05:45:00Z schedule-01 MAP-23-00 MAP_REFRESH started
+2026-01-27T05:45:06Z schedule-01 MAP-23-00 MAP_REFRESH local process finished status=0
+2026-01-27T06:20:00Z schedule-01 NOT-23 NOTICE_MAIL started
+2026-01-27T06:20:06Z schedule-01 NOT-23 NOTICE_MAIL local process finished status=0
+2026-01-27T06:45:00Z schedule-01 MAP-23-01 MAP_REFRESH started
+2026-01-27T06:45:43Z schedule-01 MAP-23-01 MAP_REFRESH local process finished status=0
+2026-01-27T07:10:00Z schedule-01 ROO-23 ROOM_EXPORT started
+2026-01-27T07:10:01Z schedule-01 ROO-23 ROOM_EXPORT staged name=ROOMS.CSV bytes=47840
+2026-01-27T07:10:02Z schedule-01 ROO-23 ROOM_EXPORT local process finished status=0
+2026-01-27T07:45:00Z schedule-01 MAP-23-02 MAP_REFRESH started
+2026-01-27T07:45:43Z schedule-01 MAP-23-02 MAP_REFRESH local process finished status=0
+2026-01-27T08:45:00Z schedule-01 MAP-23-03 MAP_REFRESH started
+2026-01-27T08:45:25Z schedule-01 MAP-23-03 MAP_REFRESH local process finished status=0
+2026-01-27T09:45:00Z schedule-01 MAP-23-04 MAP_REFRESH started
+2026-01-27T09:45:20Z schedule-01 MAP-23-04 MAP_REFRESH local process finished status=0
+2026-01-27T10:45:00Z schedule-01 MAP-23-05 MAP_REFRESH started
+2026-01-27T10:45:15Z schedule-01 MAP-23-05 MAP_REFRESH local process finished status=0
+2026-01-27T11:45:00Z schedule-01 MAP-23-06 MAP_REFRESH started
+2026-01-27T11:45:46Z schedule-01 MAP-23-06 MAP_REFRESH local process finished status=0
+2026-01-27T12:45:00Z schedule-01 MAP-23-07 MAP_REFRESH started
+2026-01-27T12:45:08Z schedule-01 MAP-23-07 MAP_REFRESH local process finished status=0
+2026-01-27T13:45:00Z schedule-01 MAP-23-08 MAP_REFRESH started
+2026-01-27T13:45:36Z schedule-01 MAP-23-08 MAP_REFRESH local process finished status=0
+2026-01-27T14:45:00Z schedule-01 MAP-23-09 MAP_REFRESH started
+2026-01-27T14:45:23Z schedule-01 MAP-23-09 MAP_REFRESH local process finished status=0
+2026-01-27T15:45:00Z schedule-01 MAP-23-10 MAP_REFRESH started
+2026-01-27T15:45:33Z schedule-01 MAP-23-10 MAP_REFRESH local process finished status=0
+2026-01-27T16:45:00Z schedule-01 MAP-23-11 MAP_REFRESH started
+2026-01-27T16:45:06Z schedule-01 MAP-23-11 MAP_REFRESH local process finished status=0
+2026-01-27T17:45:00Z schedule-01 MAP-23-12 MAP_REFRESH started
+2026-01-27T17:45:17Z schedule-01 MAP-23-12 MAP_REFRESH local process finished status=0
+2026-01-27T18:45:00Z schedule-01 MAP-23-13 MAP_REFRESH started
+2026-01-27T18:45:25Z schedule-01 MAP-23-13 MAP_REFRESH local process finished status=0
+2026-01-27T19:45:00Z schedule-01 MAP-23-14 MAP_REFRESH started
+2026-01-27T19:45:43Z schedule-01 MAP-23-14 MAP_REFRESH local process finished status=0
+2026-01-27T20:45:00Z schedule-01 MAP-23-15 MAP_REFRESH started
+2026-01-27T20:45:25Z schedule-01 MAP-23-15 MAP_REFRESH local process finished status=0
+2026-01-27T21:45:00Z schedule-01 MAP-23-16 MAP_REFRESH started
+2026-01-27T21:45:25Z schedule-01 MAP-23-16 MAP_REFRESH local process finished status=0
+2026-01-27T22:45:00Z schedule-01 MAP-23-17 MAP_REFRESH started
+2026-01-27T22:45:19Z schedule-01 MAP-23-17 MAP_REFRESH local process finished status=0
+2026-01-27T23:45:00Z schedule-01 MAP-23-18 MAP_REFRESH started
+2026-01-27T23:45:32Z schedule-01 MAP-23-18 MAP_REFRESH local process finished status=0
+2026-01-28T00:45:00Z schedule-01 MAP-24-19 MAP_REFRESH started
+2026-01-28T00:45:47Z schedule-01 MAP-24-19 MAP_REFRESH local process finished status=0
+2026-01-28T01:00:00Z schedule-01 STA-24 STAFF_SYNC started
+2026-01-28T01:00:02Z schedule-01 STA-24 STAFF_SYNC local process finished status=0
+2026-01-28T01:45:00Z schedule-01 MAP-24-20 MAP_REFRESH started
+2026-01-28T01:45:42Z schedule-01 MAP-24-20 MAP_REFRESH local process finished status=0
+2026-01-28T02:30:00Z schedule-01 LOG-24 LOG_ARCHIVE started
+2026-01-28T02:30:49Z schedule-01 LOG-24 LOG_ARCHIVE local process finished status=0
+2026-01-28T02:45:00Z schedule-01 MAP-24-21 MAP_REFRESH started
+2026-01-28T02:45:47Z schedule-01 MAP-24-21 MAP_REFRESH local process finished status=0
+2026-01-28T03:45:00Z schedule-01 MAP-24-22 MAP_REFRESH started
+2026-01-28T03:45:49Z schedule-01 MAP-24-22 MAP_REFRESH local process finished status=0
+2026-01-28T04:45:00Z schedule-01 MAP-24-23 MAP_REFRESH started
+2026-01-28T04:45:01Z schedule-01 MAP-24-23 MAP_REFRESH local process finished status=0
+2026-01-28T05:45:00Z schedule-01 MAP-24-00 MAP_REFRESH started
+2026-01-28T05:45:22Z schedule-01 MAP-24-00 MAP_REFRESH local process finished status=0
+2026-01-28T06:20:00Z schedule-01 NOT-24 NOTICE_MAIL started
+2026-01-28T06:20:13Z schedule-01 NOT-24 NOTICE_MAIL local process finished status=1
+2026-01-28T06:45:00Z schedule-01 MAP-24-01 MAP_REFRESH started
+2026-01-28T06:45:03Z schedule-01 MAP-24-01 MAP_REFRESH local process finished status=0
+2026-01-28T07:10:00Z schedule-01 ROO-24 ROOM_EXPORT started
+2026-01-28T07:10:01Z schedule-01 ROO-24 ROOM_EXPORT staged name=ROOMS.CSV bytes=48576
+2026-01-28T07:10:02Z schedule-01 ROO-24 ROOM_EXPORT local process finished status=0
+2026-01-28T07:45:00Z schedule-01 MAP-24-02 MAP_REFRESH started
+2026-01-28T07:45:24Z schedule-01 MAP-24-02 MAP_REFRESH local process finished status=0
+2026-01-28T08:45:00Z schedule-01 MAP-24-03 MAP_REFRESH started
+2026-01-28T08:45:48Z schedule-01 MAP-24-03 MAP_REFRESH local process finished status=0
+2026-01-28T09:45:00Z schedule-01 MAP-24-04 MAP_REFRESH started
+2026-01-28T09:45:07Z schedule-01 MAP-24-04 MAP_REFRESH local process finished status=0
+2026-01-28T10:45:00Z schedule-01 MAP-24-05 MAP_REFRESH started
+2026-01-28T10:45:30Z schedule-01 MAP-24-05 MAP_REFRESH local process finished status=0
+2026-01-28T11:45:00Z schedule-01 MAP-24-06 MAP_REFRESH started
+2026-01-28T11:45:30Z schedule-01 MAP-24-06 MAP_REFRESH local process finished status=0
+2026-01-28T12:45:00Z schedule-01 MAP-24-07 MAP_REFRESH started
+2026-01-28T12:45:04Z schedule-01 MAP-24-07 MAP_REFRESH local process finished status=0
+2026-01-28T13:45:00Z schedule-01 MAP-24-08 MAP_REFRESH started
+2026-01-28T13:45:35Z schedule-01 MAP-24-08 MAP_REFRESH local process finished status=0
+2026-01-28T14:45:00Z schedule-01 MAP-24-09 MAP_REFRESH started
+2026-01-28T14:45:31Z schedule-01 MAP-24-09 MAP_REFRESH local process finished status=0
+2026-01-28T15:45:00Z schedule-01 MAP-24-10 MAP_REFRESH started
+2026-01-28T15:45:48Z schedule-01 MAP-24-10 MAP_REFRESH local process finished status=0
+2026-01-28T16:45:00Z schedule-01 MAP-24-11 MAP_REFRESH started
+2026-01-28T16:45:21Z schedule-01 MAP-24-11 MAP_REFRESH local process finished status=0
+2026-01-28T17:45:00Z schedule-01 MAP-24-12 MAP_REFRESH started
+2026-01-28T17:45:48Z schedule-01 MAP-24-12 MAP_REFRESH local process finished status=0
+2026-01-28T18:45:00Z schedule-01 MAP-24-13 MAP_REFRESH started
+2026-01-28T18:45:40Z schedule-01 MAP-24-13 MAP_REFRESH local process finished status=0
+2026-01-28T19:45:00Z schedule-01 MAP-24-14 MAP_REFRESH started
+2026-01-28T19:45:13Z schedule-01 MAP-24-14 MAP_REFRESH local process finished status=0
+2026-01-28T20:45:00Z schedule-01 MAP-24-15 MAP_REFRESH started
+2026-01-28T20:45:30Z schedule-01 MAP-24-15 MAP_REFRESH local process finished status=0
+2026-01-28T21:45:00Z schedule-01 MAP-24-16 MAP_REFRESH started
+2026-01-28T21:45:05Z schedule-01 MAP-24-16 MAP_REFRESH local process finished status=0
+2026-01-28T22:45:00Z schedule-01 MAP-24-17 MAP_REFRESH started
+2026-01-28T22:45:28Z schedule-01 MAP-24-17 MAP_REFRESH local process finished status=0
+2026-01-28T23:45:00Z schedule-01 MAP-24-18 MAP_REFRESH started
+2026-01-28T23:45:49Z schedule-01 MAP-24-18 MAP_REFRESH local process finished status=0
+2026-01-29T00:45:00Z schedule-01 MAP-25-19 MAP_REFRESH started
+2026-01-29T00:45:28Z schedule-01 MAP-25-19 MAP_REFRESH local process finished status=0
+2026-01-29T01:00:00Z schedule-01 STA-25 STAFF_SYNC started
+2026-01-29T01:00:09Z schedule-01 STA-25 STAFF_SYNC local process finished status=0
+2026-01-29T01:45:00Z schedule-01 MAP-25-20 MAP_REFRESH started
+2026-01-29T01:45:10Z schedule-01 MAP-25-20 MAP_REFRESH local process finished status=0
+2026-01-29T02:30:00Z schedule-01 LOG-25 LOG_ARCHIVE started
+2026-01-29T02:30:15Z schedule-01 LOG-25 LOG_ARCHIVE local process finished status=0
+2026-01-29T02:45:00Z schedule-01 MAP-25-21 MAP_REFRESH started
+2026-01-29T02:45:06Z schedule-01 MAP-25-21 MAP_REFRESH local process finished status=0
+2026-01-29T03:45:00Z schedule-01 MAP-25-22 MAP_REFRESH started
+2026-01-29T03:45:40Z schedule-01 MAP-25-22 MAP_REFRESH local process finished status=0
+2026-01-29T04:45:00Z schedule-01 MAP-25-23 MAP_REFRESH started
+2026-01-29T04:45:32Z schedule-01 MAP-25-23 MAP_REFRESH local process finished status=0
+2026-01-29T05:45:00Z schedule-01 MAP-25-00 MAP_REFRESH started
+2026-01-29T05:45:27Z schedule-01 MAP-25-00 MAP_REFRESH local process finished status=0
+2026-01-29T06:20:00Z schedule-01 NOT-25 NOTICE_MAIL started
+2026-01-29T06:20:15Z schedule-01 NOT-25 NOTICE_MAIL local process finished status=0
+2026-01-29T06:45:00Z schedule-01 MAP-25-01 MAP_REFRESH started
+2026-01-29T06:45:03Z schedule-01 MAP-25-01 MAP_REFRESH local process finished status=0
+2026-01-29T07:10:00Z schedule-01 ROO-25 ROOM_EXPORT started
+2026-01-29T07:10:01Z schedule-01 ROO-25 ROOM_EXPORT staged name=ROOMS.CSV bytes=48810
+2026-01-29T07:10:02Z schedule-01 ROO-25 ROOM_EXPORT local process finished status=0
+2026-01-29T07:45:00Z schedule-01 MAP-25-02 MAP_REFRESH started
+2026-01-29T07:45:47Z schedule-01 MAP-25-02 MAP_REFRESH local process finished status=0
+2026-01-29T08:45:00Z schedule-01 MAP-25-03 MAP_REFRESH started
+2026-01-29T08:45:43Z schedule-01 MAP-25-03 MAP_REFRESH local process finished status=0
+2026-01-29T09:45:00Z schedule-01 MAP-25-04 MAP_REFRESH started
+2026-01-29T09:45:25Z schedule-01 MAP-25-04 MAP_REFRESH local process finished status=0
+2026-01-29T10:45:00Z schedule-01 MAP-25-05 MAP_REFRESH started
+2026-01-29T10:45:16Z schedule-01 MAP-25-05 MAP_REFRESH local process finished status=0
+2026-01-29T11:45:00Z schedule-01 MAP-25-06 MAP_REFRESH started
+2026-01-29T11:45:31Z schedule-01 MAP-25-06 MAP_REFRESH local process finished status=0
+2026-01-29T12:45:00Z schedule-01 MAP-25-07 MAP_REFRESH started
+2026-01-29T12:45:18Z schedule-01 MAP-25-07 MAP_REFRESH local process finished status=0
+2026-01-29T13:45:00Z schedule-01 MAP-25-08 MAP_REFRESH started
+2026-01-29T13:45:35Z schedule-01 MAP-25-08 MAP_REFRESH local process finished status=0
+2026-01-29T14:45:00Z schedule-01 MAP-25-09 MAP_REFRESH started
+2026-01-29T14:45:14Z schedule-01 MAP-25-09 MAP_REFRESH local process finished status=0
+2026-01-29T15:45:00Z schedule-01 MAP-25-10 MAP_REFRESH started
+2026-01-29T15:45:32Z schedule-01 MAP-25-10 MAP_REFRESH local process finished status=0
+2026-01-29T16:45:00Z schedule-01 MAP-25-11 MAP_REFRESH started
+2026-01-29T16:45:44Z schedule-01 MAP-25-11 MAP_REFRESH local process finished status=0
+2026-01-29T17:45:00Z schedule-01 MAP-25-12 MAP_REFRESH started
+2026-01-29T17:45:23Z schedule-01 MAP-25-12 MAP_REFRESH local process finished status=0
+2026-01-29T18:45:00Z schedule-01 MAP-25-13 MAP_REFRESH started
+2026-01-29T18:45:08Z schedule-01 MAP-25-13 MAP_REFRESH local process finished status=0
+2026-01-29T19:45:00Z schedule-01 MAP-25-14 MAP_REFRESH started
+2026-01-29T19:45:18Z schedule-01 MAP-25-14 MAP_REFRESH local process finished status=0
+2026-01-29T20:45:00Z schedule-01 MAP-25-15 MAP_REFRESH started
+2026-01-29T20:45:06Z schedule-01 MAP-25-15 MAP_REFRESH local process finished status=0
+2026-01-29T21:45:00Z schedule-01 MAP-25-16 MAP_REFRESH started
+2026-01-29T21:45:37Z schedule-01 MAP-25-16 MAP_REFRESH local process finished status=0
+2026-01-29T22:45:00Z schedule-01 MAP-25-17 MAP_REFRESH started
+2026-01-29T22:45:28Z schedule-01 MAP-25-17 MAP_REFRESH local process finished status=0
+2026-01-29T23:45:00Z schedule-01 MAP-25-18 MAP_REFRESH started
+2026-01-29T23:45:38Z schedule-01 MAP-25-18 MAP_REFRESH local process finished status=0
+2026-01-30T00:45:00Z schedule-01 MAP-26-19 MAP_REFRESH started
+2026-01-30T00:45:02Z schedule-01 MAP-26-19 MAP_REFRESH local process finished status=0
+2026-01-30T01:00:00Z schedule-01 STA-26 STAFF_SYNC started
+2026-01-30T01:00:33Z schedule-01 STA-26 STAFF_SYNC local process finished status=0
+2026-01-30T01:45:00Z schedule-01 MAP-26-20 MAP_REFRESH started
+2026-01-30T01:45:08Z schedule-01 MAP-26-20 MAP_REFRESH local process finished status=0
+2026-01-30T02:30:00Z schedule-01 LOG-26 LOG_ARCHIVE started
+2026-01-30T02:30:17Z schedule-01 LOG-26 LOG_ARCHIVE local process finished status=0
+2026-01-30T02:45:00Z schedule-01 MAP-26-21 MAP_REFRESH started
+2026-01-30T02:45:49Z schedule-01 MAP-26-21 MAP_REFRESH local process finished status=0
+2026-01-30T03:45:00Z schedule-01 MAP-26-22 MAP_REFRESH started
+2026-01-30T03:45:06Z schedule-01 MAP-26-22 MAP_REFRESH local process finished status=0
+2026-01-30T04:45:00Z schedule-01 MAP-26-23 MAP_REFRESH started
+2026-01-30T04:45:37Z schedule-01 MAP-26-23 MAP_REFRESH local process finished status=0
+2026-01-30T05:45:00Z schedule-01 MAP-26-00 MAP_REFRESH started
+2026-01-30T05:45:07Z schedule-01 MAP-26-00 MAP_REFRESH local process finished status=0
+2026-01-30T06:20:00Z schedule-01 NOT-26 NOTICE_MAIL started
+2026-01-30T06:20:31Z schedule-01 NOT-26 NOTICE_MAIL local process finished status=0
+2026-01-30T06:45:00Z schedule-01 MAP-26-01 MAP_REFRESH started
+2026-01-30T06:45:03Z schedule-01 MAP-26-01 MAP_REFRESH local process finished status=0
+2026-01-30T07:10:00Z schedule-01 ROO-26 ROOM_EXPORT started
+2026-01-30T07:10:01Z schedule-01 ROO-26 ROOM_EXPORT staged name=ROOMS.CSV bytes=48979
+2026-01-30T07:10:02Z schedule-01 ROO-26 ROOM_EXPORT local process finished status=0
+2026-01-30T07:45:00Z schedule-01 MAP-26-02 MAP_REFRESH started
+2026-01-30T07:45:30Z schedule-01 MAP-26-02 MAP_REFRESH local process finished status=0
+2026-01-30T08:45:00Z schedule-01 MAP-26-03 MAP_REFRESH started
+2026-01-30T08:45:40Z schedule-01 MAP-26-03 MAP_REFRESH local process finished status=0
+2026-01-30T09:45:00Z schedule-01 MAP-26-04 MAP_REFRESH started
+2026-01-30T09:45:02Z schedule-01 MAP-26-04 MAP_REFRESH local process finished status=0
+2026-01-30T10:45:00Z schedule-01 MAP-26-05 MAP_REFRESH started
+2026-01-30T10:45:28Z schedule-01 MAP-26-05 MAP_REFRESH local process finished status=0
+2026-01-30T11:45:00Z schedule-01 MAP-26-06 MAP_REFRESH started
+2026-01-30T11:45:49Z schedule-01 MAP-26-06 MAP_REFRESH local process finished status=0
+2026-01-30T12:45:00Z schedule-01 MAP-26-07 MAP_REFRESH started
+2026-01-30T12:45:38Z schedule-01 MAP-26-07 MAP_REFRESH local process finished status=0
+2026-01-30T13:45:00Z schedule-01 MAP-26-08 MAP_REFRESH started
+2026-01-30T13:45:23Z schedule-01 MAP-26-08 MAP_REFRESH local process finished status=0
+2026-01-30T14:45:00Z schedule-01 MAP-26-09 MAP_REFRESH started
+2026-01-30T14:45:03Z schedule-01 MAP-26-09 MAP_REFRESH local process finished status=0
+2026-01-30T15:45:00Z schedule-01 MAP-26-10 MAP_REFRESH started
+2026-01-30T15:45:25Z schedule-01 MAP-26-10 MAP_REFRESH local process finished status=0
+2026-01-30T16:45:00Z schedule-01 MAP-26-11 MAP_REFRESH started
+2026-01-30T16:45:08Z schedule-01 MAP-26-11 MAP_REFRESH local process finished status=0
+2026-01-30T17:45:00Z schedule-01 MAP-26-12 MAP_REFRESH started
+2026-01-30T17:45:19Z schedule-01 MAP-26-12 MAP_REFRESH local process finished status=0
+2026-01-30T18:45:00Z schedule-01 MAP-26-13 MAP_REFRESH started
+2026-01-30T18:45:01Z schedule-01 MAP-26-13 MAP_REFRESH local process finished status=0
+2026-01-30T19:45:00Z schedule-01 MAP-26-14 MAP_REFRESH started
+2026-01-30T19:45:40Z schedule-01 MAP-26-14 MAP_REFRESH local process finished status=0
+2026-01-30T20:45:00Z schedule-01 MAP-26-15 MAP_REFRESH started
+2026-01-30T20:45:22Z schedule-01 MAP-26-15 MAP_REFRESH local process finished status=0
+2026-01-30T21:45:00Z schedule-01 MAP-26-16 MAP_REFRESH started
+2026-01-30T21:45:12Z schedule-01 MAP-26-16 MAP_REFRESH local process finished status=0
+2026-01-30T22:45:00Z schedule-01 MAP-26-17 MAP_REFRESH started
+2026-01-30T22:45:18Z schedule-01 MAP-26-17 MAP_REFRESH local process finished status=0
+2026-01-30T23:45:00Z schedule-01 MAP-26-18 MAP_REFRESH started
+2026-01-30T23:45:21Z schedule-01 MAP-26-18 MAP_REFRESH local process finished status=0
+2026-01-31T00:45:00Z schedule-01 MAP-27-19 MAP_REFRESH started
+2026-01-31T00:45:43Z schedule-01 MAP-27-19 MAP_REFRESH local process finished status=0
+2026-01-31T01:00:00Z schedule-01 STA-27 STAFF_SYNC started
+2026-01-31T01:00:01Z schedule-01 STA-27 STAFF_SYNC local process finished status=0
+2026-01-31T01:45:00Z schedule-01 MAP-27-20 MAP_REFRESH started
+2026-01-31T01:45:14Z schedule-01 MAP-27-20 MAP_REFRESH local process finished status=0
+2026-01-31T02:30:00Z schedule-01 LOG-27 LOG_ARCHIVE started
+2026-01-31T02:30:35Z schedule-01 LOG-27 LOG_ARCHIVE local process finished status=0
+2026-01-31T02:45:00Z schedule-01 MAP-27-21 MAP_REFRESH started
+2026-01-31T02:45:01Z schedule-01 MAP-27-21 MAP_REFRESH local process finished status=0
+2026-01-31T03:45:00Z schedule-01 MAP-27-22 MAP_REFRESH started
+2026-01-31T03:45:31Z schedule-01 MAP-27-22 MAP_REFRESH local process finished status=0
+2026-01-31T04:45:00Z schedule-01 MAP-27-23 MAP_REFRESH started
+2026-01-31T04:45:43Z schedule-01 MAP-27-23 MAP_REFRESH local process finished status=0
+2026-01-31T05:45:00Z schedule-01 MAP-27-00 MAP_REFRESH started
+2026-01-31T05:45:46Z schedule-01 MAP-27-00 MAP_REFRESH local process finished status=0
+2026-01-31T06:20:00Z schedule-01 NOT-27 NOTICE_MAIL started
+2026-01-31T06:20:45Z schedule-01 NOT-27 NOTICE_MAIL local process finished status=0
+2026-01-31T06:45:00Z schedule-01 MAP-27-01 MAP_REFRESH started
+2026-01-31T06:45:46Z schedule-01 MAP-27-01 MAP_REFRESH local process finished status=0
+2026-01-31T07:10:00Z schedule-01 ROO-27 ROOM_EXPORT started
+2026-01-31T07:10:01Z schedule-01 ROO-27 ROOM_EXPORT staged name=ROOMS.CSV bytes=50214
+2026-01-31T07:10:02Z schedule-01 ROO-27 ROOM_EXPORT local process finished status=0
+2026-01-31T07:45:00Z schedule-01 MAP-27-02 MAP_REFRESH started
+2026-01-31T07:45:40Z schedule-01 MAP-27-02 MAP_REFRESH local process finished status=0
+2026-01-31T08:45:00Z schedule-01 MAP-27-03 MAP_REFRESH started
+2026-01-31T08:45:39Z schedule-01 MAP-27-03 MAP_REFRESH local process finished status=0
+2026-01-31T09:45:00Z schedule-01 MAP-27-04 MAP_REFRESH started
+2026-01-31T09:45:41Z schedule-01 MAP-27-04 MAP_REFRESH local process finished status=0
+2026-01-31T10:45:00Z schedule-01 MAP-27-05 MAP_REFRESH started
+2026-01-31T10:45:05Z schedule-01 MAP-27-05 MAP_REFRESH local process finished status=0
+2026-01-31T11:45:00Z schedule-01 MAP-27-06 MAP_REFRESH started
+2026-01-31T11:45:42Z schedule-01 MAP-27-06 MAP_REFRESH local process finished status=0
+2026-01-31T12:45:00Z schedule-01 MAP-27-07 MAP_REFRESH started
+2026-01-31T12:45:09Z schedule-01 MAP-27-07 MAP_REFRESH local process finished status=0
+2026-01-31T13:45:00Z schedule-01 MAP-27-08 MAP_REFRESH started
+2026-01-31T13:45:36Z schedule-01 MAP-27-08 MAP_REFRESH local process finished status=0
+2026-01-31T14:45:00Z schedule-01 MAP-27-09 MAP_REFRESH started
+2026-01-31T14:45:25Z schedule-01 MAP-27-09 MAP_REFRESH local process finished status=0
+2026-01-31T15:45:00Z schedule-01 MAP-27-10 MAP_REFRESH started
+2026-01-31T15:45:24Z schedule-01 MAP-27-10 MAP_REFRESH local process finished status=0
+2026-01-31T16:45:00Z schedule-01 MAP-27-11 MAP_REFRESH started
+2026-01-31T16:45:39Z schedule-01 MAP-27-11 MAP_REFRESH local process finished status=0
+2026-01-31T17:45:00Z schedule-01 MAP-27-12 MAP_REFRESH started
+2026-01-31T17:45:29Z schedule-01 MAP-27-12 MAP_REFRESH local process finished status=0
+2026-01-31T18:45:00Z schedule-01 MAP-27-13 MAP_REFRESH started
+2026-01-31T18:45:07Z schedule-01 MAP-27-13 MAP_REFRESH local process finished status=0
+2026-01-31T19:45:00Z schedule-01 MAP-27-14 MAP_REFRESH started
+2026-01-31T19:45:19Z schedule-01 MAP-27-14 MAP_REFRESH local process finished status=0
+2026-01-31T20:45:00Z schedule-01 MAP-27-15 MAP_REFRESH started
+2026-01-31T20:45:10Z schedule-01 MAP-27-15 MAP_REFRESH local process finished status=0
+2026-01-31T21:45:00Z schedule-01 MAP-27-16 MAP_REFRESH started
+2026-01-31T21:45:28Z schedule-01 MAP-27-16 MAP_REFRESH local process finished status=0
+2026-01-31T22:45:00Z schedule-01 MAP-27-17 MAP_REFRESH started
+2026-01-31T22:45:03Z schedule-01 MAP-27-17 MAP_REFRESH local process finished status=0
+2026-01-31T23:45:00Z schedule-01 MAP-27-18 MAP_REFRESH started
+2026-01-31T23:45:34Z schedule-01 MAP-27-18 MAP_REFRESH local process finished status=0
+2026-02-01T00:45:00Z schedule-01 MAP-28-19 MAP_REFRESH started
+2026-02-01T00:45:50Z schedule-01 MAP-28-19 MAP_REFRESH local process finished status=0
+2026-02-01T01:00:00Z schedule-01 STA-28 STAFF_SYNC started
+2026-02-01T01:00:33Z schedule-01 STA-28 STAFF_SYNC local process finished status=0
+2026-02-01T01:45:00Z schedule-01 MAP-28-20 MAP_REFRESH started
+2026-02-01T01:45:18Z schedule-01 MAP-28-20 MAP_REFRESH local process finished status=0
+2026-02-01T02:30:00Z schedule-01 LOG-28 LOG_ARCHIVE started
+2026-02-01T02:30:34Z schedule-01 LOG-28 LOG_ARCHIVE local process finished status=0
+2026-02-01T02:45:00Z schedule-01 MAP-28-21 MAP_REFRESH started
+2026-02-01T02:45:30Z schedule-01 MAP-28-21 MAP_REFRESH local process finished status=0
+2026-02-01T03:45:00Z schedule-01 MAP-28-22 MAP_REFRESH started
+2026-02-01T03:45:05Z schedule-01 MAP-28-22 MAP_REFRESH local process finished status=0
+2026-02-01T04:45:00Z schedule-01 MAP-28-23 MAP_REFRESH started
+2026-02-01T04:45:21Z schedule-01 MAP-28-23 MAP_REFRESH local process finished status=0
+2026-02-01T05:45:00Z schedule-01 MAP-28-00 MAP_REFRESH started
+2026-02-01T05:45:32Z schedule-01 MAP-28-00 MAP_REFRESH local process finished status=0
+2026-02-01T06:20:00Z schedule-01 NOT-28 NOTICE_MAIL started
+2026-02-01T06:20:13Z schedule-01 NOT-28 NOTICE_MAIL local process finished status=0
+2026-02-01T06:45:00Z schedule-01 MAP-28-01 MAP_REFRESH started
+2026-02-01T06:45:01Z schedule-01 MAP-28-01 MAP_REFRESH local process finished status=0
+2026-02-01T07:10:00Z schedule-01 ROO-28 ROOM_EXPORT started
+2026-02-01T07:10:01Z schedule-01 ROO-28 ROOM_EXPORT staged name=ROOMS.CSV bytes=49672
+2026-02-01T07:10:02Z schedule-01 ROO-28 ROOM_EXPORT local process finished status=0
+2026-02-01T07:45:00Z schedule-01 MAP-28-02 MAP_REFRESH started
+2026-02-01T07:45:05Z schedule-01 MAP-28-02 MAP_REFRESH local process finished status=0
+2026-02-01T08:45:00Z schedule-01 MAP-28-03 MAP_REFRESH started
+2026-02-01T08:45:06Z schedule-01 MAP-28-03 MAP_REFRESH local process finished status=0
+2026-02-01T09:45:00Z schedule-01 MAP-28-04 MAP_REFRESH started
+2026-02-01T09:45:21Z schedule-01 MAP-28-04 MAP_REFRESH local process finished status=0
+2026-02-01T10:45:00Z schedule-01 MAP-28-05 MAP_REFRESH started
+2026-02-01T10:45:48Z schedule-01 MAP-28-05 MAP_REFRESH local process finished status=0
+2026-02-01T11:45:00Z schedule-01 MAP-28-06 MAP_REFRESH started
+2026-02-01T11:45:32Z schedule-01 MAP-28-06 MAP_REFRESH local process finished status=0
+2026-02-01T12:45:00Z schedule-01 MAP-28-07 MAP_REFRESH started
+2026-02-01T12:45:41Z schedule-01 MAP-28-07 MAP_REFRESH local process finished status=0
+2026-02-01T13:45:00Z schedule-01 MAP-28-08 MAP_REFRESH started
+2026-02-01T13:45:01Z schedule-01 MAP-28-08 MAP_REFRESH local process finished status=0
+2026-02-01T14:45:00Z schedule-01 MAP-28-09 MAP_REFRESH started
+2026-02-01T14:45:47Z schedule-01 MAP-28-09 MAP_REFRESH local process finished status=0
+2026-02-01T15:45:00Z schedule-01 MAP-28-10 MAP_REFRESH started
+2026-02-01T15:45:03Z schedule-01 MAP-28-10 MAP_REFRESH local process finished status=0
+2026-02-01T16:45:00Z schedule-01 MAP-28-11 MAP_REFRESH started
+2026-02-01T16:45:29Z schedule-01 MAP-28-11 MAP_REFRESH local process finished status=0
+2026-02-01T17:45:00Z schedule-01 MAP-28-12 MAP_REFRESH started
+2026-02-01T17:45:24Z schedule-01 MAP-28-12 MAP_REFRESH local process finished status=0
+2026-02-01T18:45:00Z schedule-01 MAP-28-13 MAP_REFRESH started
+2026-02-01T18:45:48Z schedule-01 MAP-28-13 MAP_REFRESH local process finished status=0
+2026-02-01T19:45:00Z schedule-01 MAP-28-14 MAP_REFRESH started
+2026-02-01T19:45:10Z schedule-01 MAP-28-14 MAP_REFRESH local process finished status=0
+2026-02-01T20:45:00Z schedule-01 MAP-28-15 MAP_REFRESH started
+2026-02-01T20:45:21Z schedule-01 MAP-28-15 MAP_REFRESH local process finished status=0
+2026-02-01T21:45:00Z schedule-01 MAP-28-16 MAP_REFRESH started
+2026-02-01T21:45:38Z schedule-01 MAP-28-16 MAP_REFRESH local process finished status=0
+2026-02-01T22:45:00Z schedule-01 MAP-28-17 MAP_REFRESH started
+2026-02-01T22:45:04Z schedule-01 MAP-28-17 MAP_REFRESH local process finished status=0
+2026-02-01T23:45:00Z schedule-01 MAP-28-18 MAP_REFRESH started
+2026-02-01T23:45:16Z schedule-01 MAP-28-18 MAP_REFRESH local process finished status=0
+2026-02-02T00:45:00Z schedule-01 MAP-29-19 MAP_REFRESH started
+2026-02-02T00:45:12Z schedule-01 MAP-29-19 MAP_REFRESH local process finished status=0
+2026-02-02T01:00:00Z schedule-01 STA-29 STAFF_SYNC started
+2026-02-02T01:00:28Z schedule-01 STA-29 STAFF_SYNC local process finished status=0
+2026-02-02T01:45:00Z schedule-01 MAP-29-20 MAP_REFRESH started
+2026-02-02T01:45:44Z schedule-01 MAP-29-20 MAP_REFRESH local process finished status=0
+2026-02-02T02:30:00Z schedule-01 LOG-29 LOG_ARCHIVE started
+2026-02-02T02:30:47Z schedule-01 LOG-29 LOG_ARCHIVE local process finished status=0
+2026-02-02T02:45:00Z schedule-01 MAP-29-21 MAP_REFRESH started
+2026-02-02T02:45:34Z schedule-01 MAP-29-21 MAP_REFRESH local process finished status=0
+2026-02-02T03:45:00Z schedule-01 MAP-29-22 MAP_REFRESH started
+2026-02-02T03:45:29Z schedule-01 MAP-29-22 MAP_REFRESH local process finished status=0
+2026-02-02T04:45:00Z schedule-01 MAP-29-23 MAP_REFRESH started
+2026-02-02T04:45:32Z schedule-01 MAP-29-23 MAP_REFRESH local process finished status=0
+2026-02-02T05:45:00Z schedule-01 MAP-29-00 MAP_REFRESH started
+2026-02-02T05:45:43Z schedule-01 MAP-29-00 MAP_REFRESH local process finished status=0
+2026-02-02T06:20:00Z schedule-01 NOT-29 NOTICE_MAIL started
+2026-02-02T06:20:28Z schedule-01 NOT-29 NOTICE_MAIL local process finished status=0
+2026-02-02T06:45:00Z schedule-01 MAP-29-01 MAP_REFRESH started
+2026-02-02T06:45:18Z schedule-01 MAP-29-01 MAP_REFRESH local process finished status=0
+2026-02-02T07:10:00Z schedule-01 ROO-29 ROOM_EXPORT started
+2026-02-02T07:10:01Z schedule-01 ROO-29 ROOM_EXPORT staged name=ROOMS.CSV bytes=48061
+2026-02-02T07:10:02Z schedule-01 ROO-29 ROOM_EXPORT local process finished status=0
+2026-02-02T07:45:00Z schedule-01 MAP-29-02 MAP_REFRESH started
+2026-02-02T07:45:47Z schedule-01 MAP-29-02 MAP_REFRESH local process finished status=0
+2026-02-02T08:45:00Z schedule-01 MAP-29-03 MAP_REFRESH started
+2026-02-02T08:45:02Z schedule-01 MAP-29-03 MAP_REFRESH local process finished status=0
+2026-02-02T09:45:00Z schedule-01 MAP-29-04 MAP_REFRESH started
+2026-02-02T09:45:02Z schedule-01 MAP-29-04 MAP_REFRESH local process finished status=0
+2026-02-02T10:45:00Z schedule-01 MAP-29-05 MAP_REFRESH started
+2026-02-02T10:45:28Z schedule-01 MAP-29-05 MAP_REFRESH local process finished status=0
+2026-02-02T11:45:00Z schedule-01 MAP-29-06 MAP_REFRESH started
+2026-02-02T11:45:29Z schedule-01 MAP-29-06 MAP_REFRESH local process finished status=0
+2026-02-02T12:45:00Z schedule-01 MAP-29-07 MAP_REFRESH started
+2026-02-02T12:45:30Z schedule-01 MAP-29-07 MAP_REFRESH local process finished status=0
+2026-02-02T13:45:00Z schedule-01 MAP-29-08 MAP_REFRESH started
+2026-02-02T13:45:13Z schedule-01 MAP-29-08 MAP_REFRESH local process finished status=0
+2026-02-02T14:45:00Z schedule-01 MAP-29-09 MAP_REFRESH started
+2026-02-02T14:45:31Z schedule-01 MAP-29-09 MAP_REFRESH local process finished status=0
+2026-02-02T15:45:00Z schedule-01 MAP-29-10 MAP_REFRESH started
+2026-02-02T15:45:43Z schedule-01 MAP-29-10 MAP_REFRESH local process finished status=0
+2026-02-02T16:45:00Z schedule-01 MAP-29-11 MAP_REFRESH started
+2026-02-02T16:45:43Z schedule-01 MAP-29-11 MAP_REFRESH local process finished status=0
+2026-02-02T17:45:00Z schedule-01 MAP-29-12 MAP_REFRESH started
+2026-02-02T17:45:24Z schedule-01 MAP-29-12 MAP_REFRESH local process finished status=0
+2026-02-02T18:45:00Z schedule-01 MAP-29-13 MAP_REFRESH started
+2026-02-02T18:45:31Z schedule-01 MAP-29-13 MAP_REFRESH local process finished status=0
+2026-02-02T19:45:00Z schedule-01 MAP-29-14 MAP_REFRESH started
+2026-02-02T19:45:18Z schedule-01 MAP-29-14 MAP_REFRESH local process finished status=0
+2026-02-02T20:45:00Z schedule-01 MAP-29-15 MAP_REFRESH started
+2026-02-02T20:45:13Z schedule-01 MAP-29-15 MAP_REFRESH local process finished status=0
+2026-02-02T21:45:00Z schedule-01 MAP-29-16 MAP_REFRESH started
+2026-02-02T21:45:01Z schedule-01 MAP-29-16 MAP_REFRESH local process finished status=0
+2026-02-02T22:45:00Z schedule-01 MAP-29-17 MAP_REFRESH started
+2026-02-02T22:45:31Z schedule-01 MAP-29-17 MAP_REFRESH local process finished status=0
+2026-02-02T23:45:00Z schedule-01 MAP-29-18 MAP_REFRESH started
+2026-02-02T23:45:22Z schedule-01 MAP-29-18 MAP_REFRESH local process finished status=0
+2026-02-03T00:45:00Z schedule-01 MAP-30-19 MAP_REFRESH started
+2026-02-03T00:45:37Z schedule-01 MAP-30-19 MAP_REFRESH local process finished status=0
+2026-02-03T01:00:00Z schedule-01 STA-30 STAFF_SYNC started
+2026-02-03T01:00:40Z schedule-01 STA-30 STAFF_SYNC local process finished status=0
+2026-02-03T01:45:00Z schedule-01 MAP-30-20 MAP_REFRESH started
+2026-02-03T01:45:11Z schedule-01 MAP-30-20 MAP_REFRESH local process finished status=0
+2026-02-03T02:30:00Z schedule-01 LOG-30 LOG_ARCHIVE started
+2026-02-03T02:30:23Z schedule-01 LOG-30 LOG_ARCHIVE local process finished status=0
+2026-02-03T02:45:00Z schedule-01 MAP-30-21 MAP_REFRESH started
+2026-02-03T02:45:26Z schedule-01 MAP-30-21 MAP_REFRESH local process finished status=0
+2026-02-03T03:45:00Z schedule-01 MAP-30-22 MAP_REFRESH started
+2026-02-03T03:45:39Z schedule-01 MAP-30-22 MAP_REFRESH local process finished status=0
+2026-02-03T04:45:00Z schedule-01 MAP-30-23 MAP_REFRESH started
+2026-02-03T04:45:25Z schedule-01 MAP-30-23 MAP_REFRESH local process finished status=0
+2026-02-03T05:45:00Z schedule-01 MAP-30-00 MAP_REFRESH started
+2026-02-03T05:45:37Z schedule-01 MAP-30-00 MAP_REFRESH local process finished status=0
+2026-02-03T06:20:00Z schedule-01 NOT-30 NOTICE_MAIL started
+2026-02-03T06:20:41Z schedule-01 NOT-30 NOTICE_MAIL local process finished status=0
+2026-02-03T06:45:00Z schedule-01 MAP-30-01 MAP_REFRESH started
+2026-02-03T06:45:33Z schedule-01 MAP-30-01 MAP_REFRESH local process finished status=0
+2026-02-03T07:10:00Z schedule-01 ROO-30 ROOM_EXPORT started
+2026-02-03T07:10:01Z schedule-01 ROO-30 ROOM_EXPORT staged name=ROOMS.CSV bytes=48357
+2026-02-03T07:10:02Z schedule-01 ROO-30 ROOM_EXPORT local process finished status=0
+2026-02-03T07:45:00Z schedule-01 MAP-30-02 MAP_REFRESH started
+2026-02-03T07:45:42Z schedule-01 MAP-30-02 MAP_REFRESH local process finished status=0
+2026-02-03T08:45:00Z schedule-01 MAP-30-03 MAP_REFRESH started
+2026-02-03T08:45:34Z schedule-01 MAP-30-03 MAP_REFRESH local process finished status=0
+2026-02-03T09:45:00Z schedule-01 MAP-30-04 MAP_REFRESH started
+2026-02-03T09:45:46Z schedule-01 MAP-30-04 MAP_REFRESH local process finished status=0
+2026-02-03T10:45:00Z schedule-01 MAP-30-05 MAP_REFRESH started
+2026-02-03T10:45:43Z schedule-01 MAP-30-05 MAP_REFRESH local process finished status=0
+2026-02-03T11:45:00Z schedule-01 MAP-30-06 MAP_REFRESH started
+2026-02-03T11:45:43Z schedule-01 MAP-30-06 MAP_REFRESH local process finished status=0
+2026-02-03T12:45:00Z schedule-01 MAP-30-07 MAP_REFRESH started
+2026-02-03T12:45:50Z schedule-01 MAP-30-07 MAP_REFRESH local process finished status=0
+2026-02-03T13:45:00Z schedule-01 MAP-30-08 MAP_REFRESH started
+2026-02-03T13:45:10Z schedule-01 MAP-30-08 MAP_REFRESH local process finished status=0
+2026-02-03T14:45:00Z schedule-01 MAP-30-09 MAP_REFRESH started
+2026-02-03T14:45:05Z schedule-01 MAP-30-09 MAP_REFRESH local process finished status=0
+2026-02-03T15:45:00Z schedule-01 MAP-30-10 MAP_REFRESH started
+2026-02-03T15:45:17Z schedule-01 MAP-30-10 MAP_REFRESH local process finished status=0
+2026-02-03T16:45:00Z schedule-01 MAP-30-11 MAP_REFRESH started
+2026-02-03T16:45:04Z schedule-01 MAP-30-11 MAP_REFRESH local process finished status=0
+2026-02-03T17:45:00Z schedule-01 MAP-30-12 MAP_REFRESH started
+2026-02-03T17:45:29Z schedule-01 MAP-30-12 MAP_REFRESH local process finished status=0
+2026-02-03T18:45:00Z schedule-01 MAP-30-13 MAP_REFRESH started
+2026-02-03T18:45:17Z schedule-01 MAP-30-13 MAP_REFRESH local process finished status=0
+2026-02-03T19:45:00Z schedule-01 MAP-30-14 MAP_REFRESH started
+2026-02-03T19:45:39Z schedule-01 MAP-30-14 MAP_REFRESH local process finished status=0
+2026-02-03T20:45:00Z schedule-01 MAP-30-15 MAP_REFRESH started
+2026-02-03T20:45:23Z schedule-01 MAP-30-15 MAP_REFRESH local process finished status=0
+2026-02-03T21:45:00Z schedule-01 MAP-30-16 MAP_REFRESH started
+2026-02-03T21:45:34Z schedule-01 MAP-30-16 MAP_REFRESH local process finished status=0
+2026-02-03T22:45:00Z schedule-01 MAP-30-17 MAP_REFRESH started
+2026-02-03T22:45:17Z schedule-01 MAP-30-17 MAP_REFRESH local process finished status=0
+2026-02-03T23:45:00Z schedule-01 MAP-30-18 MAP_REFRESH started
+2026-02-03T23:45:10Z schedule-01 MAP-30-18 MAP_REFRESH local process finished status=0
+2026-02-04T00:45:00Z schedule-01 MAP-31-19 MAP_REFRESH started
+2026-02-04T00:45:14Z schedule-01 MAP-31-19 MAP_REFRESH local process finished status=0
+2026-02-04T01:00:00Z schedule-01 STA-31 STAFF_SYNC started
+2026-02-04T01:00:34Z schedule-01 STA-31 STAFF_SYNC local process finished status=0
+2026-02-04T01:45:00Z schedule-01 MAP-31-20 MAP_REFRESH started
+2026-02-04T01:45:29Z schedule-01 MAP-31-20 MAP_REFRESH local process finished status=0
+2026-02-04T02:30:00Z schedule-01 LOG-31 LOG_ARCHIVE started
+2026-02-04T02:30:39Z schedule-01 LOG-31 LOG_ARCHIVE local process finished status=0
+2026-02-04T02:45:00Z schedule-01 MAP-31-21 MAP_REFRESH started
+2026-02-04T02:45:16Z schedule-01 MAP-31-21 MAP_REFRESH local process finished status=0
+2026-02-04T03:45:00Z schedule-01 MAP-31-22 MAP_REFRESH started
+2026-02-04T03:45:14Z schedule-01 MAP-31-22 MAP_REFRESH local process finished status=0
+2026-02-04T04:45:00Z schedule-01 MAP-31-23 MAP_REFRESH started
+2026-02-04T04:45:34Z schedule-01 MAP-31-23 MAP_REFRESH local process finished status=0
+2026-02-04T05:45:00Z schedule-01 MAP-31-00 MAP_REFRESH started
+2026-02-04T05:45:15Z schedule-01 MAP-31-00 MAP_REFRESH local process finished status=0
+2026-02-04T06:20:00Z schedule-01 NOT-31 NOTICE_MAIL started
+2026-02-04T06:20:36Z schedule-01 NOT-31 NOTICE_MAIL local process finished status=0
+2026-02-04T06:45:00Z schedule-01 MAP-31-01 MAP_REFRESH started
+2026-02-04T06:45:05Z schedule-01 MAP-31-01 MAP_REFRESH local process finished status=0
+2026-02-04T07:10:00Z schedule-01 ROO-31 ROOM_EXPORT started
+2026-02-04T07:10:01Z schedule-01 ROO-31 ROOM_EXPORT staged name=ROOMS.CSV bytes=50599
+2026-02-04T07:10:02Z schedule-01 ROO-31 ROOM_EXPORT local process finished status=0
+2026-02-04T07:45:00Z schedule-01 MAP-31-02 MAP_REFRESH started
+2026-02-04T07:45:06Z schedule-01 MAP-31-02 MAP_REFRESH local process finished status=0
+2026-02-04T08:45:00Z schedule-01 MAP-31-03 MAP_REFRESH started
+2026-02-04T08:45:09Z schedule-01 MAP-31-03 MAP_REFRESH local process finished status=0
+2026-02-04T09:45:00Z schedule-01 MAP-31-04 MAP_REFRESH started
+2026-02-04T09:45:42Z schedule-01 MAP-31-04 MAP_REFRESH local process finished status=0
+2026-02-04T10:45:00Z schedule-01 MAP-31-05 MAP_REFRESH started
+2026-02-04T10:45:11Z schedule-01 MAP-31-05 MAP_REFRESH local process finished status=0
+2026-02-04T11:45:00Z schedule-01 MAP-31-06 MAP_REFRESH started
+2026-02-04T11:45:17Z schedule-01 MAP-31-06 MAP_REFRESH local process finished status=0
+2026-02-04T12:45:00Z schedule-01 MAP-31-07 MAP_REFRESH started
+2026-02-04T12:45:47Z schedule-01 MAP-31-07 MAP_REFRESH local process finished status=0
+2026-02-04T13:45:00Z schedule-01 MAP-31-08 MAP_REFRESH started
+2026-02-04T13:45:18Z schedule-01 MAP-31-08 MAP_REFRESH local process finished status=0
+2026-02-04T14:45:00Z schedule-01 MAP-31-09 MAP_REFRESH started
+2026-02-04T14:45:23Z schedule-01 MAP-31-09 MAP_REFRESH local process finished status=0
+2026-02-04T15:45:00Z schedule-01 MAP-31-10 MAP_REFRESH started
+2026-02-04T15:45:42Z schedule-01 MAP-31-10 MAP_REFRESH local process finished status=0
+2026-02-04T16:45:00Z schedule-01 MAP-31-11 MAP_REFRESH started
+2026-02-04T16:45:31Z schedule-01 MAP-31-11 MAP_REFRESH local process finished status=0
+2026-02-04T17:45:00Z schedule-01 MAP-31-12 MAP_REFRESH started
+2026-02-04T17:45:26Z schedule-01 MAP-31-12 MAP_REFRESH local process finished status=0
+2026-02-04T18:45:00Z schedule-01 MAP-31-13 MAP_REFRESH started
+2026-02-04T18:45:47Z schedule-01 MAP-31-13 MAP_REFRESH local process finished status=0
+2026-02-04T19:45:00Z schedule-01 MAP-31-14 MAP_REFRESH started
+2026-02-04T19:45:28Z schedule-01 MAP-31-14 MAP_REFRESH local process finished status=0
+2026-02-04T20:45:00Z schedule-01 MAP-31-15 MAP_REFRESH started
+2026-02-04T20:45:47Z schedule-01 MAP-31-15 MAP_REFRESH local process finished status=0
+2026-02-04T21:45:00Z schedule-01 MAP-31-16 MAP_REFRESH started
+2026-02-04T21:45:46Z schedule-01 MAP-31-16 MAP_REFRESH local process finished status=0
+2026-02-04T22:45:00Z schedule-01 MAP-31-17 MAP_REFRESH started
+2026-02-04T22:45:18Z schedule-01 MAP-31-17 MAP_REFRESH local process finished status=0
+2026-02-04T23:45:00Z schedule-01 MAP-31-18 MAP_REFRESH started
+2026-02-04T23:45:46Z schedule-01 MAP-31-18 MAP_REFRESH local process finished status=0
+2026-02-05T00:45:00Z schedule-01 MAP-32-19 MAP_REFRESH started
+2026-02-05T00:45:31Z schedule-01 MAP-32-19 MAP_REFRESH local process finished status=0
+2026-02-05T01:00:00Z schedule-01 STA-32 STAFF_SYNC started
+2026-02-05T01:00:50Z schedule-01 STA-32 STAFF_SYNC local process finished status=0
+2026-02-05T01:45:00Z schedule-01 MAP-32-20 MAP_REFRESH started
+2026-02-05T01:45:20Z schedule-01 MAP-32-20 MAP_REFRESH local process finished status=0
+2026-02-05T02:30:00Z schedule-01 LOG-32 LOG_ARCHIVE started
+2026-02-05T02:30:30Z schedule-01 LOG-32 LOG_ARCHIVE local process finished status=0
+2026-02-05T02:45:00Z schedule-01 MAP-32-21 MAP_REFRESH started
+2026-02-05T02:45:33Z schedule-01 MAP-32-21 MAP_REFRESH local process finished status=0
+2026-02-05T03:45:00Z schedule-01 MAP-32-22 MAP_REFRESH started
+2026-02-05T03:45:07Z schedule-01 MAP-32-22 MAP_REFRESH local process finished status=0
+2026-02-05T04:45:00Z schedule-01 MAP-32-23 MAP_REFRESH started
+2026-02-05T04:45:46Z schedule-01 MAP-32-23 MAP_REFRESH local process finished status=0
+2026-02-05T05:45:00Z schedule-01 MAP-32-00 MAP_REFRESH started
+2026-02-05T05:45:49Z schedule-01 MAP-32-00 MAP_REFRESH local process finished status=0
+2026-02-05T06:20:00Z schedule-01 NOT-32 NOTICE_MAIL started
+2026-02-05T06:20:22Z schedule-01 NOT-32 NOTICE_MAIL local process finished status=1
+2026-02-05T06:45:00Z schedule-01 MAP-32-01 MAP_REFRESH started
+2026-02-05T06:45:15Z schedule-01 MAP-32-01 MAP_REFRESH local process finished status=0
+2026-02-05T07:10:00Z schedule-01 ROO-32 ROOM_EXPORT started
+2026-02-05T07:10:01Z schedule-01 ROO-32 ROOM_EXPORT staged name=ROOMS.CSV bytes=47783
+2026-02-05T07:10:02Z schedule-01 ROO-32 ROOM_EXPORT local process finished status=0
+2026-02-05T07:45:00Z schedule-01 MAP-32-02 MAP_REFRESH started
+2026-02-05T07:45:18Z schedule-01 MAP-32-02 MAP_REFRESH local process finished status=0
+2026-02-05T08:45:00Z schedule-01 MAP-32-03 MAP_REFRESH started
+2026-02-05T08:45:09Z schedule-01 MAP-32-03 MAP_REFRESH local process finished status=0
+2026-02-05T09:45:00Z schedule-01 MAP-32-04 MAP_REFRESH started
+2026-02-05T09:45:31Z schedule-01 MAP-32-04 MAP_REFRESH local process finished status=0
+2026-02-05T10:45:00Z schedule-01 MAP-32-05 MAP_REFRESH started
+2026-02-05T10:45:44Z schedule-01 MAP-32-05 MAP_REFRESH local process finished status=0
+2026-02-05T11:45:00Z schedule-01 MAP-32-06 MAP_REFRESH started
+2026-02-05T11:45:38Z schedule-01 MAP-32-06 MAP_REFRESH local process finished status=0
+2026-02-05T12:45:00Z schedule-01 MAP-32-07 MAP_REFRESH started
+2026-02-05T12:45:30Z schedule-01 MAP-32-07 MAP_REFRESH local process finished status=0
+2026-02-05T13:45:00Z schedule-01 MAP-32-08 MAP_REFRESH started
+2026-02-05T13:45:18Z schedule-01 MAP-32-08 MAP_REFRESH local process finished status=0
+2026-02-05T14:45:00Z schedule-01 MAP-32-09 MAP_REFRESH started
+2026-02-05T14:45:28Z schedule-01 MAP-32-09 MAP_REFRESH local process finished status=0
+2026-02-05T15:45:00Z schedule-01 MAP-32-10 MAP_REFRESH started
+2026-02-05T15:45:44Z schedule-01 MAP-32-10 MAP_REFRESH local process finished status=0
+2026-02-05T16:45:00Z schedule-01 MAP-32-11 MAP_REFRESH started
+2026-02-05T16:45:20Z schedule-01 MAP-32-11 MAP_REFRESH local process finished status=0
+2026-02-05T17:45:00Z schedule-01 MAP-32-12 MAP_REFRESH started
+2026-02-05T17:45:29Z schedule-01 MAP-32-12 MAP_REFRESH local process finished status=0
+2026-02-05T18:45:00Z schedule-01 MAP-32-13 MAP_REFRESH started
+2026-02-05T18:45:43Z schedule-01 MAP-32-13 MAP_REFRESH local process finished status=0
+2026-02-05T19:45:00Z schedule-01 MAP-32-14 MAP_REFRESH started
+2026-02-05T19:45:15Z schedule-01 MAP-32-14 MAP_REFRESH local process finished status=0
+2026-02-05T20:45:00Z schedule-01 MAP-32-15 MAP_REFRESH started
+2026-02-05T20:45:19Z schedule-01 MAP-32-15 MAP_REFRESH local process finished status=0
+2026-02-05T21:45:00Z schedule-01 MAP-32-16 MAP_REFRESH started
+2026-02-05T21:45:02Z schedule-01 MAP-32-16 MAP_REFRESH local process finished status=0
+2026-02-05T22:45:00Z schedule-01 MAP-32-17 MAP_REFRESH started
+2026-02-05T22:45:13Z schedule-01 MAP-32-17 MAP_REFRESH local process finished status=0
+2026-02-05T23:45:00Z schedule-01 MAP-32-18 MAP_REFRESH started
+2026-02-05T23:45:20Z schedule-01 MAP-32-18 MAP_REFRESH local process finished status=0

@@ -1,0 +1,10 @@
+Exhibit D02. USB memory of the club treasurer, imaged on 3 March 2026 at 10:05 (+07:00) through a write blocker.
+Image size 34603008 bytes. SHA-256 of the uncompressed image:
+57c1c33ab9732a5884e0cea14e83101511419eb664a93b5ccfd3177453f80064
+The image was compressed with gzip for transport. The digest of the .gz file is in SHA256SUMS.txt.
+receipt-register.csv was exported by the accounting office, which calculated each digest when the receipt was submitted.
+FAT directory times have no time zone. The clock of the computer that wrote the files is unknown.
+
+QUESTION FROM THE ACCOUNTING OFFICE
+"Three hundred receipts were submitted. Does the USB memory still hold the same three hundred receipts?
+The treasurer says that nothing was changed and that a few files were removed by accident."

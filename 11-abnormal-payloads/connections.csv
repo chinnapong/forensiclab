@@ -1,0 +1,4 @@
+start,end,host,pid,account,direction,remote,port
+10:02:10,10:02:10,app-2,812,www-data,in,10.20.0.4,8080
+10:12:41,10:19:58,app-2,4157,www-data,out,203.0.113.77,4444
+00:00:00,23:59:59,app-2,640,cfg-agent,out,10.20.0.50,8443

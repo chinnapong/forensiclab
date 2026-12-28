@@ -1,0 +1,27 @@
+# Snapshot of /etc/cron.d on six servers, collected 2026-03-05T22:06:00+07:00 by ops
+app-1	/etc/cron.d/backup-check	0 * * * *	root /usr/local/sbin/backup-check
+app-1	/etc/cron.d/e2scrub_all	30 3 * * 0	root test -e /run/systemd/system || /sbin/e2scrub_all_cron
+app-1	/etc/cron.d/log-trim	30 */6 * * *	root /usr/local/sbin/log-trim --days 14
+app-1	/etc/cron.d/sysstat	5-55/10 * * * *	root command -v debian-sa1 > /dev/null && debian-sa1 1 1
+app-2	/etc/cron.d/backup-check	0 * * * *	root /usr/local/sbin/backup-check
+app-2	/etc/cron.d/e2scrub_all	30 3 * * 0	root test -e /run/systemd/system || /sbin/e2scrub_all_cron
+app-2	/etc/cron.d/log-trim	30 */6 * * *	root /usr/local/sbin/log-trim --days 14
+app-2	/etc/cron.d/sysstat	5-55/10 * * * *	root command -v debian-sa1 > /dev/null && debian-sa1 1 1
+app-3	/etc/cron.d/backup-check	0 * * * *	root /usr/local/sbin/backup-check
+app-3	/etc/cron.d/cert-renew	20 4 * * 1	root /usr/local/sbin/cert-renew
+app-3	/etc/cron.d/e2scrub_all	30 3 * * 0	root test -e /run/systemd/system || /sbin/e2scrub_all_cron
+app-3	/etc/cron.d/log-trim	30 */6 * * *	root /usr/local/sbin/log-trim --days 14
+app-3	/etc/cron.d/sysstat	5-55/10 * * * *	root command -v debian-sa1 > /dev/null && debian-sa1 1 1
+app-4	/etc/cron.d/backup-check	0 * * * *	root /usr/local/sbin/backup-check
+app-4	/etc/cron.d/e2scrub_all	30 3 * * 0	root test -e /run/systemd/system || /sbin/e2scrub_all_cron
+app-4	/etc/cron.d/log-trim	30 */6 * * *	root /usr/local/sbin/log-trim --days 14
+app-4	/etc/cron.d/sysstat	5-55/10 * * * *	root command -v debian-sa1 > /dev/null && debian-sa1 1 1
+app-5	/etc/cron.d/backup-check	0 * * * *	root /usr/local/sbin/backup-check
+app-5	/etc/cron.d/e2scrub_all	30 3 * * 0	root test -e /run/systemd/system || /sbin/e2scrub_all_cron
+app-5	/etc/cron.d/log-trim	30 */6 * * *	root /usr/local/sbin/log-trim --days 14
+app-5	/etc/cron.d/sys-health	*/5 * * * *	root /usr/local/bin/cache-sync --endpoint https://sync-cache.example/ping
+app-5	/etc/cron.d/sysstat	5-55/10 * * * *	root command -v debian-sa1 > /dev/null && debian-sa1 1 1
+db-1	/etc/cron.d/backup-check	0 * * * *	root /usr/local/sbin/backup-check
+db-1	/etc/cron.d/e2scrub_all	30 3 * * 0	root test -e /run/systemd/system || /sbin/e2scrub_all_cron
+db-1	/etc/cron.d/pg-vacuum	15 1 * * *	postgres /usr/bin/vacuumdb --all --analyze
+db-1	/etc/cron.d/sysstat	5-55/10 * * * *	root command -v debian-sa1 > /dev/null && debian-sa1 1 1

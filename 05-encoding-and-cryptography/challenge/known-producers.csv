@@ -1,0 +1,11 @@
+producer,host,account,ordinary_content
+inventory-agent.exe,all desk computers,SYSTEM,encoded PowerShell command that reads the state of one service
+booking,app-1,www-data,signed session tokens and small pictures in style sheets
+nginx,proxy-1,root,certificate files and escaped search text
+integrity-check,servers,root,SHA-256 values
+git,app-2,deploy,commit identifiers of 40 hexadecimal digits
+log-archive,file-1,backup,compressed job lists stored as Base64
+booking-client.exe,all desk computers,the user,"settings in JSON, stored as Base64"
+WINWORD.EXE,all desk computers,the user,the office template starts encoded PowerShell commands that read the printers and the date
+sh,app-1 and app-2,www-data,"session files in /tmp, compressed and stored as Base64"
+cron,app-1 and app-2,www-data,SHA-256 value of the job in a comment

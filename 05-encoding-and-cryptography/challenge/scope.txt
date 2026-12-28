@@ -1,0 +1,10 @@
+CASE K5. Unreadable text on eight hosts, collected on 10 March 2026, 205 records.
+A search collected every long value that a person cannot read. The help desk reports:
+"The computers are full of encrypted text. Every PowerShell line is encoded, so all desks are infected."
+
+strings.csv            one value per row, with host, account, parent program and place
+known-producers.csv    list of programs that write such values, supplied by the system owner
+keycard-note.txt       text of a paper note
+The list of producers describes what is expected. Nobody has compared it with the values.
+The complete files, the memory of the hosts and the network traffic were not collected.
+Do not run a decoded command and do not open an address from the records.

@@ -1,0 +1,26 @@
+2026-03-21T13:20:00+07:00 app-2 sshd[2100]: Accepted publickey for svc-report from 10.20.0.30 port 40100 ssh2
+2026-03-21T13:20:07+07:00 app-3 sshd[2100]: Accepted publickey for svc-report from 10.20.0.30 port 40100 ssh2
+2026-03-21T13:20:41+07:00 app-2 sshd[2100]: pam_unix(sshd:session): session closed for user svc-report
+2026-03-21T13:20:48+07:00 app-3 sshd[2100]: pam_unix(sshd:session): session closed for user svc-report
+2026-03-21T13:33:20+07:00 app-2 sshd[2210]: Accepted publickey for admin-b from 10.30.0.22 port 50122 ssh2
+2026-03-21T13:33:34+07:00 app-2 sudo: admin-b : TTY=pts/0 ; PWD=/home/admin-b ; USER=root ; COMMAND=/usr/bin/systemctl status booking
+2026-03-21T13:38:20+07:00 app-2 sshd[2210]: pam_unix(sshd:session): session closed for user admin-b
+2026-03-21T14:13:05+07:00 app-2 sudo: www-data : a password is required ; TTY=unknown ; USER=root ; COMMAND=list
+2026-03-21T14:15:05+07:00 app-2 su[21374]: FAILED SU (to svc-report) www-data on pts/1
+2026-03-21T14:15:48+07:00 app-2 su[21380]: (to svc-report) www-data on pts/1
+2026-03-21T14:15:48+07:00 app-2 su[21380]: pam_unix(su-l:session): session opened for user svc-report(uid=1007) by (uid=33)
+2026-03-21T14:19:09+07:00 app-2 sudo: svc-report : user NOT in sudoers ; TTY=pts/1 ; PWD=/home/svc-report ; USER=root ; COMMAND=list
+2026-03-21T14:20:00+07:00 app-2 sshd[2101]: Accepted publickey for svc-report from 10.20.0.30 port 40107 ssh2
+2026-03-21T14:20:07+07:00 app-3 sshd[2101]: Accepted publickey for svc-report from 10.20.0.30 port 40107 ssh2
+2026-03-21T14:20:41+07:00 app-2 sshd[2101]: pam_unix(sshd:session): session closed for user svc-report
+2026-03-21T14:20:48+07:00 app-3 sshd[2101]: pam_unix(sshd:session): session closed for user svc-report
+2026-03-21T14:23:10+07:00 app-3 sshd[3298]: Accepted password for svc-report from 10.20.0.12 port 51844 ssh2
+2026-03-21T14:40:58+07:00 app-3 sshd[3298]: pam_unix(sshd:session): session closed for user svc-report
+2026-03-21T14:41:09+07:00 app-2 su[21380]: pam_unix(su-l:session): session closed for user svc-report
+2026-03-21T15:12:08+07:00 app-3 sshd[2210]: Accepted publickey for admin-b from 10.30.0.22 port 50122 ssh2
+2026-03-21T15:12:22+07:00 app-3 sudo: admin-b : TTY=pts/0 ; PWD=/home/admin-b ; USER=root ; COMMAND=/usr/bin/systemctl status booking
+2026-03-21T15:17:08+07:00 app-3 sshd[2210]: pam_unix(sshd:session): session closed for user admin-b
+2026-03-21T15:20:00+07:00 app-2 sshd[2102]: Accepted publickey for svc-report from 10.20.0.30 port 40114 ssh2
+2026-03-21T15:20:07+07:00 app-3 sshd[2102]: Accepted publickey for svc-report from 10.20.0.30 port 40114 ssh2
+2026-03-21T15:20:41+07:00 app-2 sshd[2102]: pam_unix(sshd:session): session closed for user svc-report
+2026-03-21T15:20:48+07:00 app-3 sshd[2102]: pam_unix(sshd:session): session closed for user svc-report

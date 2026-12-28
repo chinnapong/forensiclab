@@ -1,6 +1,0 @@
-utc,host,channel,record_id,event_id,account,logon_type,source_ip,logon_id,process_id,image
-2026-02-03T10:00:02Z,LABWIN,Security,501,4624,svc-inventory,4,,0xa01,,
-2026-02-03T10:00:03Z,LABWIN,Security,502,4688,svc-inventory,,,0xa01,0x140,C:/Lab/InventoryCheck.exe
-2026-02-03T10:32:01Z,LABWIN,Security,507,4625,trainee,10,203.0.113.31,,,
-2026-02-03T10:32:05Z,LABWIN,Security,508,4624,trainee,10,203.0.113.31,0xa17,,
-2026-02-03T10:32:08Z,LABWIN,Security,509,4688,trainee,,,0xa17,0x3e0,C:/Lab/NoteViewer.exe

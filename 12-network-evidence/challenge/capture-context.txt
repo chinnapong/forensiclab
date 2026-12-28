@@ -1,0 +1,11 @@
+CASE N5. Capture on the mirror port of the server segment, 5 March 2026, from 20:00:00 (+07:00), 10,000 frames.
+A penetration test was approved for the evening (CHG-519): source 192.0.2.15, targets 192.0.2.100 to 192.0.2.119, 19:30 to 22:00.
+The tester asks: "The capture is full of my scan. Can we delete it?"
+
+192.0.2.53   resolver of the segment
+192.0.2.42   server interface of app-5, the application server
+192.0.2.30 to 192.0.2.49   servers and desktops of the segment
+Names under office.test are internal. No register entry exists for sync-cache.example.
+
+The capture has no drop counter. Traffic between other segments and the traffic of the resolver to the Internet are not visible.
+Do not contact any name or address that is found in the evidence.

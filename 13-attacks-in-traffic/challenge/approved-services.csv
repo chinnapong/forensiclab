@@ -1,0 +1,8 @@
+entry,source,destination,description
+S-01,192.0.2.205,198.51.100.1,monitoring by ping every 10 seconds
+S-02,all computers,lookup.av-check.example,the virus scanner asks for the digest of a file by DNS
+S-03,"192.0.2.15 .23 .42 .57 .71",updates.example,office program looks for updates every 120 seconds
+S-04,network team,198.51.100.1,ping with large packets to test the line; no fixed time
+S-05,192.0.2.10 to 192.0.2.89,192.0.2.200,SSH and printer status
+S-06,load test CHG-640,192.0.2.210,many connections to port 443; approved for 26 March 2026
+S-07,192.0.2.42,file server,report copy at 02:00 every night

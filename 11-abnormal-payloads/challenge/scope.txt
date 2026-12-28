@@ -1,0 +1,15 @@
+CASE X11. Web service booking.example, Saturday 21 March 2026, 13:00 to 15:59, offset +07:00.
+The night shift reports: "Hundreds of reverse shells against the web site from 13:22. The worst address has a score of 100. We blocked it, so the case is closed."
+
+front_access.log    front server, with request identifier (rid) and response time in seconds (rt)
+application.log     answers of the booking interface, with user, role, owner of the booking and share
+process.log         started programs on app-2 (10.20.0.12) and app-3 (10.20.0.13), simplified from audit records
+auth.log            selected sshd, su and sudo messages of app-2 and app-3
+connections.csv     outgoing connections of app-2 and app-3
+quarantine.csv      files removed by the scanner of the upload service
+saved-lookups.csv   answers of external services, saved by the night shift. Constructed for this exercise
+known-activity.csv  approved test and standard jobs
+The time in front_access.log is the start of a request, and rt is its duration in seconds.
+/tools/ping starts "sh -c ping -c 1 ADDRESS" as www-data. It refuses arguments with $( or &&. The answer has about 412 bytes.
+/rooms?q= answers 1410 bytes when nothing is found. A member may read own and shared bookings, and staff may read all.
+Request bodies, packets, memory and the content of /srv/app/.env were not collected.

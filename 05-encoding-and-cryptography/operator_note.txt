@@ -1,0 +1,2 @@
+Encode order used by sender: readable text -> ROT13 -> Base64.
+No password was used.
