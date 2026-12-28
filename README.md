@@ -50,3 +50,11 @@ The files at the top of each directory belong to the short laboratory of the cha
 | 15 | 1,917 events and eighteen claims |
 
 Most lab evidence is synthetic. Lab 4 includes a reference photograph with edited metadata. Lab 7 includes an anonymized copy of a Windows log recorded on a classroom computer. Some challenges use anonymized background records of working systems. The incidents in them were written for the book. The provenance note in each directory states the source. Addresses in 10.0.0.0/8 and 198.18.0.0/15 are replacements in these collections.
+
+## Licence
+
+Copyright 2026 Chinnapong Angsuchotmetee. Except where noted otherwise, the material in this repository is licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). It may be shared and adapted, also commercially, if the author is credited, the licence is linked and changes are indicated. The licence covers only material for which the author holds the rights.
+
+Suggested credit: *Chinnapong Angsuchotmetee, Digital Forensics, Evidence First, student artifacts, <https://github.com/chinnapong/forensiclab>, CC BY 4.0.*
+
+The three reference photographs inside the disk image of Challenge 9 are by other authors and keep their own licences, CC BY-SA 3.0 and CC0. Their titles, authors and sources are listed in the [README of Challenge 9](09-capstone/challenge/README.md). The textbook itself is not part of this repository and is not covered by this licence.
