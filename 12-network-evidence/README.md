@@ -1,10 +1,10 @@
 # Lab 12: Read four captures in Wireshark
 
-This is the short case for the section *Lab 12* of the book. The questions are given there. Read `capture-context.txt` first. Read `tour.pcap` in Wireshark. Then describe the successful lookup, pair both NXDOMAIN responses with their queries and compare them with `host-context.csv`. Do not claim complete network absence from this capture.
+Open all four saved captures in Wireshark. Start with the ordinary conversation in `tour.pcap`. The sensor note in `capture-context.txt` and the helper `dns.py` apply only to `dns-training.pcap`. Compare the DNS replies with `host-context.csv`. Examine the changed hardware address in `arp.pcap` and export the JPEG from `picture.pcap`.
 
 ## Submit
 
-A capture register, the filters that were used, a packet table, the exported picture with its digest, and one paragraph for each of the last two captures under Observed, Inferred and Still unknown.
+A capture register, the filters that were used, a packet table, the exported picture with its digest, and one paragraph each for `arp.pcap` and `picture.pcap` under Observed, Inferred and Still unknown.
 
 ## Provenance
 

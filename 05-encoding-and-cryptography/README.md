@@ -8,7 +8,7 @@ For each exhibit, the recipe in order, the first bytes after each layer, the fin
 
 ## Tools
 
-CyberChef, downloaded and opened without a network connection. The commands `base64`, `xxd`, `tr` and `openssl` give the same results.
+Use CyberChef offline for the complete set of recipes. The printed commands check selected steps for the message, tax notice, command text and container header.
 
 ## Provenance
 
